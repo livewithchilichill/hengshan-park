@@ -65,5 +65,8 @@ npm run test
 
 ## 许可与归属
 
-- 原创软件代码采用 [GNU Affero General Public License v3.0 or later](LICENSE)（`AGPL-3.0-or-later`）开源；第三方资产与依赖许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+Copyright © 2026 zukunftsholz<br>
+Copyright © 2026 Contributors to PNIC / Live with ChiliChill Network
+
+- 本仓原创软件代码采用 [GNU Affero General Public License v3.0 or later](LICENSE)（`AGPL-3.0-or-later`）开源；修改后以网络服务形式对外提供时，须依 AGPLv3 第 13 条向网络用户提供对应源码获取入口。第三方资产与依赖许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - 本项目由 zukunftsholz 代表厚嘴唇星网络信息中心（PNIC）与 Live with ChiliChill 网群维护，简称 PNIC & Lw/CC，门户 <https://nic.livewith.cc>。这是一个非商业乐迷社区项目，与独立音乐组合 ChiliChill 无官方关联；相关品牌名称与演出资料仅作非商业合理使用，商业复用或无关部署须移除相关标识，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

@@ -1,13 +1,10 @@
 # Third-Party Notices — hengshan-park
 
-Copyright 2026 zukunftsholz<br>
-Copyright 2026 Poutling Network Information Centre & Live with ChiliChill Network Contributors
-
 ## ChiliChill Brand & Intellectual Property Notice / ChiliChill 品牌与知识产权声明
 
 ### English
 
-This is an independent, non-commercial fan community project maintained by zukunftsholz for Poutling Network Information Centre & Live with ChiliChill Network, abbreviated PNIC & Lw/CC; portal: <https://nic.livewith.cc>. It is not affiliated with, sponsored by, or endorsed by the independent music duo ChiliChill — YuH and CuSummer, <https://www.chilichill-music.com> — or any of their collaborators or rights holders.
+This is an independent, non-commercial fan community project maintained by zukunftsholz for PNIC / Live with ChiliChill Network — Poutling Network Information Centre, abbreviated PNIC & Lw/CC; portal: <https://nic.livewith.cc>. It is not affiliated with, sponsored by, or endorsed by the independent music duo ChiliChill — YuH and CuSummer, <https://www.chilichill-music.com> — or any of their collaborators or rights holders.
 
 All rights in the name "ChiliChill", their musical works, visual marks, tours, live performances, and community motifs such as "厚嘴唇星人" / Poutling remain with ChiliChill and their respective rights holders. References in this repository are limited to non-commercial nominative fair use for fan community exchange and archival documentation. The AGPL-3.0-or-later license applies only to original software code in this repository and grants no trademark, publicity, or brand rights. Downstream commercial use or unrelated deployments must remove all ChiliChill-related names, marks, and references.
 
