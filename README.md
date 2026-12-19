@@ -28,7 +28,7 @@
 2. 确认本仓位于 `project-60` 同级的 `hengshan-park/`，使 `../.packed-lwcc/` 可被六个相对路径解析。
 3. 在本仓根目录执行 `npm ci`。
 
-`.github/workflows/ci.yml` 从私有的 `livewithchilichill/project-60` 检出源码并用其 `scripts/pack-packages.mjs` 在 `../.packed-lwcc/` 生成同样六个包；需要配置 `LWCC_PROJECT60_READ_TOKEN` secret。离线目录中必须恰好存在六个 `lwcc-*.tgz`。
+`.github/workflows/ci.yml` 通过只读 GitHub App 临时令牌从私有的 `livewithchilichill/project-60` 检出源码，并用其 `scripts/pack-packages.mjs` 在 `../.packed-lwcc/` 生成同样六个包；需要配置 `LWCC_PROJECT60_APP_CLIENT_ID` variable 与 `LWCC_PROJECT60_APP_PRIVATE_KEY` secret（App 仅授予 `livewithchilichill/project-60` 的 `Contents: Read-only` 权限）。离线目录中必须恰好存在六个 `lwcc-*.tgz`。
 
 ### 私有 GitHub Packages 模式
 
