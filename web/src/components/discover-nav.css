@@ -1,0 +1,174 @@
+.discover-nav {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.nav-discover {
+  --lwc-control-rest: var(--lwc-shape-full, 9999px);
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  --lwc-control-selected: var(--lwc-shape-lg, 16px);
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-block-size: var(--lwc-target, 48px);
+  padding-inline: 22px 16px;
+  border-radius: var(--lwc-control-rest);
+  background-color: var(--lwc-md-sys-color-primary);
+  color: var(--lwc-md-sys-color-on-primary);
+  font: var(--t-label-l);
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.nav-discover:focus-visible,
+.discover-panel a:focus-visible {
+  outline: 3px solid var(--lwc-md-sys-color-primary);
+  outline-offset: 3px;
+}
+
+.nav-discover .discover-chevron {
+  transition: rotate var(--spring-fast-ms) var(--spring-fast);
+}
+
+.nav-discover:is(.is-active, [aria-expanded='true']) {
+  border-radius: var(--lwc-control-selected);
+}
+
+.nav-discover[aria-expanded='true'] .discover-chevron {
+  rotate: 180deg;
+}
+
+.discover-panel {
+  position: fixed;
+  z-index: 40;
+  inset-block-start: var(--nautical-panel-top, 7.4rem);
+  inset-inline-end: var(--nautical-edge, 2rem);
+  inline-size: min(23rem, calc(100dvw - 2rem));
+  max-block-size: calc(100dvh - var(--nautical-panel-top, 7.4rem) - var(--nautical-floor, 5rem) - 12px);
+  overflow: auto;
+  padding: .75rem;
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline-variant) 36%, transparent);
+  border-radius: var(--lwc-shape-xl-inc, 32px);
+  background-color: var(--lwc-md-sys-color-surface);
+  color: var(--lwc-md-sys-color-on-surface);
+  box-shadow: 0 1.25rem 4rem rgb(4 18 29 / 16%);
+}
+
+.discover-panel[hidden] {
+  display: none;
+}
+
+.discover-links {
+  display: grid;
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.discover-links a {
+  --lwc-control-rest: var(--lwc-shape-lg, 16px);
+  --lwc-control-selected: var(--lwc-shape-md);
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  --lwc-control-target: max(44px, var(--lwc-touch));
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  min-block-size: var(--lwc-control-target);
+  padding: .35rem .65rem;
+  border-radius: var(--lwc-control-rest);
+  color: inherit;
+  text-decoration: none;
+}
+
+.discover-link-icon {
+  display: grid;
+  place-items: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background-color: var(--lwc-md-sys-color-secondary-container);
+  color: var(--lwc-md-sys-color-on-secondary-container);
+}
+
+.discover-link-copy {
+  display: grid;
+  min-inline-size: 0;
+  gap: .15rem;
+}
+
+.discover-link-copy strong {
+  font: var(--t-title-s);
+  font-weight: 650;
+}
+
+.discover-link-copy small {
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font: var(--t-label-s);
+  line-height: 1.5;
+}
+
+.discover-appearance {
+  display: grid;
+  gap: .7rem;
+  margin-block-start: .9rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--lwc-md-sys-color-outline-variant);
+}
+
+@supports (position-area: block-end) {
+  @media (min-width: 721px) {
+    .nav-discover {
+      anchor-name: --discover-trigger;
+    }
+
+    .discover-panel {
+      position: absolute;
+      inset: auto;
+      position-anchor: --discover-trigger;
+      position-area: block-end span-inline-start;
+      position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+      inset-block-start: anchor(--discover-trigger bottom);
+      inset-inline-end: anchor(--discover-trigger end);
+      margin-block-start: .6rem;
+    }
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-discover {
+    inline-size: 44px;
+    min-inline-size: 44px;
+    block-size: 44px;
+    min-block-size: 44px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .discover-label,
+  .discover-chevron {
+    display: none;
+  }
+
+  .discover-panel {
+    inset-block-start: var(--nautical-panel-top, 4.9rem);
+    inset-inline: var(--nautical-edge, .75rem);
+    inline-size: auto;
+    max-block-size: calc(100dvh - var(--nautical-panel-top, 4.9rem) - var(--nautical-floor, 4.75rem) - 12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-discover .discover-chevron {
+    transition: none;
+  }
+  .nav-discover[aria-expanded='true'] .discover-chevron { rotate: none; }
+}
+
+@media (forced-colors: active) {
+  .nav-discover:focus-visible,
+  .discover-panel a:focus-visible {
+    outline: 3px solid Highlight;
+  }
+}

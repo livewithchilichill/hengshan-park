@@ -1,0 +1,5469 @@
+{
+  "version": 1,
+  "generatedAt": "2026-10-02",
+  "scope": "mainland-2023-prefecture-registry-plus-municipalities-and-statistical-containers",
+  "administrativeSource": {
+    "url": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/pca-code.json",
+    "repository": "https://github.com/modood/Administrative-divisions-of-China",
+    "upstream": "National Bureau of Statistics 2023 statistical division codes, mirrored by modood",
+    "snapshotAsOf": "2023-06-30",
+    "snapshotPublishedAt": "2023-09-11",
+    "currentReviewStatus": "historical-snapshot-not-2026-certified",
+    "licence": "WTFPL",
+    "sha256": "83b7536f853ad16beb4d37b92890a3fd7bb9d33d4f37e7c8885fb948749a9bc4"
+  },
+  "coordinateSource": {
+    "url": "https://download.geonames.org/export/dump/CN.zip",
+    "licence": "CC-BY-4.0",
+    "coordinateSystem": "WGS84",
+    "sha256": "10b1e064ddce0f2fcc46f1e81faf941ed17d7eb438ac91f62b7259cc236111a6",
+    "note": "Automated cross-source city-seat matches are candidates, not independently surveyed or curated coordinates. Unresolved entries remain null."
+  },
+  "counts": {
+    "prefectures": 333,
+    "municipalities": 4,
+    "statisticalCountyContainers": 4,
+    "coordinateCandidates": 271,
+    "unresolvedPrefectureSeats": 66
+  },
+  "entries": [
+    {
+      "code": "110000",
+      "name": "北京市",
+      "province": "北京市",
+      "provinceCode": "11",
+      "kind": "municipality",
+      "seat": {
+        "geonamesId": 1816670,
+        "nameEn": "Beijing",
+        "lat": 39.9075,
+        "lng": 116.39723,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLC",
+        "sourceModifiedAt": "2025-12-15",
+        "matchMethod": "explicit-geonames-id",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "120000",
+      "name": "天津市",
+      "province": "天津市",
+      "provinceCode": "12",
+      "kind": "municipality",
+      "seat": {
+        "geonamesId": 1792947,
+        "nameEn": "Tianjin",
+        "lat": 39.14222,
+        "lng": 117.17667,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "explicit-geonames-id",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130100",
+      "name": "石家庄市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1795270,
+        "nameEn": "Shijiazhuang",
+        "lat": 38.04139,
+        "lng": 114.47861,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130200",
+      "name": "唐山市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1793346,
+        "nameEn": "Tangshan",
+        "lat": 39.64381,
+        "lng": 118.18319,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-05-23",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130300",
+      "name": "秦皇岛市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1797595,
+        "nameEn": "Qinhuangdao",
+        "lat": 39.94104,
+        "lng": 119.58936,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-08-12",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130400",
+      "name": "邯郸市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808963,
+        "nameEn": "Handan",
+        "lat": 36.60999,
+        "lng": 114.48764,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-04-29",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130500",
+      "name": "邢台市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1788927,
+        "nameEn": "Xingtai",
+        "lat": 37.06217,
+        "lng": 114.49272,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-05-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130600",
+      "name": "保定市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816971,
+        "nameEn": "Baoding",
+        "lat": 38.87288,
+        "lng": 115.46246,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-11-04",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130700",
+      "name": "张家口市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2033196,
+        "nameEn": "Zhangjiakou",
+        "lat": 40.78341,
+        "lng": 114.87139,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-02-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "130800",
+      "name": "承德市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "130900",
+      "name": "沧州市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816080,
+        "nameEn": "Cangzhou",
+        "lat": 38.31124,
+        "lng": 116.85334,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2023-09-06",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "131000",
+      "name": "廊坊市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1804540,
+        "nameEn": "Langfang",
+        "lat": 39.52079,
+        "lng": 116.71471,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2023-09-06",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "131100",
+      "name": "衡水市",
+      "province": "河北省",
+      "provinceCode": "13",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808392,
+        "nameEn": "Hengshui",
+        "lat": 37.73908,
+        "lng": 115.68348,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2023-12-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140100",
+      "name": "太原市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1793511,
+        "nameEn": "Taiyuan",
+        "lat": 37.86944,
+        "lng": 112.56028,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140200",
+      "name": "大同市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "140300",
+      "name": "阳泉市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1787351,
+        "nameEn": "Yangquan",
+        "lat": 37.8575,
+        "lng": 113.56333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140400",
+      "name": "长治市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808956,
+        "nameEn": "Changzhi",
+        "lat": 36.18389,
+        "lng": 113.10528,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140500",
+      "name": "晋城市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805741,
+        "nameEn": "Jincheng",
+        "lat": 35.50222,
+        "lng": 112.83278,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140600",
+      "name": "朔州市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1794328,
+        "nameEn": "Shuozhou",
+        "lat": 39.31583,
+        "lng": 112.4225,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140700",
+      "name": "晋中市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 10942283,
+        "nameEn": "Jinzhong",
+        "lat": 37.68403,
+        "lng": 112.75471,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140800",
+      "name": "运城市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1785738,
+        "nameEn": "Yuncheng",
+        "lat": 35.02306,
+        "lng": 110.99278,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "140900",
+      "name": "忻州市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1788450,
+        "nameEn": "Xinzhou",
+        "lat": 38.40917,
+        "lng": 112.73333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-07-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "141000",
+      "name": "临汾市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "141100",
+      "name": "吕梁市",
+      "province": "山西省",
+      "provinceCode": "14",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 13512505,
+        "nameEn": "Lüliang",
+        "lat": 37.5192,
+        "lng": 111.14436,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "150100",
+      "name": "呼和浩特市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036892,
+        "nameEn": "Hohhot",
+        "lat": 40.81056,
+        "lng": 111.65222,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "150200",
+      "name": "包头市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "150300",
+      "name": "乌海市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1791249,
+        "nameEn": "Wuhai",
+        "lat": 39.68442,
+        "lng": 106.81583,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "150400",
+      "name": "赤峰市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2038067,
+        "nameEn": "Chifeng",
+        "lat": 42.26833,
+        "lng": 118.96361,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-09-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "150500",
+      "name": "通辽市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2034400,
+        "nameEn": "Tongliao",
+        "lat": 43.6125,
+        "lng": 122.26528,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "150600",
+      "name": "鄂尔多斯市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "150700",
+      "name": "呼伦贝尔市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12548253,
+        "nameEn": "Hulunbuir",
+        "lat": 49.21141,
+        "lng": 119.75582,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "150800",
+      "name": "巴彦淖尔市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "150900",
+      "name": "乌兰察布市",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 8335361,
+        "nameEn": "Ulanqab",
+        "lat": 40.993,
+        "lng": 113.133,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "152200",
+      "name": "兴安盟",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "152500",
+      "name": "锡林郭勒盟",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 8054802,
+        "nameEn": "Xilinhot",
+        "lat": 43.93889,
+        "lng": 116.07021,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "152900",
+      "name": "阿拉善盟",
+      "province": "内蒙古自治区",
+      "provinceCode": "15",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "210100",
+      "name": "沈阳市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2034937,
+        "nameEn": "Shenyang",
+        "lat": 41.79222,
+        "lng": 123.43278,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "210200",
+      "name": "大连市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "210300",
+      "name": "鞍山市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "210400",
+      "name": "抚顺市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2037355,
+        "nameEn": "Fushun",
+        "lat": 41.88669,
+        "lng": 123.94363,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-09-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "210500",
+      "name": "本溪市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "210600",
+      "name": "丹东市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "210700",
+      "name": "锦州市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "210800",
+      "name": "营口市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2033370,
+        "nameEn": "Yingkou",
+        "lat": 40.66472,
+        "lng": 122.23176,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "210900",
+      "name": "阜新市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "211000",
+      "name": "辽阳市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "211100",
+      "name": "盘锦市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 10794003,
+        "nameEn": "Panjin",
+        "lat": 41.121,
+        "lng": 122.0739,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "211200",
+      "name": "铁岭市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "211300",
+      "name": "朝阳市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2038120,
+        "nameEn": "Chaoyang",
+        "lat": 41.57028,
+        "lng": 120.45861,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-09-01",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "211400",
+      "name": "葫芦岛市",
+      "province": "辽宁省",
+      "provinceCode": "21",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036662,
+        "nameEn": "Huludao",
+        "lat": 40.75243,
+        "lng": 120.83552,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "220100",
+      "name": "长春市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2038180,
+        "nameEn": "Changchun",
+        "lat": 43.88,
+        "lng": 125.32278,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "220200",
+      "name": "吉林市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036502,
+        "nameEn": "Jilin",
+        "lat": 43.84652,
+        "lng": 126.5608,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-06-01",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "220300",
+      "name": "四平市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "220400",
+      "name": "辽源市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036109,
+        "nameEn": "Longshan",
+        "lat": 42.88545,
+        "lng": 125.1367,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "220500",
+      "name": "通化市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2034414,
+        "nameEn": "Tonghua",
+        "lat": 41.71972,
+        "lng": 125.92639,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2018-12-06",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "220600",
+      "name": "白山市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2038584,
+        "nameEn": "Baishan",
+        "lat": 41.93853,
+        "lng": 126.41965,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-09-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "220700",
+      "name": "松原市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2035399,
+        "nameEn": "Songyuan",
+        "lat": 45.12902,
+        "lng": 124.82769,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "220800",
+      "name": "白城市",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2038569,
+        "nameEn": "Baicheng",
+        "lat": 45.61751,
+        "lng": 122.83302,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-04-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "222400",
+      "name": "延边朝鲜族自治州",
+      "province": "吉林省",
+      "provinceCode": "22",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2033467,
+        "nameEn": "Yanji",
+        "lat": 42.88825,
+        "lng": 129.50241,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230100",
+      "name": "哈尔滨市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2037013,
+        "nameEn": "Harbin",
+        "lat": 45.75,
+        "lng": 126.65,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230200",
+      "name": "齐齐哈尔市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2035265,
+        "nameEn": "Qiqihar",
+        "lat": 47.33922,
+        "lng": 123.96154,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-05-07",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230300",
+      "name": "鸡西市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036389,
+        "nameEn": "Jixi",
+        "lat": 45.29322,
+        "lng": 130.96217,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-11-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230400",
+      "name": "鹤岗市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036986,
+        "nameEn": "Hegang",
+        "lat": 47.34727,
+        "lng": 130.29033,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230500",
+      "name": "双鸭山市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2034786,
+        "nameEn": "Shuangyashan",
+        "lat": 46.67686,
+        "lng": 131.13273,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-11-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230600",
+      "name": "大庆市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2037860,
+        "nameEn": "Daqing",
+        "lat": 46.58333,
+        "lng": 125,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-01-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230700",
+      "name": "伊春市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "230800",
+      "name": "佳木斯市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036581,
+        "nameEn": "Jiamusi",
+        "lat": 46.79711,
+        "lng": 130.31118,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "230900",
+      "name": "七台河市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2035261,
+        "nameEn": "Qitaihe",
+        "lat": 45.768,
+        "lng": 130.9953,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "231000",
+      "name": "牡丹江市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2035715,
+        "nameEn": "Mudanjiang",
+        "lat": 44.54804,
+        "lng": 129.62594,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-11-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "231100",
+      "name": "黑河市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2036973,
+        "nameEn": "Heihe",
+        "lat": 50.24413,
+        "lng": 127.49016,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-03-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "231200",
+      "name": "绥化市",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 2034655,
+        "nameEn": "Suihua",
+        "lat": 46.64814,
+        "lng": 126.96656,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-04-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "232700",
+      "name": "大兴安岭地区",
+      "province": "黑龙江省",
+      "provinceCode": "23",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "310000",
+      "name": "上海市",
+      "province": "上海市",
+      "provinceCode": "31",
+      "kind": "municipality",
+      "seat": {
+        "geonamesId": 1796236,
+        "nameEn": "Shanghai",
+        "lat": 31.22222,
+        "lng": 121.45806,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "explicit-geonames-id",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320100",
+      "name": "南京市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1799962,
+        "nameEn": "Nanjing",
+        "lat": 32.06167,
+        "lng": 118.77778,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-04-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320200",
+      "name": "无锡市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790923,
+        "nameEn": "Wuxi",
+        "lat": 31.56887,
+        "lng": 120.28857,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-02-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320300",
+      "name": "徐州市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 10630003,
+        "nameEn": "Xuzhou",
+        "lat": 34.20442,
+        "lng": 117.28386,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-05-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320400",
+      "name": "常州市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1815456,
+        "nameEn": "Changzhou",
+        "lat": 31.77359,
+        "lng": 119.95401,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-03-09",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320500",
+      "name": "苏州市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1886760,
+        "nameEn": "Suzhou",
+        "lat": 31.30408,
+        "lng": 120.59538,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-03-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320600",
+      "name": "南通市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1799722,
+        "nameEn": "Nantong",
+        "lat": 32.03028,
+        "lng": 120.87472,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-03-09",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320700",
+      "name": "连云港市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 10859300,
+        "nameEn": "Lianyungang",
+        "lat": 34.59845,
+        "lng": 119.21556,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "320800",
+      "name": "淮安市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "320900",
+      "name": "盐城市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1787746,
+        "nameEn": "Yancheng",
+        "lat": 33.3575,
+        "lng": 120.1573,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-05-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "321000",
+      "name": "扬州市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "321100",
+      "name": "镇江市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1784642,
+        "nameEn": "Zhenjiang",
+        "lat": 32.21086,
+        "lng": 119.45508,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "321200",
+      "name": "泰州市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "321300",
+      "name": "宿迁市",
+      "province": "江苏省",
+      "provinceCode": "32",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1793771,
+        "nameEn": "Suqian",
+        "lat": 33.94917,
+        "lng": 118.29583,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "330100",
+      "name": "杭州市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808926,
+        "nameEn": "Hangzhou",
+        "lat": 30.29365,
+        "lng": 120.16142,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "330200",
+      "name": "宁波市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1799397,
+        "nameEn": "Ningbo",
+        "lat": 29.87819,
+        "lng": 121.54945,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-12-12",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "330300",
+      "name": "温州市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "330400",
+      "name": "嘉兴市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805953,
+        "nameEn": "Jiaxing",
+        "lat": 30.7522,
+        "lng": 120.75,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-03-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "330500",
+      "name": "湖州市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1806535,
+        "nameEn": "Huzhou",
+        "lat": 30.8703,
+        "lng": 120.0933,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "330600",
+      "name": "绍兴市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "330700",
+      "name": "金华市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805528,
+        "nameEn": "Jinhua",
+        "lat": 29.10678,
+        "lng": 119.64421,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-01-22",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "330800",
+      "name": "衢州市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "330900",
+      "name": "舟山市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "331000",
+      "name": "台州市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 8400694,
+        "nameEn": "Taizhou",
+        "lat": 28.66266,
+        "lng": 121.43312,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "331100",
+      "name": "丽水市",
+      "province": "浙江省",
+      "provinceCode": "33",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1803245,
+        "nameEn": "Lishui",
+        "lat": 28.46042,
+        "lng": 119.91029,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-10-24",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "340100",
+      "name": "合肥市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808722,
+        "nameEn": "Hefei",
+        "lat": 31.86389,
+        "lng": 117.28083,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "340200",
+      "name": "芜湖市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1791236,
+        "nameEn": "Wuhu",
+        "lat": 31.35259,
+        "lng": 118.42947,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-01-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "340300",
+      "name": "蚌埠市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "340400",
+      "name": "淮南市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "340500",
+      "name": "马鞍山市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1801620,
+        "nameEn": "Ma’anshan",
+        "lat": 31.68579,
+        "lng": 118.51008,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "340600",
+      "name": "淮北市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1807700,
+        "nameEn": "Huaibei",
+        "lat": 33.97444,
+        "lng": 116.79167,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "340700",
+      "name": "铜陵市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "340800",
+      "name": "安庆市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1817993,
+        "nameEn": "Anqing",
+        "lat": 30.51365,
+        "lng": 117.04723,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "341000",
+      "name": "黄山市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "341100",
+      "name": "滁州市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1814757,
+        "nameEn": "Chuzhou",
+        "lat": 32.32194,
+        "lng": 118.29778,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "341200",
+      "name": "阜阳市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1810845,
+        "nameEn": "Fuyang",
+        "lat": 32.9,
+        "lng": 115.81667,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "341300",
+      "name": "宿州市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1793743,
+        "nameEn": "Suzhou",
+        "lat": 33.63611,
+        "lng": 116.97889,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-03-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "341500",
+      "name": "六安市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1802206,
+        "nameEn": "Lu’an",
+        "lat": 31.73561,
+        "lng": 116.51688,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "341600",
+      "name": "亳州市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816234,
+        "nameEn": "Bozhou",
+        "lat": 33.87722,
+        "lng": 115.77028,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-10-24",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "341700",
+      "name": "池州市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1814934,
+        "nameEn": "Chizhou",
+        "lat": 30.66134,
+        "lng": 117.47783,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "341800",
+      "name": "宣城市",
+      "province": "安徽省",
+      "provinceCode": "34",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1788081,
+        "nameEn": "Xuancheng",
+        "lat": 30.9525,
+        "lng": 118.75528,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350100",
+      "name": "福州市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "350200",
+      "name": "厦门市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790645,
+        "nameEn": "Xiamen",
+        "lat": 24.47979,
+        "lng": 118.08187,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-09-05",
+        "matchMethod": "province-and-exact-name-alias",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350300",
+      "name": "莆田市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1798449,
+        "nameEn": "Putian",
+        "lat": 25.43944,
+        "lng": 119.01028,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350400",
+      "name": "三明市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1796663,
+        "nameEn": "Sanming",
+        "lat": 26.24861,
+        "lng": 117.61861,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350500",
+      "name": "泉州市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1797353,
+        "nameEn": "Quanzhou",
+        "lat": 24.91389,
+        "lng": 118.58583,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-07-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350600",
+      "name": "漳州市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1785018,
+        "nameEn": "Zhangzhou",
+        "lat": 24.51333,
+        "lng": 117.65556,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-09-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350700",
+      "name": "南平市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1799846,
+        "nameEn": "Nanping",
+        "lat": 26.645,
+        "lng": 118.17361,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-07",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350800",
+      "name": "龙岩市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1802276,
+        "nameEn": "Longyan",
+        "lat": 25.07485,
+        "lng": 117.01775,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "350900",
+      "name": "宁德市",
+      "province": "福建省",
+      "provinceCode": "35",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1806097,
+        "nameEn": "Ningde",
+        "lat": 26.66167,
+        "lng": 119.52278,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360100",
+      "name": "南昌市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1800163,
+        "nameEn": "Nanchang",
+        "lat": 28.68396,
+        "lng": 115.85306,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-04-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360200",
+      "name": "景德镇市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805680,
+        "nameEn": "Jingdezhen",
+        "lat": 29.2947,
+        "lng": 117.20789,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360300",
+      "name": "萍乡市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1798654,
+        "nameEn": "Pingxiang",
+        "lat": 27.61672,
+        "lng": 113.85353,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360400",
+      "name": "九江市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805179,
+        "nameEn": "Jiujiang",
+        "lat": 29.70475,
+        "lng": 116.00206,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360500",
+      "name": "新余市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1788508,
+        "nameEn": "Xinyu",
+        "lat": 27.80429,
+        "lng": 114.93335,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360600",
+      "name": "鹰潭市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1786577,
+        "nameEn": "Yingtan",
+        "lat": 28.23333,
+        "lng": 117,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-11-30",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360700",
+      "name": "赣州市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1810638,
+        "nameEn": "Ganzhou",
+        "lat": 25.84664,
+        "lng": 114.9326,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-12-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360800",
+      "name": "吉安市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1806445,
+        "nameEn": "Ji’an",
+        "lat": 27.11716,
+        "lng": 114.97927,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "360900",
+      "name": "宜春市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1786746,
+        "nameEn": "Yichun",
+        "lat": 27.83333,
+        "lng": 114.4,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "361000",
+      "name": "抚州市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1810820,
+        "nameEn": "Fuzhou",
+        "lat": 27.95999,
+        "lng": 116.33333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-10-24",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "361100",
+      "name": "上饶市",
+      "province": "江西省",
+      "provinceCode": "36",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1787858,
+        "nameEn": "Shangrao",
+        "lat": 28.45179,
+        "lng": 117.94287,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-07",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "370100",
+      "name": "济南市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805753,
+        "nameEn": "Jinan",
+        "lat": 36.66833,
+        "lng": 116.99722,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "370200",
+      "name": "青岛市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1797929,
+        "nameEn": "Qingdao",
+        "lat": 36.06488,
+        "lng": 120.38042,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-03-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "370300",
+      "name": "淄博市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "370400",
+      "name": "枣庄市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "370500",
+      "name": "东营市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1812101,
+        "nameEn": "Dongying",
+        "lat": 37.46271,
+        "lng": 118.49165,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-03-12",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "370600",
+      "name": "烟台市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "370700",
+      "name": "潍坊市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "370800",
+      "name": "济宁市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "370900",
+      "name": "泰安市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1793724,
+        "nameEn": "Tai’an",
+        "lat": 36.18528,
+        "lng": 117.12,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "371000",
+      "name": "威海市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1791673,
+        "nameEn": "Weihai",
+        "lat": 37.50914,
+        "lng": 122.11356,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-09",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "371100",
+      "name": "日照市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 9072919,
+        "nameEn": "Rizhao",
+        "lat": 35.41414,
+        "lng": 119.52908,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "371300",
+      "name": "临沂市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1803318,
+        "nameEn": "Linyi",
+        "lat": 35.06306,
+        "lng": 118.34278,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-07-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "371400",
+      "name": "德州市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1812955,
+        "nameEn": "Dezhou",
+        "lat": 37.44661,
+        "lng": 116.36706,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "371500",
+      "name": "聊城市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1803834,
+        "nameEn": "Liaocheng",
+        "lat": 36.45064,
+        "lng": 116.00247,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "371600",
+      "name": "滨州市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816336,
+        "nameEn": "Binzhou",
+        "lat": 37.36667,
+        "lng": 118.01667,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-01-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "371700",
+      "name": "菏泽市",
+      "province": "山东省",
+      "provinceCode": "37",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808198,
+        "nameEn": "Heze",
+        "lat": 35.23929,
+        "lng": 115.47358,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-01-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410100",
+      "name": "郑州市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1784658,
+        "nameEn": "Zhengzhou",
+        "lat": 34.75778,
+        "lng": 113.64861,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410200",
+      "name": "开封市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "410300",
+      "name": "洛阳市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1801792,
+        "nameEn": "Luoyang",
+        "lat": 34.67345,
+        "lng": 112.43684,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-11-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410400",
+      "name": "平顶山市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1798827,
+        "nameEn": "Pingdingshan",
+        "lat": 33.73091,
+        "lng": 113.31554,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-12-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410500",
+      "name": "安阳市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1785294,
+        "nameEn": "Anyang",
+        "lat": 36.096,
+        "lng": 114.38278,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410600",
+      "name": "鹤壁市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808770,
+        "nameEn": "Hebi",
+        "lat": 35.73231,
+        "lng": 114.28616,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-03-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410700",
+      "name": "新乡市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1788572,
+        "nameEn": "Xinxiang",
+        "lat": 35.19033,
+        "lng": 113.80151,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410800",
+      "name": "焦作市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805987,
+        "nameEn": "Jiaozuo",
+        "lat": 35.23925,
+        "lng": 113.23914,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-05-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "410900",
+      "name": "濮阳市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 9181182,
+        "nameEn": "Puyang",
+        "lat": 35.75641,
+        "lng": 115.04363,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-05-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "411000",
+      "name": "许昌市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1788046,
+        "nameEn": "Xuchang",
+        "lat": 34.03189,
+        "lng": 113.86299,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "411100",
+      "name": "漯河市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1801934,
+        "nameEn": "Luohe",
+        "lat": 33.57424,
+        "lng": 114.03261,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-05-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "411200",
+      "name": "三门峡市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1796669,
+        "nameEn": "Sanmenxia",
+        "lat": 34.78081,
+        "lng": 111.19287,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-01-10",
+        "matchMethod": "province-and-exact-name-alias",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "411300",
+      "name": "南阳市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1799629,
+        "nameEn": "Nanyang",
+        "lat": 33.00524,
+        "lng": 112.54659,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-03-10",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "411400",
+      "name": "商丘市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1796134,
+        "nameEn": "Shangqiu",
+        "lat": 34.4143,
+        "lng": 115.65613,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "411500",
+      "name": "信阳市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "411600",
+      "name": "周口市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1784130,
+        "nameEn": "Zhoukou",
+        "lat": 33.63333,
+        "lng": 114.63333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "411700",
+      "name": "驻马店市",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1783873,
+        "nameEn": "Zhumadian",
+        "lat": 32.98385,
+        "lng": 114.02586,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-06-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "419000",
+      "name": "省直辖县级行政区划",
+      "province": "河南省",
+      "provinceCode": "41",
+      "kind": "county-container",
+      "seat": null
+    },
+    {
+      "code": "420100",
+      "name": "武汉市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1791247,
+        "nameEn": "Wuhan",
+        "lat": 30.58333,
+        "lng": 114.26667,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "420200",
+      "name": "黄石市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1807234,
+        "nameEn": "Huangshi",
+        "lat": 30.24706,
+        "lng": 115.04814,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-09-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "420300",
+      "name": "十堰市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1794903,
+        "nameEn": "Shiyan",
+        "lat": 32.6475,
+        "lng": 110.77806,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2018-12-06",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "420500",
+      "name": "宜昌市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1786764,
+        "nameEn": "Yichang",
+        "lat": 30.71444,
+        "lng": 111.28472,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-12",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "420600",
+      "name": "襄阳市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790587,
+        "nameEn": "Xiangyang",
+        "lat": 32.0422,
+        "lng": 112.14479,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-01-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "420700",
+      "name": "鄂州市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 6642286,
+        "nameEn": "E’zhou",
+        "lat": 30.39607,
+        "lng": 114.88655,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-exact-name-alias",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "420800",
+      "name": "荆门市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805611,
+        "nameEn": "Jingmen",
+        "lat": 31.03361,
+        "lng": 112.20472,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "420900",
+      "name": "孝感市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790254,
+        "nameEn": "Xiaogan",
+        "lat": 30.92689,
+        "lng": 113.92221,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "421000",
+      "name": "荆州市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805540,
+        "nameEn": "Jingzhou",
+        "lat": 30.35028,
+        "lng": 112.19028,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "421100",
+      "name": "黄冈市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 8537264,
+        "nameEn": "Huanggang",
+        "lat": 30.45143,
+        "lng": 114.87035,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-exact-name-alias",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "421200",
+      "name": "咸宁市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790396,
+        "nameEn": "Xianning",
+        "lat": 29.84347,
+        "lng": 114.32201,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "421300",
+      "name": "随州市",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1793879,
+        "nameEn": "Suizhou",
+        "lat": 31.71111,
+        "lng": 113.36306,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "422800",
+      "name": "恩施土家族苗族自治州",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1811720,
+        "nameEn": "Enshi",
+        "lat": 30.3,
+        "lng": 109.48333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "429000",
+      "name": "省直辖县级行政区划",
+      "province": "湖北省",
+      "provinceCode": "42",
+      "kind": "county-container",
+      "seat": null
+    },
+    {
+      "code": "430100",
+      "name": "长沙市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1815577,
+        "nameEn": "Changsha",
+        "lat": 28.19874,
+        "lng": 112.97087,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-04-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "430200",
+      "name": "株洲市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1783763,
+        "nameEn": "Zhuzhou",
+        "lat": 27.83333,
+        "lng": 113.15,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-06-01",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "430300",
+      "name": "湘潭市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790492,
+        "nameEn": "Xiangtan",
+        "lat": 27.85,
+        "lng": 112.9,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "430400",
+      "name": "衡阳市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "430500",
+      "name": "邵阳市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816920,
+        "nameEn": "Shaoyang",
+        "lat": 27.23818,
+        "lng": 111.46214,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "430600",
+      "name": "岳阳市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 13457912,
+        "nameEn": "Yueyang",
+        "lat": 29.36778,
+        "lng": 113.12019,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-07-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "430700",
+      "name": "常德市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "430800",
+      "name": "张家界市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1813171,
+        "nameEn": "Zhangjiajie",
+        "lat": 29.12944,
+        "lng": 110.47833,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "430900",
+      "name": "益阳市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808316,
+        "nameEn": "Heshan",
+        "lat": 28.56938,
+        "lng": 112.34733,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-12-12",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "431000",
+      "name": "郴州市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1815059,
+        "nameEn": "Chenzhou",
+        "lat": 25.8,
+        "lng": 113.03333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-01-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "431100",
+      "name": "永州市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1786217,
+        "nameEn": "Yongzhou",
+        "lat": 26.42389,
+        "lng": 111.61306,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "431200",
+      "name": "怀化市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1807689,
+        "nameEn": "Huaihua",
+        "lat": 27.56337,
+        "lng": 110.00404,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "431300",
+      "name": "娄底市",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1802238,
+        "nameEn": "Loudi",
+        "lat": 27.73444,
+        "lng": 111.99444,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "433100",
+      "name": "湘西土家族苗族自治州",
+      "province": "湖南省",
+      "provinceCode": "43",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805270,
+        "nameEn": "Jishou",
+        "lat": 28.31925,
+        "lng": 109.73346,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440100",
+      "name": "广州市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1809858,
+        "nameEn": "Guangzhou",
+        "lat": 23.11667,
+        "lng": 113.25,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440200",
+      "name": "韶关市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1795874,
+        "nameEn": "Shaoguan",
+        "lat": 24.8,
+        "lng": 113.58333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440300",
+      "name": "深圳市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1795565,
+        "nameEn": "Shenzhen",
+        "lat": 22.54554,
+        "lng": 114.0683,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-10-22",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440400",
+      "name": "珠海市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790437,
+        "nameEn": "Zhuhai",
+        "lat": 22.27694,
+        "lng": 113.56778,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-11-15",
+        "matchMethod": "province-and-exact-name-alias",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440500",
+      "name": "汕头市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1795940,
+        "nameEn": "Shantou",
+        "lat": 23.35489,
+        "lng": 116.67876,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-10-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440600",
+      "name": "佛山市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1811103,
+        "nameEn": "Foshan",
+        "lat": 23.02677,
+        "lng": 113.13148,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-10-22",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440700",
+      "name": "江门市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1806299,
+        "nameEn": "Jiangmen",
+        "lat": 22.58333,
+        "lng": 113.08333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-12-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440800",
+      "name": "湛江市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1784990,
+        "nameEn": "Zhanjiang",
+        "lat": 21.23391,
+        "lng": 110.38749,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "440900",
+      "name": "茂名市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1801180,
+        "nameEn": "Maoming",
+        "lat": 21.66625,
+        "lng": 110.91364,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-01-16",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441200",
+      "name": "肇庆市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1784853,
+        "nameEn": "Zhaoqing",
+        "lat": 23.04893,
+        "lng": 112.46091,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441300",
+      "name": "惠州市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1806776,
+        "nameEn": "Huizhou",
+        "lat": 23.11147,
+        "lng": 114.41523,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-11-01",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441400",
+      "name": "梅州市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1800779,
+        "nameEn": "Meizhou",
+        "lat": 24.28859,
+        "lng": 116.11768,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-07-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441500",
+      "name": "汕尾市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1795928,
+        "nameEn": "Shanwei",
+        "lat": 22.78199,
+        "lng": 115.3475,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441600",
+      "name": "河源市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1786112,
+        "nameEn": "Heyuan",
+        "lat": 23.73333,
+        "lng": 114.68333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441700",
+      "name": "阳江市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1806408,
+        "nameEn": "Yangjiang",
+        "lat": 21.85563,
+        "lng": 111.96272,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441800",
+      "name": "清远市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1797945,
+        "nameEn": "Qingyuan",
+        "lat": 23.7,
+        "lng": 113.03333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "441900",
+      "name": "东莞市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1812545,
+        "nameEn": "Dongguan",
+        "lat": 23.01797,
+        "lng": 113.74866,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-03-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "442000",
+      "name": "中山市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 6986104,
+        "nameEn": "Zhongshan",
+        "lat": 22.52306,
+        "lng": 113.37912,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-10-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "445100",
+      "name": "潮州市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1815395,
+        "nameEn": "Chaozhou",
+        "lat": 23.65396,
+        "lng": 116.62262,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-07",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "445200",
+      "name": "揭阳市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1797121,
+        "nameEn": "Jieyang",
+        "lat": 23.5418,
+        "lng": 116.36581,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-07",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "445300",
+      "name": "云浮市",
+      "province": "广东省",
+      "provinceCode": "44",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1785725,
+        "nameEn": "Yunfu",
+        "lat": 22.92787,
+        "lng": 112.03809,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-02-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450100",
+      "name": "南宁市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1799869,
+        "nameEn": "Nanning",
+        "lat": 22.81667,
+        "lng": 108.31667,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450200",
+      "name": "柳州市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1803300,
+        "nameEn": "Liuzhou",
+        "lat": 24.32405,
+        "lng": 109.40698,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-04-29",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450300",
+      "name": "桂林市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1809498,
+        "nameEn": "Guilin",
+        "lat": 25.28022,
+        "lng": 110.29639,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450400",
+      "name": "梧州市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790840,
+        "nameEn": "Wuzhou",
+        "lat": 23.48054,
+        "lng": 111.28848,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450500",
+      "name": "北海市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816705,
+        "nameEn": "Beihai",
+        "lat": 21.48349,
+        "lng": 109.11549,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-07-21",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450600",
+      "name": "防城港市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12269572,
+        "nameEn": "Fangchenggang",
+        "lat": 21.76945,
+        "lng": 108.35661,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450700",
+      "name": "钦州市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1797551,
+        "nameEn": "Qinzhou",
+        "lat": 21.98247,
+        "lng": 108.65061,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450800",
+      "name": "贵港市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1809532,
+        "nameEn": "Guigang",
+        "lat": 23.11603,
+        "lng": 109.59472,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "450900",
+      "name": "玉林市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12256566,
+        "nameEn": "Yulin",
+        "lat": 22.65541,
+        "lng": 110.17819,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-09-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "451000",
+      "name": "百色市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816269,
+        "nameEn": "Baise",
+        "lat": 23.89013,
+        "lng": 106.62684,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "451100",
+      "name": "贺州市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 7576887,
+        "nameEn": "Hezhou",
+        "lat": 24.40357,
+        "lng": 111.56675,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "451200",
+      "name": "河池市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12358476,
+        "nameEn": "Hechi",
+        "lat": 24.69285,
+        "lng": 108.08376,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "451300",
+      "name": "来宾市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1804609,
+        "nameEn": "Laibin",
+        "lat": 23.74743,
+        "lng": 109.22222,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "451400",
+      "name": "崇左市",
+      "province": "广西壮族自治区",
+      "provinceCode": "45",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12159964,
+        "nameEn": "Chongzuo",
+        "lat": 22.38161,
+        "lng": 107.3683,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "460100",
+      "name": "海口市",
+      "province": "海南省",
+      "provinceCode": "46",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1809078,
+        "nameEn": "Haikou",
+        "lat": 20.03421,
+        "lng": 110.34651,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "460200",
+      "name": "三亚市",
+      "province": "海南省",
+      "provinceCode": "46",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1796556,
+        "nameEn": "Sanya",
+        "lat": 18.25435,
+        "lng": 109.50947,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-02-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "460300",
+      "name": "三沙市",
+      "province": "海南省",
+      "provinceCode": "46",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12382279,
+        "nameEn": "Sansha",
+        "lat": 16.83912,
+        "lng": 112.34064,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-04-04",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "460400",
+      "name": "儋州市",
+      "province": "海南省",
+      "provinceCode": "46",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "469000",
+      "name": "省直辖县级行政区划",
+      "province": "海南省",
+      "provinceCode": "46",
+      "kind": "county-container",
+      "seat": null
+    },
+    {
+      "code": "500000",
+      "name": "重庆市",
+      "province": "重庆市",
+      "provinceCode": "50",
+      "kind": "municipality",
+      "seat": {
+        "geonamesId": 1814906,
+        "nameEn": "Chongqing",
+        "lat": 29.56026,
+        "lng": 106.55771,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-01",
+        "matchMethod": "explicit-geonames-id",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "510100",
+      "name": "成都市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1815286,
+        "nameEn": "Chengdu",
+        "lat": 30.66667,
+        "lng": 104.06667,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "510300",
+      "name": "自贡市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "510400",
+      "name": "攀枝花市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 6929460,
+        "nameEn": "Panzhihua",
+        "lat": 26.58509,
+        "lng": 101.71276,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "510500",
+      "name": "泸州市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1801640,
+        "nameEn": "Luzhou",
+        "lat": 28.8903,
+        "lng": 105.42575,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-11-12",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "510600",
+      "name": "德阳市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1812961,
+        "nameEn": "Deyang",
+        "lat": 31.13019,
+        "lng": 104.38198,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "510700",
+      "name": "绵阳市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "510800",
+      "name": "广元市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1806466,
+        "nameEn": "Guangyuan",
+        "lat": 32.44201,
+        "lng": 105.823,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-07-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "510900",
+      "name": "遂宁市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "511000",
+      "name": "内江市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "511100",
+      "name": "乐山市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "511300",
+      "name": "南充市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1800146,
+        "nameEn": "Nanchong",
+        "lat": 30.79508,
+        "lng": 106.08473,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "511400",
+      "name": "眉山市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1800818,
+        "nameEn": "Meishan",
+        "lat": 30.04392,
+        "lng": 103.83696,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "511500",
+      "name": "宜宾市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "511600",
+      "name": "广安市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1799194,
+        "nameEn": "Guang’an",
+        "lat": 30.47413,
+        "lng": 106.63696,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "511700",
+      "name": "达州市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1813325,
+        "nameEn": "Dazhou",
+        "lat": 31.2106,
+        "lng": 107.46308,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-05-22",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "511800",
+      "name": "雅安市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1787816,
+        "nameEn": "Ya'an",
+        "lat": 29.98521,
+        "lng": 102.999,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "511900",
+      "name": "巴中市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 11995100,
+        "nameEn": "Bazhong",
+        "lat": 31.8694,
+        "lng": 106.74432,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-04-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "512000",
+      "name": "资阳市",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1783683,
+        "nameEn": "Ziyang",
+        "lat": 30.12108,
+        "lng": 104.64811,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "513200",
+      "name": "阿坝藏族羌族自治州",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816868,
+        "nameEn": "Barkam",
+        "lat": 31.90059,
+        "lng": 102.22092,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-04-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "513300",
+      "name": "甘孜藏族自治州",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1802171,
+        "nameEn": "Kangding",
+        "lat": 30.00222,
+        "lng": 101.9569,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "513400",
+      "name": "凉山彝族自治州",
+      "province": "四川省",
+      "provinceCode": "51",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1789647,
+        "nameEn": "Xichang",
+        "lat": 27.89642,
+        "lng": 102.26341,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "520100",
+      "name": "贵阳市",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1809461,
+        "nameEn": "Guiyang",
+        "lat": 26.58333,
+        "lng": 106.71667,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "520200",
+      "name": "六盘水市",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "520300",
+      "name": "遵义市",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1783621,
+        "nameEn": "Zunyi",
+        "lat": 27.68667,
+        "lng": 106.90722,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-01-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "520400",
+      "name": "安顺市",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1817968,
+        "nameEn": "Anshun",
+        "lat": 26.25,
+        "lng": 105.93333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "520500",
+      "name": "毕节市",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1816373,
+        "nameEn": "Bijie",
+        "lat": 27.30193,
+        "lng": 105.28627,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2024-07-24",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "520600",
+      "name": "铜仁市",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1792592,
+        "nameEn": "Tongren",
+        "lat": 27.71722,
+        "lng": 109.18528,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "522300",
+      "name": "黔西南布依族苗族自治州",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "522600",
+      "name": "黔东南苗族侗族自治州",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1804866,
+        "nameEn": "Kaili",
+        "lat": 26.58583,
+        "lng": 107.97972,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "522700",
+      "name": "黔南布依族苗族自治州",
+      "province": "贵州省",
+      "provinceCode": "52",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "530100",
+      "name": "昆明市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1804651,
+        "nameEn": "Kunming",
+        "lat": 25.03889,
+        "lng": 102.71833,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-09-02",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "530300",
+      "name": "曲靖市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "530400",
+      "name": "玉溪市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "530500",
+      "name": "保山市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1281673,
+        "nameEn": "Baoshan",
+        "lat": 25.11626,
+        "lng": 99.16366,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "530600",
+      "name": "昭通市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "530700",
+      "name": "丽江市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1813253,
+        "nameEn": "Lijiang",
+        "lat": 26.86879,
+        "lng": 100.22072,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "530800",
+      "name": "普洱市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "530900",
+      "name": "临沧市",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1803590,
+        "nameEn": "Lincang",
+        "lat": 23.87972,
+        "lng": 100.09455,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "532300",
+      "name": "楚雄彝族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1814760,
+        "nameEn": "Chuxiong",
+        "lat": 25.03639,
+        "lng": 101.54556,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "532500",
+      "name": "红河哈尼族彝族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 13512502,
+        "nameEn": "Mengzi",
+        "lat": 23.36779,
+        "lng": 103.38212,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "532600",
+      "name": "文山壮族苗族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 8505006,
+        "nameEn": "Wenshan City",
+        "lat": 23.36306,
+        "lng": 104.25047,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "532800",
+      "name": "西双版纳傣族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "532900",
+      "name": "大理白族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1814093,
+        "nameEn": "Dali",
+        "lat": 25.58474,
+        "lng": 100.21229,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-09-06",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "533100",
+      "name": "德宏傣族景颇族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "533300",
+      "name": "怒江傈僳族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 13512503,
+        "nameEn": "Lushui",
+        "lat": 25.8232,
+        "lng": 98.85853,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "533400",
+      "name": "迪庆藏族自治州",
+      "province": "云南省",
+      "provinceCode": "53",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 7910932,
+        "nameEn": "Shangri-La",
+        "lat": 27.82511,
+        "lng": 99.70779,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "540100",
+      "name": "拉萨市",
+      "province": "西藏自治区",
+      "provinceCode": "54",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1280737,
+        "nameEn": "Lhasa",
+        "lat": 29.65,
+        "lng": 91.1,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-exact-name-alias",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "540200",
+      "name": "日喀则市",
+      "province": "西藏自治区",
+      "provinceCode": "54",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1279715,
+        "nameEn": "Rikaze",
+        "lat": 29.25,
+        "lng": 88.88333,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "540300",
+      "name": "昌都市",
+      "province": "西藏自治区",
+      "provinceCode": "54",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1280281,
+        "nameEn": "Qamdo",
+        "lat": 31.1304,
+        "lng": 97.17982,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "540400",
+      "name": "林芝市",
+      "province": "西藏自治区",
+      "provinceCode": "54",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 13512708,
+        "nameEn": "Nyingchi",
+        "lat": 29.64885,
+        "lng": 94.35509,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "540500",
+      "name": "山南市",
+      "province": "西藏自治区",
+      "provinceCode": "54",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 8067345,
+        "nameEn": "Lhoka",
+        "lat": 29.24301,
+        "lng": 91.77239,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "540600",
+      "name": "那曲市",
+      "province": "西藏自治区",
+      "provinceCode": "54",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1280517,
+        "nameEn": "Nagqu",
+        "lat": 31.47678,
+        "lng": 92.05729,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-19",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "542500",
+      "name": "阿里地区",
+      "province": "西藏自治区",
+      "provinceCode": "54",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1280003,
+        "nameEn": "Gar",
+        "lat": 32.50124,
+        "lng": 80.09758,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-30",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610100",
+      "name": "西安市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790630,
+        "nameEn": "Xi’an",
+        "lat": 34.25833,
+        "lng": 108.92861,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610200",
+      "name": "铜川市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 7064006,
+        "nameEn": "Tongchuan",
+        "lat": 34.8988,
+        "lng": 108.95056,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610300",
+      "name": "宝鸡市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 10942359,
+        "nameEn": "Baoji",
+        "lat": 34.36775,
+        "lng": 107.23705,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610400",
+      "name": "咸阳市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "610500",
+      "name": "渭南市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1791636,
+        "nameEn": "Weinan",
+        "lat": 34.50355,
+        "lng": 109.50891,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-11-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610600",
+      "name": "延安市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1787765,
+        "nameEn": "Yan’an",
+        "lat": 36.59889,
+        "lng": 109.49167,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610700",
+      "name": "汉中市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1808857,
+        "nameEn": "Hanzhong",
+        "lat": 33.07507,
+        "lng": 107.02214,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610800",
+      "name": "榆林市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1785777,
+        "nameEn": "Yulinshi",
+        "lat": 38.29181,
+        "lng": 109.73753,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "610900",
+      "name": "安康市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1789065,
+        "nameEn": "Ankang",
+        "lat": 32.68,
+        "lng": 109.01722,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-10-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "611000",
+      "name": "商洛市",
+      "province": "陕西省",
+      "provinceCode": "61",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1796068,
+        "nameEn": "Shangluo",
+        "lat": 33.86667,
+        "lng": 109.93056,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620100",
+      "name": "兰州市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1804430,
+        "nameEn": "Lanzhou",
+        "lat": 36.05701,
+        "lng": 103.83987,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620200",
+      "name": "嘉峪关市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1280957,
+        "nameEn": "Jiayuguan",
+        "lat": 39.81121,
+        "lng": 98.28618,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620300",
+      "name": "金昌市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1805733,
+        "nameEn": "Jinchang",
+        "lat": 38.50062,
+        "lng": 102.19379,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620400",
+      "name": "白银市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1817240,
+        "nameEn": "Baiyin",
+        "lat": 36.54696,
+        "lng": 104.17023,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620500",
+      "name": "天水市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "620600",
+      "name": "武威市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1803936,
+        "nameEn": "Wuwei",
+        "lat": 37.92672,
+        "lng": 102.63202,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620700",
+      "name": "张掖市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1785036,
+        "nameEn": "Zhangye",
+        "lat": 38.93417,
+        "lng": 100.45167,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-12-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620800",
+      "name": "平凉市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1798760,
+        "nameEn": "Pingliang",
+        "lat": 35.53917,
+        "lng": 106.68611,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-11-11",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "620900",
+      "name": "酒泉市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1279945,
+        "nameEn": "Jiuquan",
+        "lat": 39.74318,
+        "lng": 98.51736,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-05-08",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "621000",
+      "name": "庆阳市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12359313,
+        "nameEn": "Qingyang",
+        "lat": 35.70976,
+        "lng": 107.64455,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "621100",
+      "name": "定西市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1812749,
+        "nameEn": "Dingxi",
+        "lat": 35.57088,
+        "lng": 104.62303,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "621200",
+      "name": "陇南市",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 11778484,
+        "nameEn": "Longnan",
+        "lat": 33.39791,
+        "lng": 104.91703,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-18",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "622900",
+      "name": "临夏回族自治州",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "623000",
+      "name": "甘南藏族自治州",
+      "province": "甘肃省",
+      "provinceCode": "62",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "630100",
+      "name": "西宁市",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1788852,
+        "nameEn": "Xining",
+        "lat": 36.62554,
+        "lng": 101.75739,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "630200",
+      "name": "海东市",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "632200",
+      "name": "海北藏族自治州",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 13512504,
+        "nameEn": "Xihai Town",
+        "lat": 36.95462,
+        "lng": 100.89951,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "632300",
+      "name": "黄南藏族自治州",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1797091,
+        "nameEn": "Tongren",
+        "lat": 35.51483,
+        "lng": 102.016,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "632500",
+      "name": "海南藏族自治州",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1798403,
+        "nameEn": "Qabqa",
+        "lat": 36.28139,
+        "lng": 100.61306,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-05-15",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "632600",
+      "name": "果洛藏族自治州",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 7931312,
+        "nameEn": "Maqin County",
+        "lat": 34.47442,
+        "lng": 100.24496,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-08-20",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "632700",
+      "name": "玉树藏族自治州",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1281105,
+        "nameEn": "Yushu",
+        "lat": 33.00118,
+        "lng": 97.00893,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "632800",
+      "name": "海西蒙古族藏族自治州",
+      "province": "青海省",
+      "provinceCode": "63",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "640100",
+      "name": "银川市",
+      "province": "宁夏回族自治区",
+      "provinceCode": "64",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1786657,
+        "nameEn": "Yinchuan",
+        "lat": 38.46806,
+        "lng": 106.27306,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "640200",
+      "name": "石嘴山市",
+      "province": "宁夏回族自治区",
+      "provinceCode": "64",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 12324556,
+        "nameEn": "Shizuishan",
+        "lat": 38.98082,
+        "lng": 106.3892,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "640300",
+      "name": "吴忠市",
+      "province": "宁夏回族自治区",
+      "provinceCode": "64",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1790842,
+        "nameEn": "Wuzhong",
+        "lat": 37.9867,
+        "lng": 106.201,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-08-13",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "640400",
+      "name": "固原市",
+      "province": "宁夏回族自治区",
+      "provinceCode": "64",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1809152,
+        "nameEn": "Guyuan",
+        "lat": 36.00667,
+        "lng": 106.28083,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2021-11-12",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "640500",
+      "name": "中卫市",
+      "province": "宁夏回族自治区",
+      "provinceCode": "64",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1784285,
+        "nameEn": "Zhongwei",
+        "lat": 37.51129,
+        "lng": 105.19067,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-04-17",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "650100",
+      "name": "乌鲁木齐市",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529102,
+        "nameEn": "Ürümqi",
+        "lat": 43.80096,
+        "lng": 87.60046,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA",
+        "sourceModifiedAt": "2026-08-26",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "650200",
+      "name": "克拉玛依市",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529401,
+        "nameEn": "Karamay",
+        "lat": 45.58473,
+        "lng": 84.88724,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-02-01",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "650400",
+      "name": "吐鲁番市",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529114,
+        "nameEn": "Turpan",
+        "lat": 42.94769,
+        "lng": 89.17886,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-02-04",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "650500",
+      "name": "哈密市",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "652300",
+      "name": "昌吉回族自治州",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529569,
+        "nameEn": "Changji",
+        "lat": 44.00782,
+        "lng": 87.30461,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-01-10",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "652700",
+      "name": "博尔塔拉蒙古自治州",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "652800",
+      "name": "巴音郭楞蒙古自治州",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529376,
+        "nameEn": "Korla",
+        "lat": 41.76055,
+        "lng": 86.15231,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2022-02-01",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "652900",
+      "name": "阿克苏地区",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529660,
+        "nameEn": "Aqsu",
+        "lat": 41.18418,
+        "lng": 80.27921,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-01-10",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "653000",
+      "name": "克孜勒苏柯尔克孜自治州",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1281743,
+        "nameEn": "Artux",
+        "lat": 39.70842,
+        "lng": 76.17971,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "653100",
+      "name": "喀什地区",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1280849,
+        "nameEn": "Kashgar",
+        "lat": 39.46718,
+        "lng": 75.98675,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2025-01-10",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "653200",
+      "name": "和田地区",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "654000",
+      "name": "伊犁哈萨克自治州",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529435,
+        "nameEn": "Ghulja",
+        "lat": 43.91515,
+        "lng": 81.32151,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "654200",
+      "name": "塔城地区",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": {
+        "geonamesId": 1529167,
+        "nameEn": "Tacheng",
+        "lat": 46.74535,
+        "lng": 82.95847,
+        "timezone": "Asia/Shanghai",
+        "sourceFeatureCode": "PPLA2",
+        "sourceModifiedAt": "2026-09-14",
+        "matchMethod": "province-and-admin2-code",
+        "reviewStatus": "candidate-unreviewed"
+      }
+    },
+    {
+      "code": "654300",
+      "name": "阿勒泰地区",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "prefecture",
+      "seat": null
+    },
+    {
+      "code": "659000",
+      "name": "自治区直辖县级行政区划",
+      "province": "新疆维吾尔自治区",
+      "provinceCode": "65",
+      "kind": "county-container",
+      "seat": null
+    }
+  ]
+}

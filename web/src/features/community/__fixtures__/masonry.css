@@ -1,0 +1,11 @@
+.community-fixture-shell { min-height: 100svh; height: auto; overflow: visible; padding: 24px; }
+.community-fixture-header { max-width: 1000px; margin: 0 auto 24px; }
+.community-fixture-header h1 { font-size: 24px; margin: 0 0 12px; }
+.community-fixture-header p { font-size: 12px; line-height: 1.8; }
+.community-fixture-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.community-fixture-controls button { min-height: 44px; padding: 10px 16px; border-radius: 14px; background: #dbe5d2; }
+.community-fixture-controls button[aria-pressed='true'] { background: #4d6553; color: #fffaf0; }
+.community-fixture-controls button:focus-visible { outline: 2px solid #0b59ad; outline-offset: 2px; }
+.community-fixture-dock { max-width: 100%; margin: 0 auto; }
+.community-fixture-dock .community-viewport { height: min(65svh, 640px); min-height: 220px; }
+@media (max-width: 600px) { .community-fixture-shell { padding: 16px; } }

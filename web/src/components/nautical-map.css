@@ -1,0 +1,1718 @@
+.app-shell.nautical-map {
+  /* 图廓内圈（.chart-frame）的位置。所有边距锚点都以这条实体线为基准，不是视口：
+     --nautical-edge = 内圈 inset + 到内圈的间距。窄屏只允许压「到内圈的间距」，
+     内圈本身已由 .chart-frame 的 inset 决定，不能把两者一起压，否则元素会压到线上。 */
+  --nautical-frame-inset: 14px;
+  --nautical-frame-gap: 26px;
+  --nautical-cap: 64px;
+  --map-controls-width: var(--nautical-cap);
+  --map-controls-clearance: 12px;
+  --lwc-control-rest: var(--lwc-shape-full, 9999px);
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  --lwc-control-selected: var(--lwc-shape-lg, 16px);
+  /* Globe center is edge + cap / 2; the cap-wide right rail mirrors that center. */
+  --map-controls-inset: calc(var(--nautical-frame-inset) + var(--nautical-frame-gap));
+  --nautical-edge: var(--map-controls-inset);
+  --nautical-rail-width: var(--map-controls-width);
+  --nautical-compact-target: max(44px, var(--lwc-target));
+  --nautical-dock: calc(52px + env(safe-area-inset-bottom, 0px));
+  --nautical-bar-bottom: calc(var(--nautical-edge) + var(--nautical-cap));
+  --nautical-floor: calc(var(--nautical-dock) + var(--nautical-edge));
+  --nautical-stack: calc(var(--nautical-floor) + 56px);
+  --nautical-panel-top: calc(var(--nautical-bar-bottom) + 12px);
+  --nautical-header-gap: 16px;
+  --map-controls-bottom: var(--nautical-stack);
+  --nautical-route: var(--lwc-route, var(--lwc-md-sys-color-primary));
+  --nautical-beacon: var(--lwc-beacon, var(--lwc-md-sys-color-primary));
+  --nautical-success: var(--lwc-success, var(--lwc-md-sys-color-primary));
+  --nautical-display: var(--lwc-font-display, 'Songti SC', 'Noto Serif SC', SimSun, serif);
+  --nautical-sans: var(--lwc-font-sans, 'Atkinson Hyperlegible Next', 'Microsoft YaHei', sans-serif);
+  --nautical-mono: var(--lwc-font-mono, 'Chivo Mono', 'Microsoft YaHei', monospace);
+  background: var(--lwc-md-sys-color-surface);
+  color: var(--lwc-md-sys-color-on-surface);
+  font-family: var(--nautical-sans);
+}
+
+/* Share one stacking context with the rail, keeping panels above it on desktop. */
+.app-shell.nautical-map .map-scene {
+  isolation: auto;
+  z-index: auto;
+}
+
+.app-shell.nautical-map :where(button, a, input, [tabindex]):focus-visible {
+  outline: 3px solid var(--lwc-md-sys-color-primary);
+  outline-offset: 2px;
+}
+
+.app-shell.nautical-map .map-canvas {
+  z-index: auto;
+  overscroll-behavior: none;
+}
+
+.app-shell.nautical-map .map-vignette {
+  z-index: 0;
+  pointer-events: none;
+}
+
+.app-shell.nautical-map .world-map {
+  background: var(--lwc-sea, var(--map-ocean-center, var(--lwc-md-sys-color-surface)));
+}
+
+.app-shell.nautical-map .world-map stop:first-of-type {
+  stop-color: var(--lwc-sea, var(--map-ocean-center, var(--lwc-md-sys-color-surface)));
+}
+
+.app-shell.nautical-map .world-map stop:last-of-type {
+  stop-color: color-mix(in srgb, var(--lwc-sea, var(--map-ocean-edge, var(--lwc-md-sys-color-surface))) 92%, var(--lwc-md-sys-color-surface));
+}
+
+.app-shell.nautical-map .world-map:focus-visible {
+  outline: 3px solid var(--lwc-md-sys-color-primary) !important;
+  outline-offset: -3px !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lwc-md-sys-color-primary) 50%, transparent) !important;
+}
+
+.app-shell.nautical-map .map-graticule {
+  stroke: color-mix(in srgb, var(--nautical-route) 22%, var(--lwc-md-sys-color-outline-variant));
+  opacity: .48;
+}
+
+.app-shell.nautical-map .map-land {
+  fill: var(--lwc-land, var(--land));
+  stroke: var(--lwc-land-line, var(--land-outline));
+  stroke-width: .7;
+}
+
+.app-shell.nautical-map .map-coastline {
+  stroke: var(--lwc-land-line, var(--land-outline));
+}
+
+.app-shell.nautical-map .map-china-boundary {
+  stroke: var(--nautical-route);
+  stroke-width: 1.05;
+}
+
+.app-shell.nautical-map .map-province-boundary {
+  stroke: color-mix(in srgb, var(--nautical-route) 48%, var(--lwc-md-sys-color-outline));
+}
+
+.app-shell.nautical-map .map-continent-label,
+.app-shell.nautical-map .map-ocean-label,
+.app-shell.nautical-map .footer-tagline {
+  font-family: var(--lwc-font-hand);
+  font-style: normal;
+}
+
+.app-shell.nautical-map .map-zoom-level,
+.app-shell.nautical-map .map-readout,
+.app-shell.nautical-map .tour-summary > strong,
+.app-shell.nautical-map .city-card-data strong {
+  font-family: var(--nautical-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.app-shell.nautical-map .map-continent-label {
+  fill: color-mix(in srgb, var(--lwc-md-sys-color-on-surface-variant) 76%, transparent);
+  letter-spacing: 2.6px;
+}
+
+.app-shell.nautical-map .map-ocean-label {
+  fill: color-mix(in srgb, var(--nautical-route) 72%, var(--lwc-md-sys-color-outline));
+}
+
+.app-shell.nautical-map .map-city-hit-target {
+  r: 24px;
+}
+
+.app-shell.nautical-map .map-city-dot {
+  r: 4.5px;
+  fill: var(--nautical-beacon);
+  stroke: var(--lwc-md-sys-color-surface);
+  stroke-width: 2.4;
+}
+
+.app-shell.nautical-map .map-city-marker.is-tour-point .map-city-dot,
+.app-shell.nautical-map .map-city-marker.is-selected .map-city-dot {
+  r: 7px;
+  fill: var(--nautical-route);
+}
+
+.app-shell.nautical-map .map-city-ring,
+.app-shell.nautical-map .map-city-pulse {
+  stroke: var(--nautical-route);
+}
+
+.app-shell.nautical-map .map-city-focus-ring {
+  stroke: var(--lwc-md-sys-color-primary);
+  stroke-width: 3;
+}
+
+.app-shell.nautical-map :is(.map-city-label, .map-selected-caption) {
+  font-family: var(--nautical-display);
+  font-variation-settings: 'SOFT' 100;
+}
+
+.app-shell.nautical-map .map-city-label {
+  fill: var(--lwc-md-sys-color-on-surface);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+
+.app-shell.nautical-map .map-marker-target:focus-visible {
+  outline: none;
+}
+
+.app-shell.nautical-map .chart-frame {
+  position: absolute;
+  inset: var(--nautical-frame-inset);
+  z-index: 4;
+  pointer-events: none;
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-on-surface-variant) 48%, transparent);
+  border-radius: 7px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lwc-md-sys-color-surface) 36%, transparent);
+}
+
+.app-shell.nautical-map .chart-frame::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline-variant) 78%, transparent);
+  border-radius: 11px;
+}
+
+.app-shell.nautical-map .chart-frame i {
+  position: absolute;
+  inline-size: 13px;
+  block-size: 13px;
+  border: 2px solid var(--nautical-route);
+}
+
+.app-shell.nautical-map .chart-frame i:nth-of-type(1) {
+  top: -7px;
+  left: -7px;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.app-shell.nautical-map .chart-frame i:nth-of-type(2) {
+  top: -7px;
+  right: -7px;
+  border-left: 0;
+  border-bottom: 0;
+}
+
+.app-shell.nautical-map .chart-frame i:nth-of-type(3) {
+  bottom: -7px;
+  left: -7px;
+  border-right: 0;
+  border-top: 0;
+}
+
+.app-shell.nautical-map .chart-frame i:nth-of-type(4) {
+  bottom: -7px;
+  right: -7px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.app-shell.nautical-map .editorial {
+  position: absolute;
+  top: auto;
+  bottom: var(--nautical-stack);
+  left: var(--nautical-edge);
+  z-index: 5;
+  max-inline-size: min(
+    34rem,
+    calc(100% - 2 * var(--nautical-edge) - var(--nautical-cap) - var(--map-controls-clearance))
+  );
+  pointer-events: none;
+  transition:
+    opacity 160ms ease,
+    transform var(--spring-fast-ms, 400ms) var(--spring-fast, ease),
+    visibility 0s linear 0s;
+}
+
+.app-shell.nautical-map .editorial > * {
+  pointer-events: auto;
+}
+
+.app-shell.nautical-map .tour-summary {
+  color: var(--nautical-route);
+}
+
+.app-shell.nautical-map .tour-summary > strong {
+  font-weight: 520;
+}
+
+.app-shell.nautical-map .tour-summary-rule {
+  background: color-mix(in srgb, var(--nautical-route) 28%, var(--lwc-md-sys-color-outline-variant));
+}
+
+.app-shell.nautical-map.has-selected-city .editorial {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  pointer-events: none;
+  transition:
+    opacity 160ms ease,
+    transform var(--spring-fast-ms, 400ms) var(--spring-fast, ease),
+    visibility 0s linear 160ms;
+}
+
+/* 公演日程：整块向左滑出，右缘留书签。底边停在计数器之上。 */
+.app-shell.nautical-map {
+  --schedule-rail-gap: 4.75rem;
+  --schedule-bookmark-w: 44px;
+  --schedule-bookmark-h: 7rem;
+}
+
+.app-shell.nautical-map:not(.has-selected-city):has(.tour-summary--next) {
+  --schedule-rail-gap: 7.5rem;
+}
+
+.app-shell.nautical-map .schedule-rail {
+  --sheet-w: min(22rem, 34vw);
+  position: absolute;
+  z-index: 12;
+  inset-block-start: var(--nautical-panel-top);
+  inset-block-end: calc(var(--nautical-stack) + var(--schedule-rail-gap));
+  inset-inline-start: var(--nautical-edge);
+  display: flex;
+  align-items: stretch;
+  inline-size: calc(var(--sheet-w) + var(--schedule-bookmark-w));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  pointer-events: none;
+  overflow: visible;
+  translate: 0 0;
+  transition: translate var(--spring-default-ms, 450ms) var(--spring-default, ease);
+}
+
+.app-shell.nautical-map .schedule-rail[data-state='closed'] {
+  translate: calc(-1 * (var(--nautical-edge) + var(--sheet-w))) 0;
+}
+
+.app-shell.nautical-map .schedule-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 41;
+  background: color-mix(in srgb, var(--lwc-md-sys-color-on-surface) 22%, transparent);
+}
+
+.app-shell.nautical-map .schedule-rail[aria-modal='true'] {
+  z-index: 42;
+  inset-block-end: var(--nautical-floor);
+}
+
+.app-shell.nautical-map .schedule-rail-sheet {
+  flex: none;
+  inline-size: var(--sheet-w);
+  min-block-size: 0;
+  block-size: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  overflow: hidden;
+  pointer-events: auto;
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline) 36%, transparent);
+  border-radius: var(--lwc-shape-xl-inc, 32px);
+  background-color: var(--glass, color-mix(in srgb, var(--lwc-md-sys-color-surface) 92%, transparent));
+  box-shadow: var(--glass-shadow, 0 24px 70px color-mix(in srgb, var(--lwc-md-sys-color-on-surface) 18%, transparent));
+  -webkit-backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  transition: border-radius var(--spring-fast-ms, 400ms) var(--spring-fast, ease);
+}
+
+.app-shell.nautical-map .schedule-rail:has(.schedule-bookmark:active) .schedule-rail-sheet {
+  border-start-end-radius: var(--lwc-shape-lg, 16px);
+  border-end-end-radius: var(--lwc-shape-lg, 16px);
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .performance-schedule {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-block-size: 0;
+  gap: 8px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-list {
+  max-height: none;
+  max-block-size: none;
+  flex: 1 1 auto;
+  min-block-size: 0;
+  /* 行轨按内容高度排，不把边栏剩余空间分给行。grid 默认 grid-auto-rows: auto
+     会拉伸轨道，条目又固定 64px，命中少于满屏时每条下面就留出大片空白。 */
+  grid-auto-rows: max-content;
+  align-content: start;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .search-field {
+  flex-shrink: 0;
+  min-inline-size: 0;
+  border-radius: var(--lwc-shape-full, 9999px);
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .search-field:focus-within {
+  border-color: var(--lwc-md-sys-color-primary);
+  outline: 3px solid var(--lwc-md-sys-color-primary);
+  outline-offset: -3px;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .search-field input:focus,
+.app-shell.nautical-map .schedule-rail-sheet .search-field input:focus-visible {
+  outline: none;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .search-field:active {
+  border-radius: var(--lwc-shape-sm, 8px);
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record {
+  display: grid;
+  grid-template-columns: 5.75rem minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: center;
+  block-size: 64px;
+  min-block-size: 64px;
+  max-block-size: 64px;
+  padding: 8px 12px;
+  overflow: hidden;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record-when,
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record-what {
+  display: grid;
+  min-inline-size: 0;
+  min-block-size: 0;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record-when {
+  font: 11px/1.35 var(--nautical-sans);
+  font-variant-numeric: tabular-nums;
+  color: var(--nautical-route);
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record-when time {
+  font-family: var(--nautical-mono);
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record-when > span {
+  overflow: hidden;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record-what > strong,
+.app-shell.nautical-map .schedule-rail-sheet .schedule-venue {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-record-what > strong {
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.app-shell.nautical-map .schedule-rail-sheet .schedule-venue {
+  display: block;
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.app-shell.nautical-map .schedule-rail .schedule-bookmark {
+  --bk-tl: var(--lwc-shape-xs, 4px);
+  --bk-tr: var(--lwc-shape-lg, 16px);
+  --bk-br: var(--lwc-shape-xl, 28px);
+  --bk-bl: var(--lwc-shape-xs, 4px);
+  border-radius: var(--bk-tl) var(--bk-tr) var(--bk-br) var(--bk-bl);
+  flex: none;
+  align-self: flex-start;
+  inline-size: var(--schedule-bookmark-w);
+  block-size: var(--schedule-bookmark-h);
+  margin-block-start: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-block: 12px;
+  color: var(--lwc-md-sys-color-on-primary);
+  background-color: var(--lwc-md-sys-color-primary);
+  border-start-start-radius: var(--bk-tl);
+  border-start-end-radius: var(--bk-tr);
+  border-end-end-radius: var(--bk-br);
+  border-end-start-radius: var(--bk-bl);
+  box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 1px 3px 1px rgb(0 0 0 / .15);
+  pointer-events: auto;
+}
+
+.app-shell.nautical-map .schedule-rail .schedule-bookmark:active {
+  --bk-tl: 2px;
+  --bk-tr: var(--lwc-shape-sm, 8px);
+  --bk-br: var(--lwc-shape-md, 12px);
+  --bk-bl: 2px;
+  border-radius: var(--bk-tl) var(--bk-tr) var(--bk-br) var(--bk-bl);
+}
+
+.app-shell.nautical-map .schedule-bookmark:focus-visible {
+  outline: 3px solid var(--lwc-md-sys-color-primary);
+  outline-offset: 2px;
+}
+
+.app-shell.nautical-map .schedule-bookmark-chev {
+  rotate: 90deg;
+  transition: rotate var(--spring-fast-ms, 400ms) var(--spring-fast, ease);
+}
+
+.app-shell.nautical-map .schedule-bookmark-label {
+  font-size: 12px;
+  font-weight: 650;
+  writing-mode: vertical-rl;
+  letter-spacing: .18em;
+}
+
+.app-shell.nautical-map .schedule-rail[data-state='closed'] .schedule-bookmark {
+  --bk-tl: 0;
+  --bk-bl: 0;
+  --bk-tr: var(--lwc-shape-xl, 28px);
+  --bk-br: var(--lwc-shape-lg-inc, 20px);
+  border-radius: var(--bk-tl) var(--bk-tr) var(--bk-br) var(--bk-bl);
+}
+
+.app-shell.nautical-map .schedule-rail[data-state='closed'] .schedule-bookmark:active {
+  --bk-tl: 0;
+  --bk-bl: 0;
+  --bk-tr: var(--lwc-shape-md, 12px);
+  --bk-br: var(--lwc-shape-sm, 8px);
+  border-radius: var(--bk-tl) var(--bk-tr) var(--bk-br) var(--bk-bl);
+}
+
+.app-shell.nautical-map .schedule-rail[data-state='closed'] .schedule-bookmark-chev {
+  rotate: -90deg;
+}
+
+.app-shell.nautical-map .map-controls {
+  position: absolute;
+  bottom: var(--map-controls-bottom);
+  right: var(--map-controls-inset);
+  width: var(--nautical-rail-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 7px;
+  z-index: 8;
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline-variant) 42%, transparent);
+  border-radius: var(--lwc-shape-xl, 28px);
+  background-color: var(--glass, color-mix(in srgb, var(--lwc-md-sys-color-surface) 82%, transparent));
+  background-image:
+    linear-gradient(
+      155deg,
+      color-mix(in srgb, var(--lwc-md-sys-color-surface) 18%, transparent),
+      color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 12%, transparent)
+    );
+  box-shadow: var(--glass-shadow, 0 12px 38px color-mix(in srgb, var(--lwc-md-sys-color-on-surface) 12%, transparent));
+  -webkit-backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  transition: transform var(--spring-fast-ms, 400ms) var(--spring-fast, ease);
+}
+
+.app-shell.nautical-map .map-control-button {
+  --lwc-control-rest: 50%;
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  --lwc-control-selected: var(--lwc-shape-lg, 16px);
+  inline-size: 48px;
+  block-size: 48px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  border-radius: var(--lwc-control-rest);
+  background-color: transparent;
+  color: var(--lwc-md-sys-color-on-surface);
+}
+
+.app-shell.nautical-map .map-control-button:is(.is-active, [aria-expanded='true']) {
+  border-radius: var(--lwc-control-selected);
+  background-color: var(--lwc-md-sys-color-primary-container);
+  color: var(--lwc-md-sys-color-on-primary-container);
+}
+
+.app-shell.nautical-map .map-control-button:disabled {
+  opacity: .32;
+}
+
+.app-shell.nautical-map .map-home-button svg {
+  inline-size: 25px;
+  block-size: 25px;
+}
+
+.app-shell.nautical-map .map-zoom-level {
+  min-block-size: 18px;
+  padding: 1px 0 2px;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 11px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .map-canvas:has(.world-map:focus-visible) .map-zoom-level {
+  color: var(--lwc-md-sys-color-primary);
+}
+
+.app-shell.nautical-map .map-control-separator {
+  inline-size: 28px;
+  block-size: 1px;
+  margin: 4px 0;
+  background: var(--lwc-md-sys-color-outline-variant);
+  flex: 0 0 1px;
+}
+
+.app-shell.nautical-map .floating-panel {
+  top: var(--nautical-panel-top);
+  right: var(--nautical-edge);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  max-block-size: calc(100dvh - var(--nautical-panel-top) - var(--nautical-floor) - 12px);
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline) 36%, transparent);
+  border-radius: var(--lwc-shape-xl-inc);
+  box-shadow: var(--glass-shadow, 0 24px 70px color-mix(in srgb, var(--lwc-md-sys-color-on-surface) 18%, transparent));
+  -webkit-backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  transform-origin: top right;
+  animation: nautical-panel-in var(--spring-fast-ms, 400ms) var(--spring-fast, ease) both;
+}
+
+.app-shell.nautical-map .panel-heading {
+  flex: 0 0 auto;
+  align-items: center;
+  margin: 0;
+  padding: 20px 18px 12px 24px;
+}
+
+.app-shell.nautical-map .floating-panel-body {
+  flex: 1 1 auto;
+  min-block-size: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 24px 24px;
+}
+
+.app-shell.nautical-map .panel-heading h2 {
+  margin: 0;
+  font-family: var(--nautical-display);
+  font-variation-settings: 'SOFT' 100;
+  font-weight: 500;
+}
+
+.app-shell.nautical-map .panel-close {
+  --lwc-control-rest: 50%;
+  inline-size: var(--nautical-compact-target);
+  block-size: var(--nautical-compact-target);
+  border-radius: var(--lwc-control-rest);
+}
+
+.app-shell.nautical-map :is(.panel-close, .city-card-close):active {
+  transform: none;
+}
+
+.app-shell.nautical-map .search-field {
+  border: 1px solid transparent;
+  background: color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 92%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 34%, transparent);
+}
+
+.app-shell.nautical-map .search-field:focus-within {
+  border-color: color-mix(in srgb, var(--lwc-md-sys-color-primary) 54%, transparent);
+  background: var(--lwc-md-sys-color-primary-container);
+}
+
+.app-shell.nautical-map .layer-icon {
+  border: 0;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--lwc-md-sys-color-secondary-container) 72%, transparent);
+  color: var(--lwc-md-sys-color-on-secondary-container);
+}
+
+.app-shell.nautical-map .palette-style-section,
+.app-shell.nautical-map .glass-style-section {
+  display: grid;
+  gap: 10px;
+  padding-block: 4px 18px;
+  margin-block-end: 10px;
+  border-block-end: 1px solid var(--lwc-md-sys-color-outline-variant);
+}
+
+.app-shell.nautical-map .layer-row {
+  gap: 12px;
+}
+
+.app-shell.nautical-map .layer-row strong {
+  font-weight: 650;
+}
+
+.app-shell.nautical-map .fixed-badge {
+  color: var(--nautical-success);
+}
+
+.app-shell.nautical-map .data-notice {
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--nautical-route) 22%, var(--lwc-md-sys-color-outline-variant));
+  border-radius: var(--lwc-shape-md, 12px);
+  background: color-mix(in srgb, var(--nautical-route) 7%, var(--lwc-md-sys-color-surface-container));
+  color: var(--lwc-md-sys-color-on-surface);
+}
+
+.app-shell.nautical-map .data-notice > svg {
+  inline-size: 16px;
+  block-size: 16px;
+  margin-top: 1px;
+  color: var(--nautical-route);
+}
+
+.app-shell.nautical-map .data-notice a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-block-size: 0;
+  min-height: 0;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.35;
+  text-underline-offset: 2px;
+}
+
+.app-shell.nautical-map .data-notice a svg {
+  inline-size: 14px;
+  block-size: 14px;
+  flex: none;
+}
+
+.app-shell.nautical-map .data-notice p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.55;
+  text-wrap: pretty;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+}
+
+.app-shell.nautical-map .source-attribution {
+  min-inline-size: 0;
+  flex-wrap: wrap;
+}
+
+.app-shell.nautical-map .city-card {
+  --city-card-border-width: 1px;
+  position: absolute;
+  right: calc(var(--nautical-edge) + var(--nautical-rail-width) + var(--map-controls-clearance));
+  top: var(--nautical-panel-top);
+  width: 296px;
+  z-index: 15;
+  max-block-size: none;
+  padding: 0;
+  overflow: visible;
+  border: var(--city-card-border-width) solid color-mix(in srgb, var(--lwc-md-sys-color-on-surface-variant) 66%, transparent);
+  border-radius: 6px;
+  background: var(--lwc-md-sys-color-surface);
+  box-shadow: var(--shadow);
+  transform-origin: top right;
+  animation: nautical-sheet-in var(--spring-fast-ms, 400ms) var(--spring-fast, ease) both;
+}
+
+.app-shell.nautical-map .city-card::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline-variant) 82%, transparent);
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+.app-shell.nautical-map .city-card-inner {
+  position: relative;
+  max-block-size: calc(100dvh - var(--nautical-panel-top) - var(--nautical-stack) - 2 * var(--city-card-border-width));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 18px 22px 21px;
+}
+
+.app-shell.nautical-map .city-card-corner {
+  position: absolute;
+  inline-size: 13px;
+  block-size: 13px;
+  z-index: 1;
+  border: 2px solid var(--nautical-route);
+  pointer-events: none;
+}
+
+.app-shell.nautical-map .city-card-corner:nth-of-type(1) {
+  top: -9px;
+  left: -9px;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.app-shell.nautical-map .city-card-corner:nth-of-type(2) {
+  top: -9px;
+  right: -9px;
+  border-left: 0;
+  border-bottom: 0;
+}
+
+.app-shell.nautical-map .city-card-corner:nth-of-type(3) {
+  bottom: -9px;
+  left: -9px;
+  border-right: 0;
+  border-top: 0;
+}
+
+.app-shell.nautical-map .city-card-corner:nth-of-type(4) {
+  right: -9px;
+  bottom: -9px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.app-shell.nautical-map .city-card-close {
+  inline-size: var(--nautical-compact-target);
+  block-size: var(--nautical-compact-target);
+  flex-shrink: 0;
+}
+
+.app-shell.nautical-map .city-card-title h2 {
+  font-family: var(--nautical-display);
+  font-variation-settings: 'SOFT' 100;
+  font-weight: 500;
+}
+
+.app-shell.nautical-map .city-card-data {
+  border-top-color: color-mix(in srgb, var(--lwc-md-sys-color-outline) 42%, transparent);
+}
+
+.app-shell.nautical-map .city-card-data small {
+  font-family: var(--nautical-sans);
+  font-size: 11px;
+  letter-spacing: 0;
+}
+
+.app-shell.nautical-map .selected-tour-list button {
+  --lwc-control-rest: var(--lwc-shape-lg, 16px);
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr) auto;
+  column-gap: 12px;
+  align-items: center;
+  min-block-size: 64px;
+  border: 0;
+  border-radius: var(--lwc-control-rest);
+  padding: 10px 14px;
+  background-color: color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 58%, transparent);
+}
+
+@media (hover: hover) {
+  .app-shell.nautical-map .selected-tour-list button:hover:not(:active) {
+    border-radius: var(--lwc-shape-md, 12px);
+  }
+}
+
+.app-shell.nautical-map .selected-tour-list button:focus-visible {
+  outline: 3px solid var(--lwc-md-sys-color-primary);
+  outline-offset: -3px;
+}
+
+.app-shell.nautical-map .selected-tour-when,
+.app-shell.nautical-map .selected-tour-what {
+  display: grid;
+  gap: 2px;
+  min-inline-size: 0;
+}
+
+.app-shell.nautical-map .selected-tour-when time {
+  font: 500 11px/1.35 var(--nautical-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--nautical-route);
+}
+
+.app-shell.nautical-map .selected-tour-when > span {
+  overflow: hidden;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 11px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .selected-tour-what strong {
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .selected-tour-venue {
+  overflow: hidden;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 11px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .selected-tour-chev {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+}
+
+.app-shell.nautical-map .city-card-inner .selected-tour-list {
+  max-block-size: none;
+  overflow: visible;
+}
+
+.app-shell.nautical-map .selected-tour-list button[aria-current='true'] {
+  background-color: var(--lwc-md-sys-color-primary-container);
+  color: var(--lwc-md-sys-color-on-primary-container);
+  box-shadow: none;
+}
+
+.app-shell.nautical-map .selected-tour-list button[aria-current='true'] .selected-tour-what strong,
+.app-shell.nautical-map .schedule-record[aria-pressed='true'] .schedule-record-what strong {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.app-shell.nautical-map .selected-tour-list button[aria-current='true'] :is(.selected-tour-when time, .selected-tour-when > span, .selected-tour-venue, .selected-tour-chev) {
+  color: var(--lwc-md-sys-color-on-primary-container);
+}
+
+/* 城市面板的两视图：列表 ↔ 单场详情 */
+.app-shell.nautical-map .city-card-section-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-block: 18px 10px;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 11px;
+  letter-spacing: .04em;
+}
+
+.app-shell.nautical-map .city-card-section-label::after {
+  content: '';
+  flex: 1;
+  block-size: 1px;
+  background: var(--lwc-md-sys-color-outline-variant);
+}
+
+.app-shell.nautical-map .city-card-back {
+  --lwc-control-rest: var(--lwc-shape-full, 9999px);
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-start: 18px;
+  padding: 0 16px 0 12px;
+  min-block-size: var(--nautical-compact-target);
+  border: 1px solid var(--lwc-md-sys-color-outline-variant);
+  border-radius: var(--lwc-control-rest);
+  background: transparent;
+  font-size: 12px;
+}
+
+.app-shell.nautical-map .city-card-detail {
+  display: grid;
+  gap: 16px;
+  margin-block-start: 16px;
+}
+
+.app-shell.nautical-map .city-card-detail-head {
+  display: grid;
+  gap: 6px;
+}
+
+.app-shell.nautical-map .city-card-detail-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.app-shell.nautical-map .city-card-detail-date {
+  font: 500 12px/1.35 var(--nautical-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--nautical-route);
+}
+
+.app-shell.nautical-map .city-card-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: var(--lwc-shape-full, 9999px);
+  background: color-mix(in srgb, var(--nautical-success) 16%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--nautical-success) 40%, transparent);
+  color: var(--nautical-success);
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.app-shell.nautical-map .city-card-status::before {
+  content: '';
+  inline-size: 5px;
+  block-size: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.app-shell.nautical-map .city-card-detail h3 {
+  margin: 0;
+  font-family: var(--nautical-display);
+  font-variation-settings: 'SOFT' 100;
+  font-size: 21px;
+  font-weight: 450;
+  line-height: 1.25;
+}
+
+.app-shell.nautical-map .city-card-detail-venue {
+  margin: 0;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 13px;
+}
+
+.app-shell.nautical-map .city-card-facts {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px 16px;
+  margin: 0;
+  padding-block-start: 14px;
+  border-block-start: 1px solid var(--lwc-md-sys-color-outline-variant);
+}
+
+.app-shell.nautical-map .city-card-facts dt {
+  padding-block-start: 2px;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .city-card-facts dd {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.app-shell.nautical-map .city-card-facts + .city-card-section-label {
+  margin-block: 2px 0;
+}
+
+.app-shell.nautical-map .city-card-sources {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-shell.nautical-map .city-card-sources a {
+  --lwc-control-rest: var(--lwc-shape-md, 12px);
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: var(--lwc-control-rest);
+  background: color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 44%, transparent);
+  color: var(--lwc-md-sys-color-primary);
+  font-size: 12px;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.app-shell.nautical-map .city-card-sources a:hover {
+  background: var(--lwc-md-sys-color-surface-container);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.app-shell.nautical-map .city-card-source-index {
+  flex: none;
+  font: 500 11px/1.6 var(--nautical-mono);
+  color: var(--lwc-md-sys-color-on-surface-variant);
+}
+
+.app-shell.nautical-map .city-card-source-text {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.app-shell.nautical-map .city-card-sources svg {
+  flex: none;
+  margin-inline-start: auto;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+}
+
+.app-shell.nautical-map .city-card-cta {
+  --lwc-control-rest: var(--lwc-shape-full, 9999px);
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 48px;
+  padding: 0 20px;
+  border-radius: var(--lwc-control-rest);
+  background: var(--lwc-md-sys-color-primary);
+  color: var(--lwc-md-sys-color-on-primary);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.app-shell.nautical-map .city-card-cta:hover {
+  border-radius: var(--lwc-shape-lg, 16px);
+  background: color-mix(in srgb, var(--lwc-md-sys-color-primary) 88%, white);
+}
+
+.app-shell.nautical-map :is(.city-card-cta, .city-card-sources a):active {
+  border-radius: var(--lwc-control-press);
+}
+
+/* 外链动作的悬停反馈落在图标上，与按钮自身的底色变化区分开 */
+.app-shell.nautical-map .city-card-cta svg {
+  flex: none;
+  transition: translate 200ms var(--lwc-fx);
+}
+
+.app-shell.nautical-map .city-card-cta:hover svg {
+  translate: 1px -1px;
+}
+
+.app-shell.nautical-map .city-card-cta-note {
+  margin: 0;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 11px;
+}
+
+.app-shell.nautical-map .visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.app-shell.nautical-map .map-footer {
+  right: var(--nautical-edge);
+  bottom: var(--nautical-floor);
+  left: var(--nautical-edge);
+  z-index: 6;
+  min-inline-size: 0;
+  pointer-events: none;
+}
+
+.app-shell.nautical-map .map-legend {
+  min-inline-size: 0;
+  flex: 1 1 auto;
+}
+
+.app-shell.nautical-map .legend-dot {
+  background: var(--nautical-route);
+}
+
+.app-shell.nautical-map .map-readout {
+  min-inline-size: 17em;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.app-shell.nautical-map .data-status {
+  flex: 0 1 auto;
+  min-block-size: 44px;
+  pointer-events: auto;
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline-variant) 42%, transparent);
+  background-color: var(--glass);
+  backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+}
+
+.appearance-root[data-glass-style='liquid'] .app-shell.nautical-map .schedule-rail-sheet {
+  background-color: color-mix(in srgb, var(--lwc-md-sys-color-surface) 86%, transparent);
+}
+
+.appearance-root[data-glass-style='translucent'] .app-shell.nautical-map :is(.map-controls, .floating-panel, .schedule-rail-sheet, .data-status),
+.appearance-root[data-glass-renderer='opaque'] .app-shell.nautical-map :is(.map-controls, .floating-panel, .schedule-rail-sheet, .data-status) {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.appearance-root[data-glass-renderer='opaque'] .app-shell.nautical-map :is(.map-controls, .floating-panel, .schedule-rail-sheet, .data-status) {
+  background-color: var(--lwc-md-sys-color-surface);
+  background-image: none;
+  box-shadow: var(--glass-shadow, var(--shadow));
+}
+
+.app-shell.nautical-map .data-status > .status-dot {
+  background: var(--nautical-route);
+}
+
+.app-shell.nautical-map .data-status-label {
+  white-space: nowrap;
+}
+
+/* 窄屏保留完整读数，链接用简称。 */
+.app-shell.nautical-map .data-status-label-short {
+  display: none;
+}
+
+@keyframes nautical-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nautical-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1000px) {
+  .app-shell.nautical-map {
+    /* 只收到内圈的间距，不动内圈本身 */
+    --nautical-frame-gap: 18px;
+  }
+
+  .app-shell.nautical-map .city-card {
+    width: 262px;
+  }
+}
+
+@media (max-width: 720px) {
+  .app-shell.nautical-map {
+    --nautical-frame-inset: 8px;
+    --nautical-frame-gap: 16px;
+    --nautical-cap: 56px;
+    --nautical-header-gap: 8px;
+    /* Keep the card top below the 27% city pin with a 40px label clearance. */
+    --map-city-card-max-block-size: calc(73dvh - 40px - var(--nautical-stack));
+  }
+
+  .app-shell.nautical-map .editorial {
+    display: block;
+  }
+
+  .app-shell.nautical-map .tour-summary {
+    margin: 9px 0 0;
+  }
+
+  .app-shell.nautical-map .tour-summary > strong {
+    font-size: 28px;
+  }
+
+  .app-shell.nautical-map .map-controls {
+    gap: 1px;
+    padding: 5px 3px;
+  }
+
+  .app-shell.nautical-map .map-control-button {
+    inline-size: var(--nautical-compact-target);
+    block-size: var(--nautical-compact-target);
+    flex-basis: var(--nautical-compact-target);
+  }
+
+  .app-shell.nautical-map .floating-panel.panel-layers {
+    top: var(--nautical-panel-top);
+    bottom: auto;
+    left: var(--nautical-edge);
+    right: var(--nautical-edge);
+    width: auto;
+    max-inline-size: calc(100dvw - 2 * var(--nautical-edge));
+    max-block-size: calc(100dvh - var(--nautical-panel-top) - var(--nautical-floor) - 12px);
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .app-shell.nautical-map .panel-heading {
+    margin: 0;
+    padding: 16px 14px 10px 20px;
+  }
+
+  .app-shell.nautical-map .floating-panel-body {
+    padding: 4px 20px 20px;
+  }
+
+  .app-shell.nautical-map .panel-heading h2 {
+    font-size: 19px;
+    overflow-wrap: anywhere;
+  }
+
+  .app-shell.nautical-map .city-card {
+    top: auto;
+    right: calc(var(--nautical-edge) + var(--nautical-rail-width) + var(--map-controls-clearance));
+    bottom: var(--nautical-stack);
+    left: var(--nautical-edge);
+    width: auto;
+  }
+
+  .app-shell.nautical-map .city-card-inner {
+    max-block-size: calc(var(--map-city-card-max-block-size) - 2 * var(--city-card-border-width));
+    padding: 11px 18px 17px;
+  }
+
+  .app-shell.nautical-map .city-card-title > div,
+  .app-shell.nautical-map .selected-tour-list button {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .app-shell.nautical-map .city-card-title h2 {
+    font-size: 26px;
+  }
+
+  .app-shell.nautical-map .map-footer {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px 10px;
+  }
+
+  .app-shell.nautical-map .map-legend {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .app-shell.nautical-map .footer-divider,
+  .app-shell.nautical-map .footer-tagline {
+    display: none;
+  }
+
+  .app-shell.nautical-map .map-readout {
+    min-inline-size: 0;
+  }
+
+  .app-shell.nautical-map .data-status {
+    min-block-size: 44px;
+    padding-inline: 9px;
+  }
+
+}
+
+@media (max-width: 380px) {
+  .app-shell.nautical-map .editorial {
+    max-inline-size: calc(100% - 2 * var(--nautical-edge) - var(--nautical-cap) - var(--map-controls-clearance));
+  }
+
+  .app-shell.nautical-map .footer-tagline {
+    display: none;
+  }
+
+  .app-shell.nautical-map .map-footer {
+    flex-wrap: nowrap;
+  }
+
+  .app-shell.nautical-map .map-legend {
+    flex: 1 1 0;
+    overflow: hidden;
+  }
+
+  .app-shell.nautical-map .legend-dot {
+    display: none;
+  }
+
+  .app-shell.nautical-map .map-readout {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .app-shell.nautical-map .data-status {
+    flex: 0 0 auto;
+  }
+
+  .app-shell.nautical-map .city-card-inner {
+    padding-inline: 10px;
+  }
+
+  .app-shell.nautical-map .selected-tour-list button,
+  .app-shell.nautical-map .schedule-rail-sheet .schedule-record {
+    grid-template-columns: minmax(0, 1fr);
+    block-size: auto;
+    max-block-size: none;
+    row-gap: 4px;
+  }
+
+  .app-shell.nautical-map .selected-tour-chev {
+    grid-column: 2;
+  }
+
+  .app-shell.nautical-map .selected-tour-when,
+  .app-shell.nautical-map .schedule-rail-sheet .schedule-record-when {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 4px;
+  }
+}
+
+/* 窄屏压缩策略：越窄越先砍装饰与留白，再缩图标与间距；
+   可读字号（含注记 ≥ 11px）和 44px 触控热区始终不缩。
+   480px 以下（含 320–390 主流手机）分两级收紧：480 收一级，380 再收一级。 */
+@media (max-width: 480px) {
+  /* 控件岛：外壳与分隔线收窄，按钮保持 44px 热区，只缩图标 */
+  .app-shell.nautical-map .map-controls {
+    gap: 0;
+    padding: 4px 2px;
+    border-radius: var(--lwc-shape-lg-inc, 20px);
+  }
+
+  .app-shell.nautical-map .map-control-separator {
+    inline-size: 22px;
+    margin: 3px 0;
+  }
+
+  .app-shell.nautical-map .map-home-button svg {
+    inline-size: 20px;
+    block-size: 20px;
+  }
+
+  .app-shell.nautical-map .map-control-button svg {
+    inline-size: 19px;
+    block-size: 19px;
+  }
+
+  .app-shell.nautical-map .map-readout {
+    letter-spacing: 0;
+  }
+
+  .app-shell.nautical-map .data-status {
+    min-block-size: 44px;
+    padding-inline: 8px;
+    gap: 5px;
+  }
+
+  .app-shell.nautical-map .data-status-label-full {
+    display: none;
+  }
+
+  .app-shell.nautical-map .data-status-label-short {
+    display: inline;
+  }
+
+  .app-shell.nautical-map {
+    --schedule-bookmark-h: 6rem;
+  }
+
+  .app-shell.nautical-map .schedule-bookmark {
+    margin-block-start: 20px;
+    gap: 6px;
+    padding-block: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .app-shell.nautical-map {
+    --schedule-bookmark-h: 5.25rem;
+  }
+
+  .app-shell.nautical-map .map-home-button svg {
+    inline-size: 18px;
+    block-size: 18px;
+  }
+
+  .app-shell.nautical-map .map-control-button svg {
+    inline-size: 17px;
+    block-size: 17px;
+  }
+
+  .app-shell.nautical-map .schedule-bookmark {
+    margin-block-start: 16px;
+  }
+}
+
+@media (max-width: 720px) and (max-height: 700px) {
+  .app-shell.nautical-map .editorial {
+    top: auto;
+    bottom: var(--nautical-stack);
+    padding: 0;
+    border-radius: 0;
+    background-color: transparent;
+  }
+
+  .app-shell.nautical-map .tour-summary {
+    margin-top: 5px;
+  }
+
+  .app-shell.nautical-map .tour-summary > strong {
+    font-size: 24px;
+  }
+
+  .app-shell.nautical-map .city-card {
+    top: auto;
+    bottom: var(--nautical-stack);
+  }
+
+}
+
+@media (min-width: 721px) {
+  .app-shell.nautical-map .floating-panel.panel-layers {
+    top: auto;
+    right: calc(var(--nautical-edge) + var(--nautical-rail-width) + var(--map-controls-clearance));
+    bottom: var(--nautical-stack);
+    left: auto;
+    width: 380px;
+    max-block-size: calc(100dvh - var(--nautical-panel-top) - var(--nautical-stack) - 12px);
+    transform-origin: bottom right;
+  }
+}
+
+@media (max-height: 480px) {
+  .app-shell.nautical-map {
+    /* The right column keeps the navigation end cap's centerline. */
+    --nautical-rail-width: calc(var(--nautical-cap) + 48px);
+    --nautical-stack: var(--nautical-floor);
+  }
+
+  .app-shell.nautical-map .map-controls {
+    display: grid;
+    grid-template-columns: repeat(2, var(--nautical-compact-target));
+    justify-content: center;
+    gap: 2px calc(48px - var(--nautical-compact-target));
+    padding: 4px 0;
+  }
+
+  .app-shell.nautical-map .map-control-button {
+    inline-size: var(--nautical-compact-target);
+    block-size: var(--nautical-compact-target);
+  }
+
+  .app-shell.nautical-map .map-zoom-level {
+    grid-column: 1 / -1;
+    justify-self: center;
+    min-block-size: 0;
+    padding: 1px 0;
+  }
+
+  .app-shell.nautical-map :is(.map-control-separator, .footer-tagline, .footer-divider) {
+    display: none;
+  }
+
+  .app-shell.nautical-map .map-footer {
+    right: calc(var(--nautical-edge) + var(--nautical-rail-width) + var(--map-controls-clearance));
+  }
+
+  .app-shell.nautical-map .editorial {
+    max-inline-size: calc(100% - 2 * var(--nautical-edge) - var(--nautical-rail-width) - var(--map-controls-clearance));
+  }
+
+  .app-shell.nautical-map .tour-summary {
+    margin: 4px 0 0;
+  }
+
+}
+
+@media (max-height: 480px) and (orientation: landscape) {
+  .app-shell.nautical-map {
+    --nautical-panel-top: calc(var(--nautical-bar-bottom) + 4px);
+  }
+
+  .app-shell.nautical-map .floating-panel {
+    max-block-size: calc(100dvh - var(--nautical-panel-top) - var(--nautical-floor) - 8px);
+    overflow: hidden;
+  }
+
+  .app-shell.nautical-map .floating-panel.panel-layers {
+    max-block-size: calc(100dvh - var(--nautical-panel-top) - var(--nautical-stack));
+  }
+
+  .app-shell.nautical-map .nautical-panel.floating-panel {
+    padding: 0;
+  }
+
+  .app-shell.nautical-map .panel-heading {
+    align-items: center;
+    gap: 4px;
+    margin: 0;
+    padding: 4px 10px 2px 16px;
+  }
+
+  .app-shell.nautical-map .panel-heading h2 {
+    font-size: 18px;
+  }
+
+  .app-shell.nautical-map .floating-panel-body {
+    padding: 0 16px 12px;
+  }
+
+  .app-shell.nautical-map .floating-panel :is(.palette-style-section, .glass-style-section) {
+    gap: 4px;
+    padding-block: 0 10px;
+    margin-block-end: 6px;
+  }
+
+  .app-shell.nautical-map .panel-layers :is(.palette-style-switch, .glass-style-switch) legend {
+    margin-block-end: 0;
+    font-size: 11px;
+    line-height: 1.2;
+  }
+
+  .app-shell.nautical-map .panel-layers .palette-follow-row {
+    min-block-size: var(--lwc-target);
+    padding-block: 0;
+  }
+
+  .app-shell.nautical-map .floating-panel .layer-row {
+    padding-block: 10px;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 720px) and (max-height: 360px) {
+  .app-shell.nautical-map .floating-panel.panel-layers {
+    top: auto;
+    right: calc(var(--nautical-edge) + var(--nautical-rail-width) + var(--map-controls-clearance));
+    bottom: var(--nautical-stack);
+    left: auto;
+    inline-size: min(380px, calc(100dvw - 2 * var(--nautical-edge) - var(--nautical-rail-width) - var(--map-controls-clearance)));
+    max-inline-size: none;
+    max-block-size: calc(100dvh - var(--nautical-stack) - var(--nautical-panel-top) - 4px);
+    transform-origin: bottom right;
+  }
+}
+
+@media (pointer: coarse) {
+  .app-shell.nautical-map .map-city-hit-target {
+    r: 24px;
+  }
+}
+
+@media (max-width: 720px) {
+  .app-shell.nautical-map .schedule-rail {
+    --sheet-w: min(22rem, calc(100dvw - 2 * var(--nautical-edge) - var(--schedule-bookmark-w)));
+  }
+}
+
+@media (max-height: 640px) {
+  .app-shell.nautical-map:has(.schedule-rail[data-state='open']) .editorial {
+    visibility: hidden;
+  }
+
+  .app-shell.nautical-map .schedule-rail {
+    inset-block-end: var(--nautical-floor);
+  }
+
+  .app-shell.nautical-map .schedule-rail .schedule-bookmark {
+    block-size: min(100%, var(--schedule-bookmark-h));
+    margin-block-start: 0;
+  }
+
+  .app-shell.nautical-map .schedule-rail-sheet .schedule-list {
+    min-block-size: 64px;
+  }
+}
+
+@media (pointer: coarse) {
+  .app-shell.nautical-map {
+    --schedule-bookmark-w: 48px;
+    --schedule-bookmark-h: 7.5rem;
+  }
+
+  .app-shell.nautical-map .schedule-bookmark {
+    block-size: var(--schedule-bookmark-h);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell.nautical-map :is(.editorial, .floating-panel, .city-card) {
+    animation: none;
+  }
+
+  .app-shell.nautical-map :is(.schedule-rail, .schedule-rail-sheet, .schedule-bookmark, .schedule-bookmark-chev) {
+    transition: none;
+  }
+
+  .app-shell.nautical-map :is(.city-card-back, .city-card-sources a, .city-card-cta, .city-card-cta svg) {
+    transition: none;
+  }
+
+  .app-shell.nautical-map .city-card-cta:hover svg {
+    translate: none;
+  }
+
+  .app-shell.nautical-map .editorial {
+    transition-property: opacity;
+  }
+
+  .app-shell.nautical-map .map-controls {
+    transition: none;
+  }
+
+  .app-shell.nautical-map.has-selected-city .editorial {
+    transform: none;
+    transition: opacity 160ms ease;
+  }
+
+  .app-shell.nautical-map .map-city-pulse {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .appearance-root[data-glass-style='liquid'] .app-shell.nautical-map .schedule-rail-sheet,
+  .app-shell.nautical-map .map-controls,
+  .app-shell.nautical-map .floating-panel,
+  .app-shell.nautical-map .schedule-rail-sheet,
+  .app-shell.nautical-map .data-status {
+    background: var(--lwc-md-sys-color-surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .app-shell.nautical-map .chart-frame,
+  .app-shell.nautical-map .city-card,
+  .app-shell.nautical-map .floating-panel,
+  .app-shell.nautical-map .schedule-rail-sheet,
+  .app-shell.nautical-map .map-controls {
+    border-color: CanvasText;
+  }
+
+  .app-shell.nautical-map .schedule-bookmark {
+    border: 1px solid ButtonText;
+    background: ButtonFace;
+    color: ButtonText;
+  }
+
+  .app-shell.nautical-map .map-city-dot,
+  .app-shell.nautical-map .legend-dot,
+  .app-shell.nautical-map .data-status > .status-dot {
+    forced-color-adjust: none;
+    fill: Highlight;
+    background: Highlight;
+  }
+}

@@ -1,0 +1,533 @@
+.map-header {
+  --map-header-cap: var(--nautical-cap, 64px);
+  /* The source SVG's globe is 108/160 of its orbit canvas. Anchor by the globe, not the image box. */
+  --map-header-globe: var(--map-header-cap);
+  --map-header-art: calc(var(--map-header-globe) * 160 / 108);
+  position: absolute;
+  inset: var(--nautical-edge, 40px) var(--nautical-edge, 40px) auto;
+  /* The map folds by measured content rather than the preview's container query. */
+  container-name: none;
+  container-type: normal;
+  align-items: flex-start;
+  gap: var(--nautical-header-gap, 16px);
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  pointer-events: none;
+  animation: map-header-fade 240ms var(--lwc-motion-effects, ease-out);
+}
+
+@keyframes map-header-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Override the legacy reveals that move the two alignment anchors independently. */
+.map-header > .brand-capsule,
+.map-header > .map-navigation {
+  animation: none;
+}
+
+/* The global reduced-motion duration would otherwise animate the default "all". */
+.map-scene > .top-veil,
+.map-header,
+.map-header > .brand-capsule,
+.map-header :is(.brand-mark, .brand-copy, .brand-prefix, .brand-copy strong) {
+  transition-property: none;
+}
+
+.map-scene > .top-veil {
+  --fo: 32px;
+  --vf: 36px;
+  --veil-w: 420px;
+  --veil-h: calc(var(--nautical-edge, 40px) + var(--nautical-cap, 64px) + 8px);
+  position: fixed;
+  z-index: 3;
+  inset: 0 auto auto 0;
+  inline-size: min(var(--veil-w, 420px), calc(100dvw - var(--nautical-edge, 40px)));
+  block-size: calc(var(--veil-h, 92px) + var(--fo));
+  pointer-events: none;
+  isolation: isolate;
+}
+
+.map-scene > .top-veil > i {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--veil-surface, linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 90%, transparent) 0,
+    color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 88%, transparent) calc(var(--veil-h, 92px) - 16px),
+    color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 72%, transparent) var(--veil-h, 92px),
+    color-mix(in srgb, var(--lwc-md-sys-color-surface-container) 38%, transparent) calc(var(--veil-h, 92px) + var(--fo) * .45),
+    transparent 100%
+  ));
+  mask-image: linear-gradient(var(--veil-a, 135deg), #000 calc(var(--veil-d, 200px) - var(--vf)), transparent calc(var(--veil-d, 200px) + var(--vf)));
+  -webkit-mask-image: linear-gradient(var(--veil-a, 135deg), #000 calc(var(--veil-d, 200px) - var(--vf)), transparent calc(var(--veil-d, 200px) + var(--vf)));
+}
+
+.map-scene > .top-veil::before,
+.map-scene > .top-veil::after {
+  content: '';
+  display: var(--veil-blur-display, block);
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  mask-composite: intersect;
+  -webkit-mask-composite: source-in;
+}
+
+.map-scene > .top-veil::before {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  mask-image:
+    linear-gradient(to bottom, #000 0, #000 var(--veil-h, 92px), transparent 100%),
+    linear-gradient(var(--veil-a, 135deg), #000 calc(var(--veil-d, 200px) - var(--vf)), transparent calc(var(--veil-d, 200px) + var(--vf)));
+  -webkit-mask-image:
+    linear-gradient(to bottom, #000 0, #000 var(--veil-h, 92px), transparent 100%),
+    linear-gradient(var(--veil-a, 135deg), #000 calc(var(--veil-d, 200px) - var(--vf)), transparent calc(var(--veil-d, 200px) + var(--vf)));
+}
+
+.map-scene > .top-veil::after {
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  mask-image:
+    linear-gradient(to bottom, #000 0, #000 calc(var(--veil-h, 92px) + var(--fo) * .3), transparent 100%),
+    linear-gradient(var(--veil-a, 135deg), #000 calc(var(--veil-d, 200px) - var(--vf)), transparent calc(var(--veil-d, 200px) + var(--vf)));
+  -webkit-mask-image:
+    linear-gradient(to bottom, #000 0, #000 calc(var(--veil-h, 92px) + var(--fo) * .3), transparent 100%),
+    linear-gradient(var(--veil-a, 135deg), #000 calc(var(--veil-d, 200px) - var(--vf)), transparent calc(var(--veil-d, 200px) + var(--vf)));
+}
+
+.map-header > .brand-capsule {
+  position: relative;
+  flex: 0 0 auto;
+  min-inline-size: 0;
+  block-size: var(--map-header-cap);
+  margin-inline-start: calc((var(--map-header-cap) - var(--map-header-art)) / 2);
+  /* The two label lines share the globe's horizontal axis. */
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.map-header > .brand-capsule::before,
+.map-header > .brand-capsule::after {
+  display: none;
+}
+
+.map-header .brand-home {
+  flex: 0 0 auto;
+  min-block-size: 48px;
+  gap: 0;
+  padding: 0 8px 0 0;
+  /* 按钮本身必须接收指针：悬停放大与按压缩放都挂在 .brand-home:hover / :active 上，
+     若这里设 none，:hover 只会落到子元素，父按钮的形变永不触发。 */
+  pointer-events: auto;
+}
+
+.map-header .brand-home--mark {
+  flex: none;
+  margin-inline-end: 0;
+  padding-inline-end: 0;
+}
+
+.app-shell.app-shell .map-header .brand-home--copy {
+  align-self: center;
+  align-items: center;
+  min-block-size: 0;
+  padding-block: 0;
+}
+
+/* 全局按钮胶囊（.app-shell.app-shell button 的圆角和 --sl 色层）比 .map-header .brand-home 更优先。
+   主页标志和字标不使用这层椭圆选区。 */
+.app-shell.app-shell .map-header .brand-home {
+  --sl: transparent;
+  --lwc-control-rest: 0;
+  --lwc-control-press: 0;
+  border-radius: 0;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.app-shell.app-shell .map-header .brand-home:hover,
+.app-shell.app-shell .map-header .brand-home:focus-visible,
+.app-shell.app-shell .map-header .brand-home:active {
+  --sl: transparent;
+  border-radius: 0;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+}
+
+.map-header .brand-mark {
+  position: relative;
+  inline-size: var(--map-header-art);
+  block-size: var(--map-header-cap);
+  margin-inline-end: 6px;
+  flex: 0 0 auto;
+}
+
+.map-header .brand-mark img,
+.map-header .brand-capsule--wordmark .brand-mark img {
+  position: absolute;
+  /* 居中用 calc 偏移，不占 transform。地球在 160 画布的 (80, 80)，圆心即元素中心；
+     transform 只留 scale，缩放原点天然落在圆心，放大时圆心不动。
+     若把居中平移写进 transform，打包器会与 scale 合成一个 transform，
+     平移量按未缩放尺寸算，放大时圆心往左上漂。 */
+  left: calc(50% - var(--map-header-art) / 2);
+  top: calc(50% - var(--map-header-art) / 2);
+  inline-size: var(--map-header-art);
+  block-size: var(--map-header-art);
+  max-inline-size: none;
+  transform: none;
+  transform-origin: center;
+  transition: scale 240ms var(--spring, cubic-bezier(.18, 1.12, .32, 1));
+  pointer-events: none;
+}
+
+.map-header .brand-mark::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  inline-size: calc(var(--map-header-cap) + 4px);
+  block-size: calc(var(--map-header-cap) + 4px);
+  translate: -50% -50%;
+  border-radius: 50%;
+  pointer-events: auto;
+}
+
+@media (hover: hover) {
+  .map-header .brand-home:hover .brand-mark img {
+    scale: 1.045;
+  }
+}
+
+.map-header .brand-home:active .brand-mark img {
+  scale: .96;
+}
+
+.map-header :is(.brand-home, .nav-discover, .account-entry):focus-visible {
+  outline: 3px solid var(--lwc-md-sys-color-primary);
+  outline-offset: 2px;
+}
+
+.map-header .brand-copy,
+.map-header .brand-capsule--horizontal .brand-copy {
+  display: inline-grid;
+  grid-template-columns: max-content max-content;
+  /* Keep both measured wordmarks at their intrinsic width before choosing a fold. */
+  flex: none;
+  inline-size: max-content;
+  align-items: baseline;
+  column-gap: .3em;
+  row-gap: 4px;
+  justify-items: start;
+  min-inline-size: 0;
+  translate: none;
+  margin-block-start: 0;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: auto;
+}
+
+.map-header .brand-caption {
+  grid-column: 1 / -1;
+  justify-self: start;
+  font-family: var(--lwc-font-sans, 'Atkinson Hyperlegible Next', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif);
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+}
+
+.map-header .brand-prefix {
+  font-family: var(--lwc-font-display, Georgia, serif);
+  font-size: calc(19px * var(--brand-text-scale, 1));
+  font-weight: 500;
+  font-variation-settings: 'SOFT' 100;
+  letter-spacing: .015em;
+  line-height: 1.08;
+  color: var(--lwc-md-sys-color-on-surface-variant);
+}
+
+.map-header .brand-copy strong {
+  font-family: var(--lwc-font-sans, sans-serif);
+  font-size: calc(23px * var(--brand-text-scale, 1));
+  font-weight: 600;
+  letter-spacing: -.012em;
+  line-height: 1.05;
+  color: var(--lwc-md-sys-color-on-surface);
+}
+
+.map-header > .brand-capsule[data-fold="2"] .brand-copy {
+  display: grid;
+  grid-template-columns: max-content;
+  justify-items: start;
+  gap: 4px;
+  line-height: 1;
+  translate: none;
+}
+
+.map-header > .brand-capsule[data-fold="2"] :is(.brand-prefix, .brand-copy strong) {
+  grid-column: 1;
+  grid-row: auto;
+}
+
+.map-header > .brand-capsule[data-fold="2"] .brand-prefix {
+  font-size: calc(15px * var(--brand-text-scale, 1));
+  line-height: 1.1;
+  letter-spacing: .02em;
+}
+
+.map-header > .brand-capsule[data-fold="2"] .brand-copy strong {
+  font-size: calc(23px * var(--brand-text-scale, 1));
+  line-height: 1.1;
+}
+
+.map-header > .brand-capsule[data-fold="hide"] .brand-home--copy {
+  display: none;
+}
+
+.map-header > .map-navigation {
+  --nav-pad: 6px;
+  position: relative;
+  height: var(--map-header-cap);
+  gap: 3px;
+  padding: var(--nav-pad);
+  border: 1px solid color-mix(in srgb, var(--lwc-md-sys-color-outline-variant) 36%, transparent);
+  border-radius: var(--lwc-shape-full, 9999px);
+  background: var(--glass);
+  box-shadow: var(--glass-shadow, var(--shadow));
+  transition: border-radius var(--spring-fast-ms, 400ms) var(--spring-fast, ease);
+  pointer-events: auto;
+}
+
+@layer responsive {
+  .appearance-root .map-header > .map-navigation {
+    backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  }
+
+  .appearance-root:is([data-glass-style='translucent'], [data-glass-renderer='opaque']) .map-header > .map-navigation {
+    backdrop-filter: none;
+  }
+}
+
+/* A filtered parent traps fixed menus inside the capsule instead of the viewport. */
+.map-header:has(.map-navigation [aria-expanded='true']) {
+  z-index: 21;
+}
+
+.map-header > .map-navigation:has([aria-expanded='true']) {
+  isolation: isolate;
+  backdrop-filter: none;
+}
+
+.appearance-root:not([data-glass-style='translucent'], [data-glass-renderer='opaque']) .map-header > .map-navigation:has([aria-expanded='true'])::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+}
+
+.map-header .map-navigation :is(.nav-discover, .account-entry) {
+  --lwc-control-press: var(--lwc-shape-sm, 8px);
+}
+
+@media (hover: hover) {
+  .map-header > .map-navigation:has(:is(.nav-discover, .account-entry):hover) {
+    border-radius: calc(var(--lwc-shape-lg, 16px) + var(--nav-pad));
+  }
+}
+
+.map-header > .map-navigation:has(:is(.nav-discover, .account-entry):is([aria-expanded='true'], [aria-pressed='true'])) {
+  border-radius: calc(var(--lwc-shape-lg, 16px) + var(--nav-pad));
+}
+
+.map-header > .map-navigation:has(:is(.nav-discover, .account-entry):active) {
+  border-radius: calc(var(--lwc-shape-sm, 8px) + var(--nav-pad));
+}
+
+.map-header .map-navigation .nav-discover {
+  block-size: calc(var(--map-header-cap) - 14px);
+  min-block-size: calc(var(--map-header-cap) - 14px);
+}
+
+.map-header .map-navigation .account-entry {
+  inline-size: auto;
+  min-inline-size: 0;
+  block-size: calc(var(--map-header-cap) - 14px);
+  min-block-size: calc(var(--map-header-cap) - 14px);
+  padding-inline: 17px;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.map-header .map-navigation .account-entry > span:last-child:not(.account-monogram) {
+  display: inline;
+}
+
+.map-header .map-navigation .account-monogram {
+  inline-size: 26px;
+  block-size: 26px;
+}
+
+@media (max-width: 720px) {
+.map-header {
+  align-items: flex-start;
+  gap: var(--nautical-header-gap, 8px);
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  pointer-events: none;
+}
+
+.map-scene > .top-veil {
+  display: block;
+}
+
+.map-header > .brand-capsule {
+  --map-header-cap: var(--nautical-cap, 56px);
+  --map-header-globe: var(--map-header-cap);
+  --map-header-art: calc(var(--map-header-globe) * 160 / 108);
+  flex: 0 1 auto;
+  min-inline-size: 0;
+  block-size: var(--map-header-cap);
+  margin-inline-start: calc((var(--map-header-cap) - var(--map-header-art)) / 2);
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  pointer-events: none;
+}
+
+.map-header .brand-home--copy {
+  min-inline-size: 0;
+  flex: 0 1 auto;
+  padding-inline-end: 2px;
+}
+
+.map-header .brand-mark {
+  margin-inline-end: 6px;
+}
+
+.map-header .brand-mark img {
+  transform: none;
+}
+
+.map-header .brand-mark::after {
+  translate: -50% -50%;
+}
+
+.map-header > .map-navigation {
+  --nav-pad: 5px;
+  flex: 0 0 auto;
+  gap: 2px;
+}
+
+.map-header .map-navigation .nav-discover {
+  inline-size: 44px;
+  min-inline-size: 44px;
+  block-size: 44px;
+  min-block-size: 44px;
+  justify-content: center;
+  padding: 0;
+}
+
+.map-header .discover-label,
+.map-header .discover-chevron {
+  display: none;
+}
+
+.map-header .map-navigation .account-entry > span:last-child:not(.account-monogram) {
+  display: none;
+}
+
+.map-header .map-navigation .account-entry {
+  inline-size: 44px;
+  min-inline-size: 44px;
+  block-size: 44px;
+  min-block-size: 44px;
+  padding: 0;
+}
+
+[data-theme='night'] .map-header > .map-navigation {
+  border-color: rgb(255 255 255 / 9%);
+}
+}
+
+@media (pointer: coarse) {
+  .map-header .nav-discover,
+  .map-header .account-entry {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+  }
+}
+
+.appearance-root[data-glass-renderer='opaque'] .map-scene > .top-veil {
+  --veil-surface: var(--lwc-md-sys-color-surface);
+  --veil-blur-display: none;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .map-scene > .top-veil {
+    --veil-surface: var(--lwc-md-sys-color-surface);
+    --veil-blur-display: none;
+  }
+  .map-header > .map-navigation {
+    background: var(--lwc-md-sys-color-surface);
+    backdrop-filter: none;
+  }
+  .map-header > .map-navigation::before {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .map-scene > .top-veil {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-header {
+    animation: none;
+  }
+
+  .map-header .brand-mark img,
+  .map-header > .map-navigation {
+    transition: none;
+  }
+
+  .map-header .brand-home:is(:hover, :active) .brand-mark img {
+    scale: none;
+  }
+}

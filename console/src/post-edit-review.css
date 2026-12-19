@@ -1,0 +1,260 @@
+/* Chartroom Orbit：帖子编辑再审面。布局规则保持，颜色走 styles.css 色板 token。 */
+.post-edit-command {
+  border-top-color: var(--route);
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--route) 8%, transparent), transparent 42%),
+    var(--surface);
+}
+
+.post-edit-command:focus-visible {
+  outline: 3px solid var(--lw-primary, var(--chili, #bb3a2c));
+  outline-offset: 2px;
+}
+
+.post-edit-title-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.7fr);
+  gap: 24px;
+  align-items: end;
+  margin: 22px 0 24px;
+}
+
+.post-edit-title-row h2 {
+  margin: 5px 0 0;
+}
+
+.post-edit-title-row .record-details {
+  margin: 0;
+}
+
+.record-details.compact > div {
+  grid-template-columns: 110px minmax(0, 1fr);
+}
+
+.post-edit-detail-state,
+.post-edit-conflict {
+  padding: 18px 20px;
+  margin: 18px 0;
+  border-left: 4px solid var(--ok);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--ok) 10%, var(--surface));
+}
+
+.post-edit-detail-error,
+.post-edit-conflict {
+  border-left-color: var(--chili);
+  background: color-mix(in srgb, var(--err) 10%, var(--surface));
+}
+
+.post-edit-conflict h3 {
+  margin: 5px 0 9px;
+}
+
+.post-edit-conflict p {
+  line-height: 1.8;
+}
+
+.post-edit-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0;
+}
+
+.post-edit-version {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.post-edit-version h3 {
+  margin: 5px 0 15px;
+  font-family: var(--sans);
+  font-size: 18px;
+}
+
+.post-edit-version .record-details {
+  margin: 16px 0 0;
+}
+
+.post-edit-body {
+  min-height: 76px;
+  padding: 16px;
+  border-left: 3px solid var(--ink2);
+  border-radius: 8px;
+  background: var(--surface2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.post-edit-cover {
+  margin: 16px 0 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.post-edit-cover > p:last-child {
+  margin: 0;
+  color: var(--muted);
+}
+
+.post-edit-cover-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+  margin: 10px 0 0;
+}
+
+.post-edit-cover-fields > div {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 10px;
+  padding: 7px 0;
+  border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+}
+
+.post-edit-cover-fields dt {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.post-edit-cover-fields dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+
+.post-edit-skeleton {
+  border-style: dashed;
+  background:
+    repeating-linear-gradient(-45deg, var(--surface2), var(--surface2) 10px, var(--surface) 10px, var(--surface) 20px);
+}
+
+.post-edit-skeleton > p:last-child,
+.post-edit-hidden-public > p:last-child {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.post-edit-hidden-public {
+  background: var(--surface2);
+}
+
+.post-edit-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.post-edit-form {
+  margin-top: 24px;
+}
+
+.post-edit-status {
+  margin-top: 20px;
+}
+
+.post-edit-receipt {
+  overflow-wrap: anywhere;
+}
+
+.post-edit-lookup-error {
+  margin-top: 16px;
+}
+
+.post-edit-receipt > p:last-child {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.post-edit-panel-actions {
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.post-edit-actions {
+  flex-wrap: wrap;
+}
+
+.post-edit-actions .button {
+  flex: 1 1 145px;
+}
+
+[data-review-row-kind="revision"] {
+  border-left: 4px solid var(--ok);
+  background:
+    linear-gradient(115deg, color-mix(in srgb, var(--ok) 8%, transparent), transparent 45%),
+    var(--surface);
+}
+
+.post-edit-row-note {
+  margin: 14px 0 16px;
+  padding: 12px 14px;
+  border-left: 3px solid var(--ink2);
+  border-radius: 8px;
+  background: var(--surface2);
+  color: var(--ink2);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+  .post-edit-title-row,
+  .post-edit-compare,
+  .post-edit-cover-fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .post-edit-command {
+    padding: 20px 14px;
+  }
+  .post-edit-title-row {
+    gap: 16px;
+  }
+  .post-edit-facts {
+    grid-template-columns: 1fr;
+  }
+  .post-edit-version {
+    padding: 16px 13px;
+  }
+  .post-edit-cover {
+    padding-inline: 11px;
+  }
+  .post-edit-cover-fields > div {
+    grid-template-columns: 92px minmax(0, 1fr);
+  }
+  .post-edit-body,
+  .post-edit-form textarea,
+  .post-edit-form select,
+  .password-form input {
+    font-size: 16px;
+  }
+  .post-edit-actions .button,
+  .post-edit-panel-actions .button {
+    flex-basis: 100%;
+    width: 100%;
+  }
+}
+
+@media (max-width: 390px) {
+  .post-edit-command {
+    padding-inline: 11px;
+  }
+  .post-edit-version,
+  .post-edit-body {
+    padding-inline: 11px;
+  }
+  .post-edit-title-row .record-details > div {
+    grid-template-columns: 88px minmax(0, 1fr);
+  }
+}

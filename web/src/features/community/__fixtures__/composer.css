@@ -1,0 +1,11 @@
+.community-composer-fixture { min-height: 100svh; height: auto; padding: 24px; background: radial-gradient(ellipse at 10% 0%, #bec6a8 0, transparent 50%), #dce0cf; overflow: visible; }
+.community-composer-fixture > header { max-width: 1100px; margin: 0 auto 24px; color: #26382d; }
+.community-composer-fixture h1 { margin: 0 0 12px; font-size: 25px; }
+.community-composer-fixture > header p { font-size: 12px; line-height: 1.8; }
+.community-composer-fixture-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.community-composer-fixture-nav button { min-height: 44px; padding: 0 15px; border-radius: 14px; background: #eef0e2; color: #26382d; }
+.community-composer-fixture-nav button[aria-pressed='true'] { background: #354238; color: #e3e9d8; }
+.community-composer-fixture .terminal-frame { max-width: 1100px; margin: auto; }
+.community-composer-fixture .community-viewport { height: min(72svh, 730px); padding-bottom: 24px; }
+.community-fixture-window-title { display: flex; align-items: center; gap: 20px; height: 42px; padding: 0 18px; font: 11px 'Chivo Mono', monospace; color: var(--community-on-surface, #0a2544); }
+@media (max-width: 600px) { .community-composer-fixture { padding: 12px; } .community-composer-fixture .community-viewport { padding: 16px; } }

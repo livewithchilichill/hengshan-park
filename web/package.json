@@ -1,0 +1,23 @@
+{
+  "name": "@lwcc/hengshan-park-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --configLoader native",
+    "build": "node ../scripts/validate-map-data.mjs --derived-only --require-verified && node --experimental-strip-types ../scripts/manage-tour-schedule.mjs validate && tsc -p tsconfig.json && vite build --configLoader native",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run --configLoader native --pool threads",
+    "check": "node ../scripts/validate-map-data.mjs --derived-only --require-verified && node --experimental-strip-types ../scripts/manage-tour-schedule.mjs validate && tsc -p tsconfig.json && vitest run --configLoader native --pool threads"
+  },
+  "dependencies": {
+    "@lwcc/contracts": "0.1.0",
+    "@lwcc/ui": "0.1.0",
+    "d3-geo": "3.1.1",
+    "lucide-react": "1.49.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

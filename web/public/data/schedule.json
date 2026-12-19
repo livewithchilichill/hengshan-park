@@ -1,0 +1,1406 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-25T12:28:42.897Z",
+  "cities": [],
+  "stops": [
+    {
+      "id": "night-2023-05-21-shanghai",
+      "cityId": "shanghai",
+      "title": "每到夜里",
+      "date": "2023-05-21",
+      "location": {
+        "lat": 31.22222,
+        "lng": 121.45806
+      },
+      "series": "night",
+      "venue": "MODERN SKY LAB（上海）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1HM411N7rW/",
+      "sourceTitle": "ChiliChill 官方｜2023「每到夜里」巡演海报 Calendar Frame",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+          "title": "YuH_ChiliChill：2023巡演进行中，后六站日期说明"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方预告及巡演说明；2026-10-11维护者确认上海站场馆为MODERN SKY LAB，补齐一巡历史记录。场馆信息来自维护者，不归因于仅列日期的网页；地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "night-2023-05-28-shenzhen",
+      "cityId": "shenzhen",
+      "title": "每到夜里",
+      "date": "2023-05-28",
+      "location": {
+        "lat": 22.54554,
+        "lng": 114.0683
+      },
+      "series": "night",
+      "venue": "HOU LIVE（下沙店）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1HM411N7rW/",
+      "sourceTitle": "ChiliChill 官方｜2023「每到夜里」巡演海报 Calendar Frame",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+          "title": "YuH_ChiliChill：2023巡演进行中，后六站日期说明"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方预告及巡演说明；2026-10-11维护者确认深圳站场馆为HOU LIVE下沙店，补齐一巡历史记录。场馆信息来自维护者，不归因于仅列日期的网页；地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "night-2023-06-30-chongqing",
+      "cityId": "chongqing",
+      "title": "每到夜里",
+      "date": "2023-06-30",
+      "location": {
+        "lat": 29.56026,
+        "lng": 106.55771
+      },
+      "series": "night",
+      "venue": "MAO Livehouse（重庆）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+      "sourceTitle": "YuH_ChiliChill：2023巡演进行中，后六站日期说明",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方巡演说明；2026-10-11维护者确认重庆站场馆为当地MAO Livehouse，补齐一巡历史记录。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "night-2023-07-01-chengdu",
+      "cityId": "chengdu",
+      "title": "每到夜里",
+      "date": "2023-07-01",
+      "location": {
+        "lat": 30.66667,
+        "lng": 104.06667
+      },
+      "series": "night",
+      "venue": "CH8冇独空间（完美店）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+      "sourceTitle": "YuH_ChiliChill：2023巡演进行中，后六站日期说明",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://m.dahepiao.com/venue/venue_127655.html",
+          "title": "大河票务场馆资料：CH8冇独空间（完美店），仅用于名称规范"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方巡演说明；2026-10-11维护者确认成都站为CH8冇独空间完美店，大河票务场馆页核对名称写法，不用场馆目录推断演出日期。地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "night-2023-07-08-jinan",
+      "cityId": "jinan",
+      "title": "每到夜里",
+      "date": "2023-07-08",
+      "location": {
+        "lat": 36.66833,
+        "lng": 116.99722
+      },
+      "series": "night",
+      "venue": "CaperLand雀跃之地",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+      "sourceTitle": "YuH_ChiliChill：2023巡演进行中，后六站日期说明",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方巡演说明；2026-10-11维护者确认济南站场馆为CaperLand雀跃之地，补齐一巡历史记录。场馆信息来自维护者，不归因于仅列日期的网页；地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "night-2023-09-15-changsha",
+      "cityId": "changsha",
+      "title": "每到夜里",
+      "date": "2023-09-15",
+      "location": {
+        "lat": 28.19874,
+        "lng": 112.97087
+      },
+      "series": "night",
+      "venue": "VOX Livehouse（长沙）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+      "sourceTitle": "YuH_ChiliChill：2023巡演进行中，后六站日期说明",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方巡演说明；2026-10-11维护者确认长沙站场馆为当地VOX Livehouse，补齐一巡历史记录。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "night-2023-09-16-wuhan",
+      "cityId": "wuhan",
+      "title": "每到夜里",
+      "date": "2023-09-16",
+      "location": {
+        "lat": 30.58333,
+        "lng": 114.26667
+      },
+      "series": "night",
+      "venue": "VOX Livehouse（武汉）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+      "sourceTitle": "YuH_ChiliChill：2023巡演进行中，后六站日期说明",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方巡演说明；2026-10-11维护者确认武汉站场馆为当地VOX Livehouse，补齐一巡历史记录。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "night-2023-10-05-guangzhou",
+      "cityId": "guangzhou",
+      "title": "每到夜里",
+      "date": "2023-10-05",
+      "location": {
+        "lat": 23.11667,
+        "lng": 113.25
+      },
+      "series": "night",
+      "venue": "MAO Livehouse（广州）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Ac411G7Rb/",
+      "sourceTitle": "YuH_ChiliChill：2023巡演进行中，后六站日期说明",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1NN4y1s7zy/",
+          "title": "YuH_ChiliChill：2023每到夜里广州站全记录"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留官方10月5日日程，已有官方广州站完整现场录像；2026-10-11维护者补齐场馆为当地MAO Livehouse。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+      }
+    },
+    {
+      "id": "festival-2023-10-06-shanghai",
+      "cityId": "shanghai",
+      "title": "上海简单生活节",
+      "date": "2023-10-06",
+      "location": null,
+      "series": "festival",
+      "venue": "森兰绿地（张杨北路2700号）",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/6366700.html",
+      "sourceTitle": "ChiliChill 官方：参演2023上海简单生活节（10.6阵容海报）",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "艺人当天的官方公告与官网事后履历“出演”记载闭合。组合确认，不是两份独立出版方现场报道。"
+      }
+    },
+    {
+      "id": "festival-2023-11-19-guangzhou",
+      "cityId": "guangzhou",
+      "title": "广州超级草莓音乐节",
+      "date": "2023-11-19",
+      "location": null,
+      "series": "festival",
+      "venue": "广州设计之都三期",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/6489705.html",
+      "sourceTitle": "ChiliChill 官方：参演2023广州超级草莓音乐节",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "艺人当天的官方公告与官网事后履历“出演”记载闭合。组合确认，不是两份独立出版方现场报道。"
+      }
+    },
+    {
+      "id": "special-2024-07-13-shanghai-bml",
+      "cityId": "shanghai",
+      "title": "BILIBILI MACRO LINK 2024",
+      "date": "2024-07-13",
+      "location": null,
+      "series": "special",
+      "venue": "国家会展中心（上海）虹馆EH",
+      "sourceUrl": "https://bml.bilibili.com/2024/",
+      "sourceTitle": "BML 2024 主办方：ChiliChill两日嘉宾日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://api.bilibili.com/x/activity/operation/list?source_id=66276d9e962d49513fe4150f&pn=1&ps=50",
+          "title": "主办方嘉宾资料：guest_date为7.13及7.14"
+        },
+        {
+          "url": "https://show.bilibili.com/api/ticket/project/getV2?id=85938",
+          "title": "哔哩哔哩会员购：BML2024日期与场馆"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Fb421H7YQ/",
+          "title": "BML制作指挥部：ChiliChill官方舞台单品，未明确录制日"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "主办方嘉宾条目明确两个“出演日”；官方舞台单品证明至少一次登台，但没有标注录自7月13日还是14日，逐日发生待核，不把一段视频当成两份履约证明。"
+      }
+    },
+    {
+      "id": "special-2024-07-14-shanghai-bml",
+      "cityId": "shanghai",
+      "title": "BILIBILI MACRO LINK 2024",
+      "date": "2024-07-14",
+      "location": null,
+      "series": "special",
+      "venue": "国家会展中心（上海）虹馆EH",
+      "sourceUrl": "https://bml.bilibili.com/2024/",
+      "sourceTitle": "BML 2024 主办方：ChiliChill两日嘉宾日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://api.bilibili.com/x/activity/operation/list?source_id=66276d9e962d49513fe4150f&pn=1&ps=50",
+          "title": "主办方嘉宾资料：guest_date为7.13及7.14"
+        },
+        {
+          "url": "https://show.bilibili.com/api/ticket/project/getV2?id=85938",
+          "title": "哔哩哔哩会员购：BML2024日期与场馆"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Fb421H7YQ/",
+          "title": "BML制作指挥部：ChiliChill官方舞台单品，未明确录制日"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "主办方嘉宾条目明确两个“出演日”；官方舞台单品证明至少一次登台，但没有标注录自7月13日还是14日，逐日发生待核，不把一段视频当成两份履约证明。"
+      }
+    },
+    {
+      "id": "human-2024-09-15-shanghai",
+      "cityId": "shanghai",
+      "title": "混入人类计划",
+      "date": "2024-09-15",
+      "location": {
+        "lat": 31.22222,
+        "lng": 121.45806
+      },
+      "series": "human",
+      "venue": "MODERN SKY LAB",
+      "sourceUrl": "https://www.chilichill-music.com/newsinfo/7506467.html",
+      "sourceTitle": "ChiliChill 官方｜【七站开票！】ChiliChill 2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-09-17-hangzhou",
+      "cityId": "hangzhou",
+      "title": "混入人类计划",
+      "date": "2024-09-17",
+      "location": {
+        "lat": 30.29365,
+        "lng": 120.16142
+      },
+      "series": "human",
+      "venue": "SoFun Live",
+      "sourceUrl": "https://www.chilichill-music.com/newsinfo/7506467.html",
+      "sourceTitle": "ChiliChill 官方｜【七站开票！】ChiliChill 2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-09-20-beijing",
+      "cityId": "beijing",
+      "title": "混入人类计划",
+      "date": "2024-09-20",
+      "location": {
+        "lat": 39.9075,
+        "lng": 116.39723
+      },
+      "series": "human",
+      "venue": "福浪 LIVEHOUSE",
+      "sourceUrl": "https://www.chilichill-music.com/newsinfo/7506467.html",
+      "sourceTitle": "ChiliChill 官方｜【七站开票！】ChiliChill 2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-09-22-shijiazhuang",
+      "cityId": "shijiazhuang",
+      "title": "混入人类计划",
+      "date": "2024-09-22",
+      "location": {
+        "lat": 38.04139,
+        "lng": 114.47861
+      },
+      "series": "human",
+      "venue": "红糖 LIVEHOUSE",
+      "sourceUrl": "https://www.chilichill-music.com/newsinfo/7506467.html",
+      "sourceTitle": "ChiliChill 官方｜【七站开票！】ChiliChill 2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-10-02-qingdao",
+      "cityId": "qingdao",
+      "title": "混入人类计划",
+      "date": "2024-10-02",
+      "location": {
+        "lat": 36.06488,
+        "lng": 120.38042
+      },
+      "series": "human",
+      "venue": "Downtown_Live",
+      "sourceUrl": "https://www.chilichill-music.com/newsinfo/7506467.html",
+      "sourceTitle": "ChiliChill 官方｜【七站开票！】ChiliChill 2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-10-04-shenyang",
+      "cityId": "shenyang",
+      "title": "混入人类计划",
+      "date": "2024-10-04",
+      "location": {
+        "lat": 41.79222,
+        "lng": 123.43278
+      },
+      "series": "human",
+      "venue": "原料库 LiveHouse（红梅店）",
+      "sourceUrl": "https://www.chilichill-music.com/newsinfo/7506467.html",
+      "sourceTitle": "ChiliChill 官方｜【七站开票！】ChiliChill 2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-10-06-harbin",
+      "cityId": "harbin",
+      "title": "混入人类计划",
+      "date": "2024-10-06",
+      "location": {
+        "lat": 45.75,
+        "lng": 126.65
+      },
+      "series": "human",
+      "venue": "原料库 VastFactory（会展店）",
+      "sourceUrl": "https://www.chilichill-music.com/newsinfo/7506467.html",
+      "sourceTitle": "ChiliChill 官方｜【七站开票！】ChiliChill 2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-10-12-wuhan",
+      "cityId": "wuhan",
+      "title": "混入人类计划",
+      "date": "2024-10-12",
+      "location": null,
+      "series": "human",
+      "venue": "不晚 InTimeLive",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/7554561.html",
+      "sourceTitle": "ChiliChill 官方：【全新五站开票！】2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-10-13-nanjing",
+      "cityId": "nanjing",
+      "title": "混入人类计划",
+      "date": "2024-10-13",
+      "location": null,
+      "series": "human",
+      "venue": "1701 Live House Max",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/7554561.html",
+      "sourceTitle": "ChiliChill 官方：【全新五站开票！】2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-10-19-shenzhen",
+      "cityId": "shenzhen",
+      "title": "混入人类计划",
+      "date": "2024-10-19",
+      "location": null,
+      "series": "human",
+      "venue": "HOULIVE深圳（春笋店）",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/7554561.html",
+      "sourceTitle": "ChiliChill 官方：【全新五站开票！】2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-10-26-xian",
+      "cityId": "xian",
+      "title": "混入人类计划",
+      "date": "2024-10-26",
+      "location": null,
+      "series": "human",
+      "venue": "星球工厂",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/7554561.html",
+      "sourceTitle": "ChiliChill 官方：【全新五站开票！】2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-11-09-chengdu",
+      "cityId": "chengdu",
+      "title": "混入人类计划",
+      "date": "2024-11-09",
+      "location": null,
+      "series": "human",
+      "venue": "CH8绿树演艺中心",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/7554561.html",
+      "sourceTitle": "ChiliChill 官方：【全新五站开票！】2024全国巡演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5102810796133105.html",
+          "title": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网逐站日期、场馆与LiveNation事后“十三城、广州两日连演”完整闭合。按整轮组合确认，未伪称每站均取得独立逐日现场凭据；新改期反证优先覆盖原日程。"
+      }
+    },
+    {
+      "id": "human-2024-11-16-guangzhou",
+      "cityId": "guangzhou",
+      "title": "混入人类计划 · 广州收官加场（No Stage）",
+      "date": "2024-11-16",
+      "location": null,
+      "year": 2024,
+      "series": "human",
+      "venue": "声音共和Livehouse",
+      "sourceUrl": "https://www.sina.cn/news/detail/5102810796133105.html",
+      "sourceTitle": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1ozFfenEZw/",
+          "title": "YuH_ChiliChill：2024广州四面舞台完整实况"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1xaFJeXEHB/",
+          "title": "YuH_ChiliChill：2024广州收官场完整实况"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "2026-10-11维护者明确两场为11月16日至17日、均在声音共和Livehouse，16日为No Stage加场。官方四面舞台实况合集标注16号与17号，作为场次区分资料；精确月日与场馆采用本次维护者确认，不从稳定ID推断。"
+      }
+    },
+    {
+      "id": "human-2024-11-17-guangzhou",
+      "cityId": "guangzhou",
+      "title": "混入人类计划 · 广州收官",
+      "date": "2024-11-17",
+      "location": null,
+      "year": 2024,
+      "series": "human",
+      "venue": "声音共和Livehouse",
+      "sourceUrl": "https://www.sina.cn/news/detail/5102810796133105.html",
+      "sourceTitle": "LiveNation 认证官方账号：2024十三城及广州两日事后回顾",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1ozFfenEZw/",
+          "title": "YuH_ChiliChill：2024广州四面舞台完整实况"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1xaFJeXEHB/",
+          "title": "YuH_ChiliChill：2024广州收官场完整实况"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "2026-10-11维护者明确两场为11月16日至17日、均在声音共和Livehouse，17日为广州收官场。官方广州实况合集区分16号与17号；精确月日与场馆采用本次维护者确认，不从稳定ID推断。"
+      }
+    },
+    {
+      "id": "festival-2025-08-09-shanghai",
+      "cityId": "shanghai",
+      "title": "上海草莓室内音乐节·草莓共振场",
+      "date": "2025-08-09",
+      "location": {
+        "lat": 31.22222,
+        "lng": 121.45806
+      },
+      "series": "festival",
+      "venue": "瓦肆 VAS est",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/8479794.html",
+      "sourceTitle": "ChiliChill 官方｜参演2025上海草莓室内音乐节",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "官网2025标题与8月9日艺人海报确认原定日期、场地；本次未取得该场事后登台资料。保留日程，不因日期已过自动算作已发生。"
+      }
+    },
+    {
+      "id": "human-2-foshan-2025-12-20",
+      "cityId": "foshan",
+      "title": "混入人类计划II：方街 · 佛山特别专场",
+      "date": "2025-12-20",
+      "location": {
+        "lat": 23.02677,
+        "lng": 113.13148
+      },
+      "series": "human-2",
+      "venue": "AlsoLive",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/10805701.html",
+      "sourceTitle": "ChiliChill 官方：佛山站正式官宣",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1o5BTB6ENi/",
+          "title": "YuH_ChiliChill：佛山特别专场事后回顾"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网12月20日唯一佛山特别专场与YuH于12月23日发布的事后回顾闭合；售罄公告本身未被当作发生证明。"
+      }
+    },
+    {
+      "id": "human-2-guangzhou-2026-03-21",
+      "cityId": "guangzhou",
+      "title": "混入人类计划II：方街",
+      "date": "2026-03-21",
+      "location": null,
+      "series": "human-2",
+      "venue": "CH8蛙厂演艺中心（大学城店）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.sina.cn/news/detail/5258212020323848.html",
+          "title": "CH8杭州小河店：2026首批四城官宣"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1uq8d6nERN/",
+          "title": "YuH_ChiliChill：2026年3月广州方街全记录"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期来自乐团官方完整日程，场馆来自认证网易云海报；乐团官方本城市事后回顾或全记录确认实际发生。南京回顾附录的北京日期冲突不作为其它城市依据。"
+      }
+    },
+    {
+      "id": "human-2-nanjing-2026-04-10",
+      "cityId": "nanjing",
+      "title": "混入人类计划II：方街",
+      "date": "2026-04-10",
+      "location": null,
+      "series": "human-2",
+      "venue": "1701 Live House Max",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37644367/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1BeQ4BvEYS/",
+          "title": "YuH_ChiliChill：南京站短回顾，附录北京日期有冲突"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期来自乐团官方完整日程，场馆来自认证网易云海报；乐团官方本城市事后回顾或全记录确认实际发生。南京回顾附录的北京日期冲突不作为其它城市依据。"
+      }
+    },
+    {
+      "id": "human-2-hangzhou-2026-04-12",
+      "cityId": "hangzhou",
+      "title": "混入人类计划II：方街",
+      "date": "2026-04-12",
+      "location": null,
+      "series": "human-2",
+      "venue": "CH8 Livehouse（杭州小河店）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37648342/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "日期采用乐团官方完整日程，场馆采用已认证网易云公告海报，豆瓣仅留作辅助资料。官网一般收官和全巡演纪录片支持整轮存在，但尚无本城市逐场发生材料，不自动升级为已发生。"
+      }
+    },
+    {
+      "id": "human-2-wuhan-2026-04-18",
+      "cityId": "wuhan",
+      "title": "混入人类计划II：方街",
+      "date": "2026-04-18",
+      "location": null,
+      "series": "human-2",
+      "venue": "不晚 IN TIME LIVE（汉阳造店）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37651216/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "日期采用乐团官方完整日程，场馆采用已认证网易云公告海报，豆瓣仅留作辅助资料。官网一般收官和全巡演纪录片支持整轮存在，但尚无本城市逐场发生材料，不自动升级为已发生。"
+      }
+    },
+    {
+      "id": "festival-2026-05-03-tianjin",
+      "cityId": "tianjin",
+      "title": "泡泡岛音乐与艺术节·京津冀站",
+      "date": "2026-05-03",
+      "location": {
+        "lat": 39.14222,
+        "lng": 117.17667
+      },
+      "series": "festival",
+      "venue": "天津市滨海新区东疆亲海音乐广场",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/11055381.html",
+      "sourceTitle": "ChiliChill 官方｜2026天津泡泡岛音乐节确认参演",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://news.qq.com/rain/a/20260510A070R000",
+          "title": "创娱无界SparkleLive认证企业官方账号：5月3日ChiliChill事后舞台回顾"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "5月3日官方艺人海报与主办方创娱无界5月10日逐日舞台回顾闭合，回顾明确提到当天ChiliChill现场与互动。"
+      }
+    },
+    {
+      "id": "human-2-chongqing-2026-05-15",
+      "cityId": "chongqing",
+      "title": "混入人类计划II：方街",
+      "date": "2026-05-15",
+      "location": null,
+      "series": "human-2",
+      "venue": "寅派动力",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37734555/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "日期采用乐团官方完整日程，场馆采用已认证网易云公告海报，豆瓣仅留作辅助资料。官网一般收官和全巡演纪录片支持整轮存在，但尚无本城市逐场发生材料，不自动升级为已发生。"
+      }
+    },
+    {
+      "id": "human-2-chengdu-2026-05-17",
+      "cityId": "chengdu",
+      "title": "混入人类计划II：方街",
+      "date": "2026-05-17",
+      "location": null,
+      "series": "human-2",
+      "venue": "CH8绿树演艺中心",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37734742/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1WrLS6pEnm/",
+          "title": "YuH_ChiliChill：成都站短回顾"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期来自乐团官方完整日程，场馆来自认证网易云海报；乐团官方本城市事后回顾或全记录确认实际发生。南京回顾附录的北京日期冲突不作为其它城市依据。"
+      }
+    },
+    {
+      "id": "human-2-tianjin-2026-05-22",
+      "cityId": "tianjin",
+      "title": "混入人类计划II：方街",
+      "date": "2026-05-22",
+      "location": null,
+      "series": "human-2",
+      "venue": "二十年音乐现场MAX",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37735419/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "日期采用乐团官方完整日程，场馆采用已认证网易云公告海报，豆瓣仅留作辅助资料。官网一般收官和全巡演纪录片支持整轮存在，但尚无本城市逐场发生材料，不自动升级为已发生。"
+      }
+    },
+    {
+      "id": "human-2-beijing-2026-05-24",
+      "cityId": "beijing",
+      "title": "混入人类计划II：方街",
+      "date": "2026-05-24",
+      "location": null,
+      "series": "human-2",
+      "venue": "蛙厂RMMF（798店）",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37734617/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1BeQ4BvEYS/",
+          "title": "YuH_ChiliChill：南京站短回顾，附录北京日期有冲突"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "2026-10-11维护者明确北京站为5月24日，采用该日期作为编辑核定结果。乐团完整日程、认证网易云海报与本次读取的豆瓣日程均列5月24日；旧回顾附录的5月21日不再作为有效场次日期，也不新增第二场。"
+      }
+    },
+    {
+      "id": "human-2-shenzhen-2026-05-29",
+      "cityId": "shenzhen",
+      "title": "混入人类计划II：方街",
+      "date": "2026-05-29",
+      "location": null,
+      "series": "human-2",
+      "venue": "NUBOND AIR",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37734500/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "日期采用乐团官方完整日程，场馆采用已认证网易云公告海报，豆瓣仅留作辅助资料。官网一般收官和全巡演纪录片支持整轮存在，但尚无本城市逐场发生材料，不自动升级为已发生。"
+      }
+    },
+    {
+      "id": "human-2-xiamen-2026-05-31",
+      "cityId": "xiamen",
+      "title": "混入人类计划II：方街",
+      "date": "2026-05-31",
+      "location": null,
+      "series": "human-2",
+      "venue": "Ovogo旺来现场",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MRQBBDEHG/",
+      "sourceTitle": "YuH_ChiliChill：方街永远欢迎你们，2026完整巡演日程",
+      "locationPrecision": "city-center",
+      "status": "announced",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37735140/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5273417626157897.html",
+          "title": "网易云音乐认证官方微博：2026十城日期及场馆海报"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1Vkhw63EBA/",
+          "title": "YuH_ChiliChill：2026巡演纪录片，未逐城列明实际日期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "unverified",
+        "note": "日期采用乐团官方完整日程，场馆采用已认证网易云公告海报，豆瓣仅留作辅助资料。官网一般收官和全巡演纪录片支持整轮存在，但尚无本城市逐场发生材料，不自动升级为已发生。"
+      }
+    },
+    {
+      "id": "human-2-shanghai-2026-06-21",
+      "cityId": "shanghai",
+      "title": "混入人类计划II：方街",
+      "date": "2026-06-21",
+      "location": null,
+      "series": "human-2",
+      "venue": "交通银行前滩31演艺中心",
+      "sourceUrl": "https://chilichill-music.com/newsinfo/11133404.html",
+      "sourceTitle": "ChiliChill 官方：2026.6.21上海方街剧院专场海报",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.douban.com/event/37830420/",
+          "title": "豆瓣同城辅助日程，发布者自称“猫眼演出”，身份未独立核验"
+        },
+        {
+          "url": "https://chilichill-music.com/profile",
+          "title": "ChiliChill 官方简介：事后年度履历"
+        },
+        {
+          "url": "https://www.chilichill-music.com/live",
+          "title": "ChiliChill 官方公演履历：上海剧院收官场credit"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网专属6月21日海报与事后“2026全国巡演在上海顺利收官”履历、演出credit闭合，为该轮唯一上海收官场。"
+      }
+    },
+    {
+      "id": "festival-2026-08-29-qinhuangdao",
+      "cityId": "qinhuangdao",
+      "title": "2026 阿那亚·虾米音乐节",
+      "date": "2026-08-29",
+      "location": null,
+      "series": "festival",
+      "venue": "阿那亚（秦皇岛市北戴河新区）",
+      "sourceUrl": "https://www.sina.cn/news/detail/5324275508841675.html",
+      "eventDay": 2,
+      "stage": "寻光舞台",
+      "sourceTitle": "夏铜子_ChiliChill：8月29日，2026阿那亚虾米音乐节见",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/live",
+          "title": "ChiliChill 官方公演页：8.29阿那亚"
+        },
+        {
+          "url": "https://aranya.cc/about.html",
+          "title": "阿那亚：位于秦皇岛市北戴河新区"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5337544256651969.html",
+          "title": "夏铜子_ChiliChill认证音乐人：阿那亚演出次日事后回顾"
+        },
+        {
+          "url": "https://www.sina.cn/news/detail/5331878504827277.html",
+          "title": "阿那亚官方：2026阿那亚·虾米音乐节名称及8月28日至30日档期"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "日期保留成员8月29日官宣及既有回顾；2026-10-11维护者确认Day 2、寻光舞台。阿那亚官方资料用于规范活动名称及三日档期，不声称其正文单独列出艺人舞台。地图使用秦皇岛市中心锚点而非舞台坐标。"
+      }
+    },
+    {
+      "id": "festival-2026-09-25-guangzhou",
+      "cityId": "guangzhou",
+      "title": "广州超级草莓音乐节",
+      "date": "2026-09-25",
+      "location": null,
+      "series": "festival",
+      "venue": "南沙音乐秀场",
+      "sourceUrl": "https://www.modernsky.com/2026/09/03/super-strawberry-music-festival-assembles-multiple-international-musicians-guangzhou-and-shijiazhuang-welcome-diverse-world-sounds/",
+      "sourceTitle": "摩登天空主办方：2026广州超级草莓9.25阵容海报",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://chilichill-music.com/live",
+          "title": "ChiliChill 官方公演页：9.25广州"
+        },
+        {
+          "url": "https://huacheng.gz-cmc.com/pages/2026/09/26/70765f52a3a84d6088087054c7a2d5c9.html",
+          "title": "广州日报新花城：9月25日广州草莓现场登台报道"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "主办方9月25日艺人海报与广州日报新花城9月26日现场报道闭合；报道明确ChiliChill于前一日在南沙音乐秀场登台。"
+      }
+    },
+    {
+      "id": "special-2026-10-06-shanghai-red-land",
+      "cityId": "shanghai",
+      "title": "RED LAND 2026",
+      "date": "2026-10-06",
+      "location": null,
+      "series": "special",
+      "venue": "复兴岛（上海市杨浦区）",
+      "sourceUrl": "https://chilichill-music.com/live",
+      "sourceTitle": "ChiliChill 官方公演页：10.6上海RedLand",
+      "locationPrecision": "city-center",
+      "status": "documented",
+      "additionalSources": [
+        {
+          "url": "https://www.shyp.gov.cn/shypq/ggfw-bmgg/20260921/513795.html",
+          "title": "杨浦区人民政府：RED LAND 2026名称、10月2日至6日档期及复兴岛场地"
+        },
+        {
+          "url": "https://www.707o.cc/api/stations",
+          "title": "707o公开日程：ChiliChill上海Red Land，2026-10-06；2026-10-09读取存档"
+        }
+      ],
+      "evidence": {
+        "scheduleConfidence": "high",
+        "venueConfidence": "high",
+        "occurrence": "confirmed",
+        "note": "官网列10.6上海RedLand；707o存档日程列2026-10-06。2026-10-11维护者确认活动为RED LAND 2026、地点在杨浦区复兴岛，与本次读取的区政府公告一致。作为游戏二次元线下活动参演归入special，不误归为独立音乐节；未补造具体舞台或精确坐标。"
+      }
+    }
+  ],
+  "excludedStopIds": [
+    "festival-2026-05-02-wuhan"
+  ]
+}

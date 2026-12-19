@@ -1,0 +1,85 @@
+@layer ui {
+  .brand-capsule {
+    --brand-size: 64px;
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    width: max-content;
+    max-width: 100%;
+    isolation: isolate;
+    gap: 8px;
+    height: 76px;
+    padding: 5px 10px 5px 5px;
+    border-radius: 100px;
+    pointer-events: auto;
+    animation: reveal .8s var(--lwc-md-sys-motion-easing-expressive) both;
+  }
+  .brand-home {
+    display: flex;
+    align-items: center;
+    min-height: 60px;
+    background: transparent;
+    border-radius: 100px;
+    text-align: left;
+  }
+  /* logo 与字标是两个独立可点按元素，间距沿用原 brand-home 的 gap（11px / 横向 13px） */
+  .brand-home--mark { padding: 0; margin-inline-end: 3px; }
+  .brand-home--copy { padding: 0 13px 0 0; }
+  .brand-home:hover, .brand-home:focus-visible {
+    background: var(--lwc-md-sys-color-surface-container);
+  }
+  .brand-mark {
+    display: grid;
+    place-items: center;
+    width: var(--brand-size);
+    height: var(--brand-size);
+    flex: 0 0 auto;
+  }
+  .brand-mark img { display: block; width: var(--brand-size); height: var(--brand-size); }
+  .brand-copy { display: flex; flex-direction: column; gap: 1px; white-space: nowrap; }
+  .brand-prefix { font-family: var(--lwc-font-display, 'Fraunces', Georgia, serif); font-weight: 500; font-size: 12px; line-height: 1.3; font-variation-settings: 'SOFT' 100; color: var(--lwc-md-sys-color-on-surface-variant); letter-spacing: .65px; }
+  .brand-copy strong { font-family: var(--lwc-font-sans, 'Atkinson Hyperlegible Next', sans-serif); font-weight: 600; font-size: 24px; line-height: 1.25; letter-spacing: -.012em; }
+  .brand-capsule--wordmark {
+    --brand-height: 76px;
+    --brand-globe-diameter: calc(var(--brand-height) + 2px);
+    --brand-art-size: calc(var(--brand-globe-diameter) * 160 / 108);
+    --brand-logo-gap: 28px;
+    --brand-hairline: rgb(255 255 255 / 52%);
+    position: relative;
+    border: 0;
+    gap: 0;
+    padding: 6px 13px 6px 0;
+    box-shadow: inset 0 0 0 1px var(--brand-hairline), var(--shadow);
+  }
+  [data-theme='night'] .brand-capsule--wordmark { --brand-hairline: rgb(255 255 255 / 9%); }
+  .brand-capsule--horizontal .brand-home--mark { margin-inline-end: 5px; }
+  .brand-capsule--horizontal .brand-copy { flex-direction: row; align-items: baseline; gap: 6px; }
+  .brand-capsule--horizontal .brand-prefix { font-family: var(--lwc-font-display, 'Fraunces', Georgia, serif); font-weight: 500; font-size: 20px; line-height: 1.3; font-variation-settings: 'SOFT' 100; letter-spacing: -.6px; color: var(--lwc-md-sys-color-on-surface); }
+  .brand-capsule--horizontal .brand-copy strong { font-size: 22px; }
+  .brand-capsule--wordmark .brand-prefix { font-size: calc(20px * var(--brand-text-scale, 1)); }
+  .brand-capsule--wordmark .brand-copy strong { font-size: calc(22px * var(--brand-text-scale, 1)); }
+  /* The SVG globe is 108/160 of its canvas; the layout slot ends at the globe's right edge. */
+  .brand-capsule--wordmark .brand-home { gap: var(--brand-logo-gap); padding-right: 0; }
+  .brand-capsule--wordmark .brand-home:hover, .brand-capsule--wordmark .brand-home:focus-visible { background: transparent; color: var(--lwc-md-sys-color-primary); }
+  .brand-capsule--wordmark .brand-home:active { transform: none; }
+  .brand-capsule--wordmark .brand-mark { width: calc((var(--brand-height) + var(--brand-globe-diameter)) / 2); }
+  .brand-capsule--wordmark .brand-mark img {
+    position: absolute;
+    left: calc(var(--brand-height) / 2);
+    top: 50%;
+    width: var(--brand-art-size);
+    height: var(--brand-art-size);
+    transform: translate(-50%, -50%);
+  }
+}
+
+@layer responsive {
+  @media (max-height: 600px) {
+    .app-header .brand-capsule { --brand-size: 50px; height: 64px; }
+    .app-header .brand-capsule--wordmark { --brand-height: 64px; --brand-logo-gap: 20px; }
+    .app-header .brand-home { min-height: 50px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .brand-capsule { animation: none; }
+  }
+}

@@ -1,0 +1,168 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 22%, rgb(169 192 151 / 78%), transparent 30%),
+    radial-gradient(circle at 87% 70%, rgb(218 193 154 / 74%), transparent 28%),
+    linear-gradient(145deg, #d9e1cd, #f2ead5 56%, #b9c8ab);
+}
+
+.comments-fixture-shell {
+  position: relative;
+  min-height: 100svh;
+  isolation: isolate;
+}
+
+.comments-fixture-shell::before,
+.comments-fixture-shell::after {
+  position: fixed;
+  z-index: -1;
+  content: '';
+  pointer-events: none;
+}
+
+.comments-fixture-shell::before {
+  inset: 8% 18% 16% 10%;
+  border: 1px solid rgb(38 56 45 / 18%);
+  border-radius: 42% 58% 50% 43%;
+  transform: rotate(-8deg);
+}
+
+.comments-fixture-shell::after {
+  top: 14%;
+  right: 10%;
+  width: min(32vw, 420px);
+  aspect-ratio: 1;
+  border: 1px solid rgb(38 56 45 / 16%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 58px rgb(255 255 255 / 8%);
+}
+
+.comments-fixture-controls {
+  position: fixed;
+  z-index: 80;
+  top: 14px;
+  left: 14px;
+  max-width: min(620px, calc(100vw - 28px));
+  max-height: calc(100svh - 28px);
+  overflow: auto;
+  padding: 12px 14px;
+  border: 1px solid rgb(38 56 45 / 22%);
+  border-radius: 16px;
+  background: rgb(250 246 235 / 94%);
+  color: #26382d;
+  box-shadow: 0 14px 38px rgb(38 56 45 / 18%);
+  font: 12px/1.6 'Atkinson Hyperlegible Next', 'Microsoft YaHei', sans-serif;
+}
+
+.comments-fixture-controls > summary {
+  min-height: 32px;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.comments-fixture-controls nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 9px 0;
+}
+
+.comments-fixture-controls button {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid #52604d;
+  border-radius: 10px;
+  background: #f3eddd;
+  color: #26382d;
+  font: inherit;
+}
+
+.comments-fixture-controls [role='status'] {
+  margin: 8px 0;
+  color: #52604d;
+}
+
+.comments-fixture-controls pre {
+  max-width: 100%;
+  overflow: auto;
+  font: 10px/1.5 'Chivo Mono', monospace;
+}
+
+.comments-private-fixture {
+  position: fixed;
+  z-index: 70;
+  right: 14px;
+  bottom: 14px;
+  max-width: min(560px, calc(100vw - 28px));
+  border: 1px solid rgb(38 56 45 / 22%);
+  border-radius: 16px;
+  background: rgb(250 246 235 / 96%);
+  color: #26382d;
+  box-shadow: 0 14px 38px rgb(38 56 45 / 18%);
+  font: 12px/1.6 'Atkinson Hyperlegible Next', 'Microsoft YaHei', sans-serif;
+}
+
+.comments-private-fixture[open] {
+  inset: 70px 16px 16px;
+  max-width: none;
+  overflow: auto;
+  padding: 12px 14px 20px;
+}
+
+.comments-private-fixture > summary {
+  min-height: 36px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.comments-private-fixture nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.comments-private-fixture button {
+  min-height: 36px;
+  padding: 0 11px;
+  border: 1px solid #52604d;
+  border-radius: 10px;
+  background: #f3eddd;
+  color: #26382d;
+  font: inherit;
+}
+
+.comments-private-dock {
+  width: min(100%, 980px);
+  margin: 10px auto 0;
+}
+
+.comments-private-frame {
+  overflow: hidden;
+  border: 1px solid var(--community-border, #c0d2e6);
+  border-radius: 18px;
+  background: var(--community-frame-surface, color-mix(in srgb, #e3ecf7 92%, #fafdff));
+  color: var(--community-on-surface, #0a2544);
+  box-shadow: 0 15px 60px rgb(14 23 38 / 21%);
+}
+
+@media (max-width: 600px) {
+  .comments-fixture-controls {
+    top: 8px;
+    left: 8px;
+    max-width: calc(100vw - 16px);
+    max-height: calc(100svh - 16px);
+  }
+
+  .comments-private-fixture[open] {
+    inset: 56px 8px 8px;
+  }
+}

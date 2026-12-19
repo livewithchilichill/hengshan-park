@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.wrangler/
+coverage/
+tmp/
+.vitest/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+*.p12
+.DS_Store

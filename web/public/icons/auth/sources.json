@@ -1,0 +1,62 @@
+{
+  "retrievedAt": "2026-10-11",
+  "simpleIconsVersion": "16.34.0",
+  "assets": [
+    {
+      "id": "google",
+      "source": "https://developers.google.com/static/identity/images/signin-assets.zip",
+      "guidelines": "https://developers.google.com/identity/branding-guidelines",
+      "license": "Google brand guidelines; trademark retained",
+      "file": "google.svg",
+      "sha256": "27e1bad9f5ccc12d4d447b7b604f97a5f34c3d8300051e781a0aa1af35cb51a8"
+    },
+    {
+      "id": "microsoft",
+      "source": "https://learn.microsoft.com/en-us/entra/identity-platform/media/howto-add-branding-in-apps/ms-symbollockup_mssymbol_19.svg",
+      "guidelines": "https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps",
+      "license": "Microsoft sign-in brand guidelines; trademark retained",
+      "file": "microsoft.svg",
+      "sha256": "929f48f88c8ca7f3f5d294be47ec4caf51acc28ac25340c19a903125d7ecd84a"
+    },
+    {
+      "id": "bilibili",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.34.0/icons/bilibili.svg",
+      "brandSource": "https://www.bilibili.com",
+      "license": "CC0-1.0 (Simple Icons artwork); trademark retained",
+      "file": "bilibili.svg",
+      "sha256": "b765d3899f1d4ffa4b9be5fb6f4ef41b3d9c5e6905f174c29e92b43409483d24"
+    },
+    {
+      "id": "qq",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.34.0/icons/qq.svg",
+      "brandSource": "https://en.wikipedia.org/wiki/File:Tencent_QQ.svg",
+      "license": "CC0-1.0 (Simple Icons artwork); trademark retained",
+      "file": "qq.svg",
+      "sha256": "17372d117ab2c56d3aeb9cd18cdac8b9bcec875872e89222aec8f90e31e31636"
+    },
+    {
+      "id": "wechat",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.34.0/icons/wechat.svg",
+      "brandSource": "https://wechat.design/tool/brand",
+      "license": "CC0-1.0 (Simple Icons artwork); trademark retained",
+      "file": "wechat.svg",
+      "sha256": "439de170dff232935f08357fbfb852bb302545d6125861ed6074fe6237b3f912"
+    },
+    {
+      "id": "xiaohongshu",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.34.0/icons/xiaohongshu.svg",
+      "brandSource": "https://pro.xiaohongshu.com",
+      "license": "CC0-1.0 (Simple Icons artwork); trademark retained",
+      "file": "xiaohongshu.svg",
+      "sha256": "23315f1bf4178aabeefe3a35459bd7021c79eb047ca84732294c9f1a7a0b1894"
+    },
+    {
+      "id": "github",
+      "source": "https://github.com/simple-icons/simple-icons/blob/16.34.0/icons/github.svg",
+      "brandSource": "https://github.com/logos",
+      "license": "CC0-1.0 (Simple Icons artwork); trademark retained",
+      "file": "github.svg",
+      "sha256": "476ba7aa67b86da7d6e7567b08a4bf0eb1a2fd28da5fc243f8ee39a2f1ea6773"
+    }
+  ]
+}

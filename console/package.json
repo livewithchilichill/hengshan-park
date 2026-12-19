@@ -1,0 +1,19 @@
+{
+  "name": "@lwcc/hengshan-park-console",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "check": "tsc -p tsconfig.json && node --import ../scripts/ts-loader.mjs --import ./test/test-host.mjs --test --test-isolation=none --test-concurrency=1 test/*.test.mjs",
+    "test": "node --import ../scripts/ts-loader.mjs --import ./test/test-host.mjs --test --test-isolation=none --test-concurrency=1 test/*.test.mjs"
+  },
+  "dependencies": {
+    "@lwcc/console-sdk": "0.1.0",
+    "@lwcc/contracts": "0.1.0",
+    "@refinedev/core": "5.0.12",
+    "react": "19.3.0"
+  }
+}

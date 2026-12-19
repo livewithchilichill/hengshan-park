@@ -1,0 +1,32 @@
+.glass-style-switch { min-width: 0; width: 100%; margin: 18px 0 0; padding: 0; border: 0; color: var(--lwc-ink); }
+.glass-style-switch legend { padding: 0; margin-bottom: 10px; font: var(--t-label-m); font-weight: 600; }
+.glass-style-segments { min-inline-size: 0; margin-block-start: 2px; }
+.glass-style-choice {
+  position: relative;
+  min-inline-size: 0;
+  user-select: none;
+}
+.glass-style-choice > input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.app-shell .glass-style-switch .glass-style-segments.lwc-connected > .glass-style-choice > input[type='radio'] {
+  inset-block-start: 50%;
+  inset-inline: 0;
+  translate: 0 -50%;
+  inline-size: 100%;
+  block-size: max(100%, var(--lwc-touch, 40px));
+  margin: 0;
+  overflow: visible;
+  clip-path: none;
+}
+.glass-style-choice > span { min-inline-size: 0; overflow-wrap: anywhere; }
+.glass-style-choice > svg { display: none; width: 12px; height: 12px; flex: 0 0 auto; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.glass-style-choice:has(input:checked) { font-weight: 700; }
+.glass-style-choice:has(input:checked) > svg { display: block; }
+.glass-style-choice input:focus-visible { outline: none; }
+.glass-style-choice:has(input:focus-visible) { outline: 3px solid var(--lwc-focus-ring); outline-offset: 2px; }
+@media (max-width: 390px) {
+  .app-shell .glass-style-switch .lwc-connected > .lwc-segment {
+    gap: 3px;
+    padding-inline: 3px;
+    font-size: 11px;
+  }
+}

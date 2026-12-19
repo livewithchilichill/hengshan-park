@@ -1,0 +1,49 @@
+{
+  "name": "livewithchilichill-hengshan-park",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "First-station map, community, media, and moderation repository for Live with ChiliChill.",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "workspaces": [
+    "web",
+    "api",
+    "console"
+  ],
+  "dependencies": {
+    "@lwcc/contracts": "file:../.packed-lwcc/lwcc-contracts-0.1.0.tgz",
+    "@lwcc/browser-ports": "file:../.packed-lwcc/lwcc-browser-ports-0.1.0.tgz",
+    "@lwcc/identity-protocol": "file:../.packed-lwcc/lwcc-identity-protocol-0.1.0.tgz",
+    "@lwcc/edge-core": "file:../.packed-lwcc/lwcc-edge-core-0.1.0.tgz",
+    "@lwcc/ui": "file:../.packed-lwcc/lwcc-ui-0.1.0.tgz",
+    "@lwcc/console-sdk": "file:../.packed-lwcc/lwcc-console-sdk-0.1.0.tgz",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "overrides": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "scripts": {
+    "check": "node scripts/check-boundaries.mjs && node scripts/check-schema-coupling.mjs && node scripts/check-migrations.mjs && node scripts/validate-map-data.mjs --self-test && npm run check --workspaces --if-present",
+    "test": "node --experimental-strip-types --test --test-isolation=none scripts/validate-map-data.test.mjs scripts/manage-tour-schedule.test.mjs",
+    "build": "npm run build --workspaces --if-present && node scripts/check-web-assets.mjs"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.1",
+    "@types/geojson": "7946.0.16",
+    "@types/node": "24.19.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/topojson-client": "3.1.5",
+    "@vitejs/plugin-react": "6.1.1",
+    "postcss": "8.5.28",
+    "typescript": "7.0.2",
+    "vite": "8.3.2",
+    "vitest": "5.0.3",
+    "esbuild": "0.28.2"
+  }
+}

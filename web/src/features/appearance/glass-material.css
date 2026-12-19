@@ -1,0 +1,100 @@
+@layer material {
+  .appearance-root[data-glass-style='translucent'] .app-shell {
+    --glass: color-mix(in srgb, var(--lwc-surface) 74%, transparent);
+    --glass-backdrop: none;
+    --glass-shadow: 0 6px 24px color-mix(in srgb, var(--lwc-glass-shade) 45%, transparent);
+  }
+  .appearance-root[data-glass-style='frosted'] .app-shell {
+    --glass: color-mix(in srgb, var(--lwc-surface) 79%, transparent);
+    --glass-backdrop: blur(24px) saturate(1.18);
+    --glass-shadow: var(--shadow);
+  }
+  .appearance-root[data-glass-style='liquid'] .app-shell {
+    --glass: color-mix(in srgb, var(--lwc-surface) 48%, transparent);
+    --glass-backdrop: blur(5px) saturate(1.2);
+    --glass-shadow: inset 0 1.5px 1px var(--lwc-glass-highlight), inset 1px 0 1px color-mix(in srgb, var(--lwc-glass-highlight) 64%, transparent), inset 0 -1px 1px var(--lwc-glass-shade), 0 12px 28px color-mix(in srgb, var(--lwc-glass-shade) 70%, transparent), 0 2px 5px color-mix(in srgb, var(--lwc-glass-shade) 35%, transparent);
+  }
+  .appearance-root[data-glass-style='translucent'] .app-shell[data-palette='ahead-flank'] { --glass: color-mix(in srgb, var(--lwc-surface) 78%, transparent); }
+  .appearance-root[data-glass-style='frosted'] .app-shell[data-palette='ahead-flank'] { --glass: color-mix(in srgb, var(--lwc-surface) 84%, transparent); }
+  .appearance-root[data-glass-style='liquid'] .app-shell[data-palette='ahead-flank'] {
+    --glass: color-mix(in srgb, var(--lwc-surface) 54%, transparent);
+  }
+}
+
+@layer base {
+  .appearance-root { display: contents; }
+  .glass-filter-definitions { position: fixed; width: 0; height: 0; pointer-events: none; overflow: hidden; }
+}
+
+@layer ui {
+  .glass-style-section { margin: 4px 0 20px; padding-bottom: 20px; border-bottom: 1px solid var(--lwc-md-sys-color-outline-variant); }
+  .glass-style-section h3 { margin: 0 0 12px; font: var(--t-title-s); }
+  .glass-style-help { display: none; margin: 10px 0 0; color: var(--lwc-ink-muted); font: var(--t-label-s); line-height: 1.7; }
+  .appearance-root:is([data-glass-renderer='soft'], [data-glass-renderer='opaque']) .glass-style-help { display: block; }
+  .glass-style-help span { display: none; }
+  .appearance-root[data-glass-renderer='soft'] .glass-style-help .glass-help-soft { display: inline; }
+  .appearance-root[data-glass-renderer='opaque'] .glass-style-help .glass-help-opaque { display: inline; }
+}
+
+/* Map and community surfaces are unlayered, so resolve the material on the
+   surface itself, where the optional SVG refraction URL is installed. */
+.appearance-root .app-shell :is(.glass, .map-controls, .account-popover, .discover-panel, .community-search) {
+  backdrop-filter: var(--glass-refraction, blur(0px)) var(--glass-backdrop);
+  box-shadow: var(--glass-shadow, var(--shadow));
+}
+.appearance-root .app-shell :is(.account-popover, .discover-panel) {
+  --glass-refraction: blur(0px);
+  background-color: var(--glass);
+}
+.appearance-root .app-shell .community-search {
+  --reading-surface: var(--lwc-surface-raised);
+  background-color: color-mix(in srgb, var(--reading-surface) 94%, transparent);
+}
+.appearance-root .community-search:focus-within { border-color: var(--lwc-focus-ring); }
+
+.appearance-root[data-glass-style='translucent'] .app-shell :is(.glass, .map-controls, .account-popover, .discover-panel, .community-search) {
+  backdrop-filter: none;
+}
+.appearance-root[data-glass-style='liquid'] .app-shell {
+  --panel-opacity: 78%;
+  --reading-opacity: 92%;
+  &:where([data-theme='night']) { --panel-opacity: 86%; --reading-opacity: 94%; }
+  & :is(.floating-panel, .discover-panel, .account-popover, .account-card, .schedule-page-card, .community-search) {
+    --glass-backdrop: blur(8px) saturate(1.14);
+    background-color: color-mix(in srgb, var(--reading-surface, var(--lwc-surface)) var(--reading-opacity), transparent);
+  }
+  & :is(.floating-panel, .discover-panel) {
+    background-color: color-mix(in srgb, var(--lwc-surface) var(--panel-opacity), transparent);
+  }
+}
+
+.appearance-root[data-glass-renderer='opaque'] .app-shell {
+  --glass: var(--lwc-surface);
+  --glass-backdrop: none;
+  --glass-shadow: var(--shadow);
+  & :is(.glass, .map-controls, .account-popover, .discover-panel, .community-search) {
+    background: var(--reading-surface, var(--lwc-surface));
+    backdrop-filter: none;
+  }
+}
+
+/* Also cover first paint and preference changes before React updates the renderer. */
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  .appearance-root[data-glass-style] .app-shell {
+    --glass: var(--lwc-surface);
+    --glass-backdrop: none;
+    --glass-shadow: var(--shadow);
+    & :is(.glass, .map-controls, .account-popover, .discover-panel, .community-search) {
+      background: var(--reading-surface, var(--lwc-surface));
+      backdrop-filter: none;
+    }
+  }
+}
+@media (forced-colors: active) {
+  .appearance-root[data-glass-style] .app-shell :is(.glass, .map-controls, .account-popover, .discover-panel, .community-search) {
+    border: 1px solid CanvasText;
+    background: Canvas;
+    color: CanvasText;
+    box-shadow: none;
+  }
+}

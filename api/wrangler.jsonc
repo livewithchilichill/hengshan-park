@@ -1,0 +1,83 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "lwcc-hengshan",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-10-06",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "env": {
+    "local": {
+      "workers_dev": false,
+      "preview_urls": false,
+      "d1_databases": [{
+        "binding": "COMMUNITY_DB",
+        "database_name": "lwcc-community-local",
+        "database_id": "00000000-0000-0000-0000-000000000002",
+        // Phase D-2 clean community-domain baseline (0001..0039 final-state projection).
+        "migrations_dir": "migrations"
+      }],
+      "r2_buckets": [{
+        "binding": "MEDIA_BUCKET",
+        "bucket_name": "lwcc-media-local"
+      }],
+      "queues": {
+        "producers": [{ "binding": "MEDIA_QUEUE", "queue": "lwcc-media-local" }],
+        "consumers": [{
+          "queue": "lwcc-media-local",
+          "max_batch_size": 10,
+          "max_batch_timeout": 5,
+          "max_retries": 5,
+          "retry_delay": 60,
+          "dead_letter_queue": "lwcc-media-local-dlq"
+        }]
+      },
+      "assets": {
+        "directory": "../web/dist",
+        "binding": "ASSETS",
+        "not_found_handling": "none",
+        "run_worker_first": true
+      },
+      "services": [
+        { "binding": "IDENTITY_SERVICE", "service": "lwcc-identity" }
+      ],
+      "vars": {
+        "LOCAL_ONLY": "true",
+        "PUBLIC_ORIGIN": "http://127.0.0.1:5173",
+        "MAP_ORIGIN": "http://127.0.0.1:5173",
+        "API_ORIGIN": "http://127.0.0.1:8787",
+        "ADMIN_ORIGIN": "http://127.0.0.1:8788",
+        "PASSPORT_ORIGIN": "http://127.0.0.1:8788",
+        "MEDIA_PUBLIC_BASE_URL": "http://127.0.0.1:8787",
+        "MEDIA_UPLOADS_ENABLED": "true",
+        "ADMIN_MODERATION_BATCH_ENABLED": "true",
+        "ADMIN_MODERATION_D1_TIER": "paid"
+      }
+    }
+  },
+  // Staging / production template (keep real IDs and secrets outside Git):
+  // - Duplicate the env.local binding matrix under env.staging / env.production:
+  //   COMMUNITY_DB (real ID injected by the private deployment overlay),
+  //   MEDIA_BUCKET, MEDIA_QUEUE producer + consumer + dead_letter_queue,
+  //   ASSETS (run_worker_first: true) and IDENTITY_SERVICE.
+  // - Production routes (custom_domain: true):
+  //   livewith.cc, www.livewith.cc, we.livewith.cc, media.livewith.cc,
+  //   api.livewith.cc.
+  // - Production vars:
+  //   PUBLIC_ORIGIN=https://we.livewith.cc, MAP_ORIGIN=https://livewith.cc,
+  //   API_ORIGIN=https://api.livewith.cc, ADMIN_ORIGIN=https://dashboard.livewith.cc,
+  //   PASSPORT_ORIGIN=https://passport.livewith.cc,
+  //   MEDIA_PUBLIC_BASE_URL=https://media.livewith.cc,
+  //   MEDIA_UPLOADS_ENABLED=true, ADMIN_MODERATION_BATCH_ENABLED=true,
+  //   ADMIN_MODERATION_D1_TIER=paid.
+  // - Secrets (wrangler secret put; never commit):
+  //   INTERNAL_SERVICE_SECRET, STEP_UP_ASSERTION_SECRET, FEED_CURSOR_SECRET.
+  // - No control-plane cron/trigger is declared here; Cron belongs to project-60.
+  //   No Cloudflare Account ID, real database_id, bucket id or key material is
+  //   stored in this file.
+  "dev": {
+    "ip": "127.0.0.1",
+    "port": 8787,
+    "local_protocol": "http"
+  }
+}

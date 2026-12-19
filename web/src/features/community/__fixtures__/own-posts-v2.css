@@ -1,0 +1,23 @@
+.d1-fixture-shell {
+  background: radial-gradient(ellipse at 50% 80%, #d9e1cf, #f4f2e9 70%);
+}
+.d1-fixture-controls {
+  position: absolute;
+  top: 14px;
+  left: 15px;
+  right: 15px;
+  z-index: 40;
+  max-height: 25svh;
+  overflow: auto;
+  padding: 10px 14px;
+  border: 1px solid #b4bca9;
+  border-radius: 12px;
+  background: #f4f2e9;
+  color: #283b31;
+  font-size: 11px;
+}
+.d1-fixture-controls summary { cursor: pointer; font-family: 'Chivo Mono', 'Noto Sans SC', monospace; }
+.d1-fixture-controls nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.d1-fixture-controls button { padding: 8px 10px; border-radius: 8px; background: #dbe5d2; color: #24392b; }
+.d1-fixture-controls > button { margin-top: 8px; }
+.d1-fixture-controls pre { white-space: pre-wrap; overflow-wrap: anywhere; }

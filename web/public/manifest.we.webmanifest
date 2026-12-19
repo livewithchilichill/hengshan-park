@@ -1,0 +1,39 @@
+{
+  "id": "/?site=we",
+  "name": "ChiliChill 全国公演地图 | 现地笔记 - Live with ChiliChill (Lw/CC)",
+  "short_name": "we Lw/CC",
+  "description": "现地笔记：与乐迷分享 ChiliChill 的公演见闻。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#edf3fa",
+  "theme_color": "#edf3fa",
+  "categories": [
+    "music",
+    "entertainment",
+    "travel"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

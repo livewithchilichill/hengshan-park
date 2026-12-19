@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "projection": "Equal Earth",
+  "coordinateSystem": "WGS84",
+  "china": {
+    "status": "verified",
+    "path": "/data/china-approved.geojson",
+    "source": "http://bzdt.ch.mnr.gov.cn/browse.html?picId=4o28b0625501ad13015501ad2bfc2187",
+    "approvalNumber": "GS(2023)2767号",
+    "sha256": "a00072616ffd5294f7d69fa9d65eb22239f14ea47f7e678161340606122d03f5",
+    "method": "official-reference-trace",
+    "reference": {
+      "path": "/data/china-official-reference.eps",
+      "sha256": "8709aa9590acaef2926fab9ad6979665c7caf8469ec7186ea33edeb9838368cc",
+      "downloadUrl": "https://bzdt-sbsm.obs.cn-north-4.myhuaweicloud.com/prototype/%E5%AF%B9%E5%BC%80/4o28b0625501ad13015501ad2bfc2187b.zip",
+      "downloadApi": "http://bzdt.ch.mnr.gov.cn/sbsm/supermap/downloadPic.do?pictureId=4o28b0625501ad13015501ad2bfc2187&picType=eps",
+      "recordId": "4o28b0625501ad13015501ad2bfc2187",
+      "title": "中国地图 1∶740万 对开 / 界线版 无邻国 无河流 线划一",
+      "retrievedAt": "2026-10-02",
+      "attribution": "自然资源部标准地图服务系统",
+      "usageNote": "官方页面说明：直接使用标准地图需要标注审图号；修改后公开使用应另行核实审图要求。"
+    },
+    "review": {
+      "status": "source-and-geometry-validated",
+      "recordPath": "/hengshan-park/docs/MAP_AND_SCHEDULE_DATA.md",
+      "note": "Status tracks source-byte and geometry validation, not regulatory approval of this derived map.",
+      "coordinateAccuracy": "Approximate cartographic reconstruction, not surveyed boundary coordinates.",
+      "mainFitControlCount": 33,
+      "mainFitRmseSourcePoints": 2.8098831745129544,
+      "mainFitNominalRmseKm": 7.335,
+      "mainFitNominalMaxResidualKm": 20.868,
+      "insetRegistrationControlCount": 8,
+      "insetRegistrationRmseSourcePoints": 1.3105909202998407,
+      "insetProjection": "Independent spherical Lambert conformal conic fit; city and reef-symbol controls from 3.97 to 23.12N.",
+      "coastlineFill": "Original main-panel mainland coast joined to its land border, plus 167 closed island rings; reef symbols are not land polygons."
+    }
+  },
+  "cities": {
+    "source": "https://www.geonames.org/",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "count": 42,
+    "coverage": "representative-city-seat-seeds",
+    "hiddenByDefault": true,
+    "retrievedAt": "2026-10-02"
+  }
+}
