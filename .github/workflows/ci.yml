@@ -1,14 +1,8 @@
-# Independent private hengshan-park repository CI.
-# No Cloudflare account id, no live database_id, no machine path.
+# Independent public hengshan-park repository CI.
+# No Cloudflare account id, no live database_id, no machine path, no secrets required.
 # Map validation uses the in-repo derived-geometry mode. EPS masters stay out of this repo.
-#
-# @lwcc/* consumption: the six shared packages come from the private
-# livewithchilichill/project-60 repository. This workflow consumes the offline
-# .tgz directory at ../.packed-lwcc, built from a sibling project-60 checkout.
-# Alternative: publish those six packages to private GitHub Packages
-# (https://npm.pkg.github.com), replace the root file: dependencies in
-# package.json with the published 0.1.0 versions, and set
-# NODE_AUTH_TOKEN/NPM_CONFIG_REGISTRY in actions/setup-node.
+# The six shared @lwcc/* packages are pinned to immutable public GitHub Release
+# tarballs from livewithchilichill/project-60 with SHA-512 integrities in package-lock.json.
 name: ci
 
 on:
@@ -18,9 +12,6 @@ on:
 
 permissions:
   contents: read
-
-env:
-  PROJECT60_REF: "896e2b02e3bf6e125dc5198195ed8cd261a85538"
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
@@ -35,61 +26,11 @@ jobs:
         with:
           persist-credentials: false
 
-      # Runs before the shared-package checkout and lockfile integrity sync so
-      # the npm cache key hashes only the committed root package-lock.json.
       - uses: actions/setup-node@v6
         with:
           node-version: "24"
           cache: npm
           cache-dependency-path: package-lock.json
-
-      - name: Mint read-only token for project-60
-        id: project60-token
-        uses: actions/create-github-app-token@v3
-        with:
-          client-id: ${{ vars.LWCC_PROJECT60_APP_CLIENT_ID }}
-          private-key: ${{ secrets.LWCC_PROJECT60_APP_PRIVATE_KEY }}
-          owner: livewithchilichill
-          repositories: project-60
-
-      - name: Checkout private shared-package source
-        uses: actions/checkout@v6
-        with:
-          repository: livewithchilichill/project-60
-          ref: ${{ env.PROJECT60_REF }}
-          token: ${{ steps.project60-token.outputs.token }}
-          path: .project-60-src
-          persist-credentials: false
-
-      - name: Prepare offline @lwcc tarball directory
-        run: |
-          trap 'rm -rf .project-60-src' EXIT
-          mkdir -p "${{ github.workspace }}/../.packed-lwcc"
-          node .project-60-src/scripts/pack-packages.mjs --out "${{ github.workspace }}/../.packed-lwcc"
-          test "$(find "${{ github.workspace }}/../.packed-lwcc" -maxdepth 1 -name 'lwcc-*.tgz' | wc -l)" -eq 6
-          rm -rf .project-60-src
-
-      - name: Sync offline @lwcc tarball integrities
-        run: |
-          node -e '
-            const crypto = require("node:crypto");
-            const fs = require("node:fs");
-            const path = require("node:path");
-            const lockPath = "package-lock.json";
-            const lock = JSON.parse(fs.readFileSync(lockPath, "utf8"));
-            const re = /^file:\.\.\/\.packed-lwcc\/(lwcc-[A-Za-z0-9._-]+\.tgz)$/;
-            let updated = 0;
-            for (const entry of Object.values(lock.packages ?? {})) {
-              const match = typeof entry?.resolved === "string" ? re.exec(entry.resolved) : null;
-              if (!match) continue;
-              const tarballPath = path.join("..", ".packed-lwcc", match[1]);
-              const hash = crypto.createHash("sha512").update(fs.readFileSync(tarballPath)).digest("base64");
-              entry.integrity = `sha512-${hash}`;
-              updated += 1;
-            }
-            if (updated !== 6) throw new Error(`Expected 6 offline @lwcc tarball entries, updated ${updated}`);
-            fs.writeFileSync(lockPath, `${JSON.stringify(lock, null, 2)}\n`, "utf8");
-          '
 
       - name: Install
         run: npm ci

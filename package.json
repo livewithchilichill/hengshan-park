@@ -14,16 +14,22 @@
     "console"
   ],
   "dependencies": {
-    "@lwcc/contracts": "file:../.packed-lwcc/lwcc-contracts-0.1.0.tgz",
-    "@lwcc/browser-ports": "file:../.packed-lwcc/lwcc-browser-ports-0.1.0.tgz",
-    "@lwcc/identity-protocol": "file:../.packed-lwcc/lwcc-identity-protocol-0.1.0.tgz",
-    "@lwcc/edge-core": "file:../.packed-lwcc/lwcc-edge-core-0.1.0.tgz",
-    "@lwcc/ui": "file:../.packed-lwcc/lwcc-ui-0.1.0.tgz",
-    "@lwcc/console-sdk": "file:../.packed-lwcc/lwcc-console-sdk-0.1.0.tgz",
+    "@lwcc/contracts": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-contracts-0.1.0.tgz",
+    "@lwcc/browser-ports": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-browser-ports-0.1.0.tgz",
+    "@lwcc/identity-protocol": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-identity-protocol-0.1.0.tgz",
+    "@lwcc/edge-core": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-edge-core-0.1.0.tgz",
+    "@lwcc/ui": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-ui-0.1.0.tgz",
+    "@lwcc/console-sdk": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-console-sdk-0.1.0.tgz",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "overrides": {
+    "@lwcc/contracts": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-contracts-0.1.0.tgz",
+    "@lwcc/browser-ports": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-browser-ports-0.1.0.tgz",
+    "@lwcc/identity-protocol": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-identity-protocol-0.1.0.tgz",
+    "@lwcc/edge-core": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-edge-core-0.1.0.tgz",
+    "@lwcc/ui": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-ui-0.1.0.tgz",
+    "@lwcc/console-sdk": "https://github.com/livewithchilichill/project-60/releases/download/packages-v0.1.0/lwcc-console-sdk-0.1.0.tgz",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
