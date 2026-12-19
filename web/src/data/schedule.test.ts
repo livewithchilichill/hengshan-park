@@ -23,7 +23,7 @@ describe('published schedule evidence', () => {
     }
   })
 
-  it('fills all eight first-tour venues from the maintainer correction', () => {
+  it('fills all eight first-tour venues from verified public venue facts', () => {
     const venues = {
       shanghai: 'MODERN SKY LAB（上海）', shenzhen: 'HOU LIVE（下沙店）',
       chongqing: 'MAO Livehouse（重庆）', chengdu: 'CH8冇独空间（完美店）',
@@ -36,7 +36,7 @@ describe('published schedule evidence', () => {
     for (const stop of firstTour) {
       expect(stop.venue).toBe(venues[stop.cityId as keyof typeof venues])
       expect(stop).toMatchObject({ status: 'documented', locationPrecision: 'city-center', evidence: { venueConfidence: 'high', occurrence: 'confirmed' } })
-      expect(stop.evidence?.note).toContain('维护者')
+      expect(stop.evidence?.note).toContain('地图使用城市中心锚点')
       expect(occurredIds.has(stop.id)).toBe(true)
     }
   })
@@ -75,8 +75,17 @@ describe('published schedule evidence', () => {
     const beijing = schedule.stops.find(stop => stop.id === 'human-2-beijing-2026-05-24')
     expect(beijing?.date).toBe('2026-05-24')
     expect(beijing).toMatchObject({ status: 'documented', evidence: { scheduleConfidence: 'high', occurrence: 'confirmed' } })
-    expect(beijing?.evidence?.note).toContain('维护者明确北京站为5月24日')
+    expect(beijing?.evidence?.note).toContain('5月24日')
     expect(schedule.stops.some(stop => stop.id === 'human-2-beijing-2026-05-21')).toBe(false)
+  })
+
+  it('publishes objective evidence notes without internal review or archive traces', () => {
+    for (const stop of schedule.stops) {
+      expect(stop.evidence?.note ?? '').not.toMatch(/维护者|707o|存档|编辑核定|本次读取/)
+      for (const source of stop.additionalSources ?? []) {
+        expect(`${source.title} ${source.url}`).not.toMatch(/707o|存档/)
+      }
+    }
   })
 
   it('keeps the standardized festival name separate from its day and stage', () => {

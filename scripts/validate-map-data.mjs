@@ -5,6 +5,8 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const publicDataRoot = path.resolve(root, 'web/public/data')
+const referenceMasterRoot = publicDataRoot
 const boundaryTypes = new Set(['national', 'maritime', 'province'])
 const shaPattern = /^[a-f0-9]{64}$/i
 const referencePattern = /^\/data\/[a-zA-Z0-9_-]+\.(eps|pdf|png|jpe?g)$/i
@@ -177,15 +179,28 @@ export function validateGeoJson(collection) {
   return counts
 }
 
-async function readAsset(localUrl, expectedHash, maxBytes) {
-  const assetPath = path.resolve(root, 'web/public', `.${localUrl}`)
-  const publicData = path.resolve(root, 'web/public', 'data') + path.sep
-  check(assetPath.startsWith(publicData), 'Asset resolved outside web/public/data.')
+function resolveAssetPath(dataRoot, localUrl, label) {
+  const assetPath = path.resolve(dataRoot, path.basename(localUrl))
+  check(path.dirname(assetPath) === dataRoot, `${localUrl}: asset resolved outside ${label}.`)
+  return assetPath
+}
+
+async function readVerifiedAsset(assetPath, localUrl, expectedHash, maxBytes) {
   check((await stat(assetPath)).size <= maxBytes, `${localUrl}: asset exceeds file-size limit.`)
   const bytes = await readFile(assetPath)
   const digest = createHash('sha256').update(bytes).digest('hex')
   check(digest.toLowerCase() === expectedHash.toLowerCase(), `${localUrl}: SHA-256 mismatch. Refusing untracked changes.`)
   return bytes
+}
+
+async function readAsset(localUrl, expectedHash, maxBytes) {
+  const assetPath = resolveAssetPath(publicDataRoot, localUrl, 'web public data directory')
+  return readVerifiedAsset(assetPath, localUrl, expectedHash, maxBytes)
+}
+
+async function readReferenceAsset(localUrl, expectedHash, maxBytes) {
+  const assetPath = resolveAssetPath(referenceMasterRoot, localUrl, 'map masters directory')
+  return readVerifiedAsset(assetPath, localUrl, expectedHash, maxBytes)
 }
 
 const assetByteLimit = 64 * 1024 * 1024
@@ -208,6 +223,7 @@ export function acceptedBoundaryCollection() {
 
 export async function validateMapFromManifest(manifest, argv = [], io = {}) {
   const loadAsset = io.readAsset ?? readAsset
+  const loadReference = io.readReferenceAsset ?? (io.readAsset ? io.readAsset : readReferenceAsset)
   const log = io.log ?? console.log
   const china = validateManifestMetadata(manifest)
   if (china.status === 'pending') {
@@ -217,7 +233,7 @@ export async function validateMapFromManifest(manifest, argv = [], io = {}) {
   }
   if (china.method === 'official-reference-trace') {
     if (argv.includes('--derived-only')) log(derivedSkipLog)
-    else await loadAsset(china.reference.path, china.reference.sha256, assetByteLimit)
+    else await loadReference(china.reference.path, china.reference.sha256, assetByteLimit)
   }
   const bytes = await loadAsset(china.path, china.sha256, assetByteLimit)
   const counts = validateGeoJson(JSON.parse(bytes.toString('utf8')))
@@ -514,7 +530,7 @@ async function selfTest() {
 async function main() {
   if (process.argv.includes('--self-test')) return selfTest()
   await selfTest()
-  const manifest = JSON.parse(await readFile(path.join(root, 'web/public/data/map-manifest.json'), 'utf8'))
+  const manifest = JSON.parse(await readFile(path.join(publicDataRoot, 'map-manifest.json'), 'utf8'))
   await validateMapFromManifest(manifest, process.argv)
 }
 

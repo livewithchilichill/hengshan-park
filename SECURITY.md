@@ -4,7 +4,7 @@ Live with ChiliChill 的 `hengshan-park` 仓库包含地图、日程、现地笔
 
 ## 报告漏洞
 
-把报告发到 `livewithchilichill` 组织维护者指定的私有安全渠道。公开渠道建立之前，不要把报告发到公开 Issue。
+本仓库仅通过 GitHub Private Vulnerability Reporting 接收漏洞报告：https://github.com/livewithchilichill/hengshan-park/security/advisories/new 。本仓库不设备用安全邮箱，请勿在公开 Issue 中披露漏洞细节。
 
 报告里写清影响的版本、复现条件和你观察到的结果。请附上最小请求样例。
 
@@ -30,4 +30,4 @@ Live with ChiliChill 的 `hengshan-park` 仓库包含地图、日程、现地笔
 - 未公开的产品设想
 - 缺少复现步骤的扫描器输出
 
-收到报告后，维护者确认范围，修复默认分支，并在安全通告里说明影响版本。本模板不设立奖金计划。
+收到报告后，维护者确认范围，修复默认分支，并在安全通告里说明影响版本。本仓库不设立奖金计划。

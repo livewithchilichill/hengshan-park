@@ -1,6 +1,6 @@
 # Nautical Palette Marks
 
-Run `node others/scripts/brand/build-orbit-marks.mjs` at repository root with local VI sources present. The desktop globe uses the `depth` orbit (77 x 22, -24 degrees) at 64-111 px; the `open` icon drawing is reserved for device icons. Refresh Passport's embedded favicon with `node others/scripts/brand/generate-passport-font-assets.mjs` after a glyph change.
+The palette marks are generated in the private design workspace from local VI sources before publication; those generator sources are not part of this repository. The desktop globe uses the `depth` orbit (77 x 22, -24 degrees) at 64-111 px; the `open` icon drawing is reserved for device icons. The Passport surface embeds its favicon during the brand asset build.
 
 | Output | Source draft | Five-slot order |
 | --- | --- | --- |

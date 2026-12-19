@@ -612,6 +612,10 @@ describe('MapApp nautical map behavior', () => {
     expect(container.querySelector('.panel-close')?.getAttribute('aria-label')).toBe('关闭地图样式');
     expect(container.querySelector('.fixed-badge')?.textContent).toBe('始终显示');
     expect(container.querySelector('[aria-label="显示城市点位"]')).not.toBeNull();
+    expect(container.querySelector('.panel-layers .data-notice')?.textContent).toContain('本图仅作演出行程示意参考，不作为测绘依据；标准地图请以上方自然资源部服务为准。');
+    expect(container.querySelector('.panel-layers .source-attribution')?.textContent).toContain('GeoNames');
+    expect(container.querySelector('.panel-layers .source-attribution')?.textContent).toContain('CC BY 4.0');
+    expect(container.querySelector('.panel-layers .source-attribution a[href*="china-official-reference"]')).toBeNull();
     expect(container.querySelector('.panel-layers .terminal-shortcut')).toBeNull();
     expect(container.querySelector('.panel-about')).toBeNull();
     await act(async () => { container.querySelector('.panel-layers .panel-close')!.click(); });

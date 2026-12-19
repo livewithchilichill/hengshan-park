@@ -33,7 +33,7 @@
 ### 1. 双轨资产模型与 Android 自动拆分
 - 每张 Live Photo（`kind: 'motion'`）由 **1 条静态图轨**（`media_assets`）+ **1 条伴随动态轨**（`live_photo_assets`，`video/mp4` 或 `video/quicktime`）组成。
 - **Android Motion Photo 单文件拆分**：前端 `MediaUploadDrawer` 与后端 `splitAndroidMotionPhotoJpeg` 均支持从单个 JPEG 尾部（`MotionPhoto_Data` / `MicroVideoOffset` / JPEG `FFD9` 后有效 `ftyp`）拆出静态图与 MP4 后分别直传 `/still` 与 `/motion`。
-- **动态轨清洗（`apps/api/src/motion-sanitizer.ts`）**：
+- **动态轨清洗（`api/src/motion-sanitizer.ts`）**：
   - 硬上限：`<= 8,000,000` bytes（8 MB）、宽高 `<= 1,920` px、名义时长 `<= 3,000 ms`（允许 `+50 ms` 容器取整容差，即实测 `1..3,050 ms`；拒绝未知哨兵时长 `0xFFFFFFFF`）、视频编码限于 `avc1 | avc3 | hvc1 | hev1`；
   - 物理剥离 `udta`、`meta`、`uuid` 及 QuickTime 位置/设备原子（`com.apple.quicktime.location.ISO6709`、`©xyz`、机型/序列号等），并自底向上重算容器长度及重定位 `moov` 内的 `stco`（32 位）/ `co64`（64 位）chunk 偏移，保持浏览器 `<video>` 字节级可播；
   - 单帖最多 **1 个** Live Photo（计入总附件 ≤ 20 上限）。

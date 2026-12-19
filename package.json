@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "First-station map, community, media, and moderation repository for Live with ChiliChill.",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "AGPL-3.0-or-later",
   "engines": {
     "node": ">=24.0.0"
   },

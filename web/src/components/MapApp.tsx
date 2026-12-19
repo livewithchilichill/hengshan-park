@@ -600,8 +600,8 @@ export default function MapApp({ siteMode }: { siteMode: SiteMode }) {
               <div className="layer-row"><span className="layer-icon land-icon"><Globe2 size={21} /></span><div><strong>世界陆地</strong></div><span className="fixed-badge">始终显示</span></div>
               <div className="layer-row"><span className="layer-icon"><MapPin size={21} /></span><div><strong>城市点位</strong>{!showCities && <span>公演点始终显示</span>}</div><M3Switch checked={showCities} onChange={setShowCities} label="显示城市点位" /></div>
               <div className="layer-row"><span className="layer-icon"><Layers3 size={21} /></span><div><strong>中国省级边界</strong>{!approved && <span>经核验的边界数据未加载</span>}</div><M3Switch checked={approved && showProvinces} onChange={setShowProvinces} label="显示中国省级边界" disabled={!approved} /></div>
-              <div className={`data-notice ${approved ? 'is-verified' : ''}`}><Info size={18} /><div><a href="http://bzdt.ch.mnr.gov.cn/" target="_blank" rel="noreferrer">自然资源部标准地图服务 <ArrowUpRight size={15} /></a><p>{approved ? '中国边界来自自然资源部标准地图，当前派生图仅用于交互预览。' : '标准边界数据暂未就绪，当前底图仅用于交互预览。'}</p></div></div>
-              <div className="source-attribution"><span>点位来源</span><a href="https://www.geonames.org/" target="_blank" rel="noreferrer">GeoNames</a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a><a href={`${import.meta.env.BASE_URL}data/china-official-reference.jpg`} target="_blank" rel="noreferrer">查看原图 <ArrowUpRight size={12} /></a></div>
+              <div className={`data-notice ${approved ? 'is-verified' : ''}`}><Info size={18} /><div><a href="http://bzdt.ch.mnr.gov.cn/" target="_blank" rel="noreferrer">自然资源部标准地图服务 <ArrowUpRight size={15} /></a><p>本图仅作演出行程示意参考，不作为测绘依据；标准地图请以上方自然资源部服务为准。</p></div></div>
+              <div className="source-attribution"><span>点位来源</span><a href="https://www.geonames.org/" target="_blank" rel="noreferrer">GeoNames</a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a></div>
             </>}
           </div>
         </section>}

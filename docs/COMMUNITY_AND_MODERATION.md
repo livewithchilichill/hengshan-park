@@ -1,6 +1,6 @@
 # 社区内容模型、审核状态机与安全不变量
 
-> 适用项目：`hengshan-park`（前端 `hengshan-park/web/src/features/community/**`、后端 `hengshan-park/api/src/**`、控制面站点模块 `project-60/dashboard/src/modules/`）
+> 适用项目：`hengshan-park`（前端 `web/src/features/community/**`、后端 `api/src/**`、运营控制台模块 `console/src/**`）
 
 ---
 

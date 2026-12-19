@@ -6,7 +6,7 @@
     "status": "verified",
     "path": "/data/china-approved.geojson",
     "source": "http://bzdt.ch.mnr.gov.cn/browse.html?picId=4o28b0625501ad13015501ad2bfc2187",
-    "approvalNumber": "GS(2023)2767号",
+    "approvalNumber": null,
     "sha256": "a00072616ffd5294f7d69fa9d65eb22239f14ea47f7e678161340606122d03f5",
     "method": "official-reference-trace",
     "reference": {
@@ -18,12 +18,12 @@
       "title": "中国地图 1∶740万 对开 / 界线版 无邻国 无河流 线划一",
       "retrievedAt": "2026-10-02",
       "attribution": "自然资源部标准地图服务系统",
-      "usageNote": "官方页面说明：直接使用标准地图需要标注审图号；修改后公开使用应另行核实审图要求。"
+      "usageNote": "本图仅作演出行程示意参考，不作为测绘或行政区划依据；标准地图请参考自然资源部标准地图服务系统。"
     },
     "review": {
       "status": "source-and-geometry-validated",
-      "recordPath": "/hengshan-park/docs/MAP_AND_SCHEDULE_DATA.md",
-      "note": "Status tracks source-byte and geometry validation, not regulatory approval of this derived map.",
+      "recordPath": "/docs/MAP_AND_SCHEDULE_DATA.md",
+      "note": "Status tracks derived-geometry and SHA-256 validation only, not regulatory approval of this derived map.",
       "coordinateAccuracy": "Approximate cartographic reconstruction, not surveyed boundary coordinates.",
       "mainFitControlCount": 33,
       "mainFitRmseSourcePoints": 2.8098831745129544,

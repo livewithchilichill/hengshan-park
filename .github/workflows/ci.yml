@@ -20,7 +20,7 @@ permissions:
   contents: read
 
 env:
-  PROJECT60_REF: "a0888fb54a3ac61c592e08c2342579e8b063d956"
+  PROJECT60_REF: "2b6335335e3200c2a5fa43a28c4e0a88d9e73b02"
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}

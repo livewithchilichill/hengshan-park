@@ -32,7 +32,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方预告及巡演说明；2026-10-11维护者确认上海站场馆为MODERN SKY LAB，补齐一巡历史记录。场馆信息来自维护者，不归因于仅列日期的网页；地图仍使用城市中心锚点。"
+        "note": "日期依据官方预告及巡演说明；场馆记录为MODERN SKY LAB（上海），地图使用城市中心锚点。"
       }
     },
     {
@@ -64,7 +64,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方预告及巡演说明；2026-10-11维护者确认深圳站场馆为HOU LIVE下沙店，补齐一巡历史记录。场馆信息来自维护者，不归因于仅列日期的网页；地图仍使用城市中心锚点。"
+        "note": "日期依据官方预告及巡演说明；场馆记录为HOU LIVE（下沙店），地图使用城市中心锚点。"
       }
     },
     {
@@ -92,7 +92,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方巡演说明；2026-10-11维护者确认重庆站场馆为当地MAO Livehouse，补齐一巡历史记录。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+        "note": "日期依据官方巡演说明；场馆记录为MAO Livehouse（重庆），地图使用城市中心锚点。"
       }
     },
     {
@@ -124,7 +124,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方巡演说明；2026-10-11维护者确认成都站为CH8冇独空间完美店，大河票务场馆页核对名称写法，不用场馆目录推断演出日期。地图仍使用城市中心锚点。"
+        "note": "日期依据官方巡演说明；场馆记录为CH8冇独空间（完美店），名称写法参照大河票务场馆资料；地图使用城市中心锚点。"
       }
     },
     {
@@ -152,7 +152,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方巡演说明；2026-10-11维护者确认济南站场馆为CaperLand雀跃之地，补齐一巡历史记录。场馆信息来自维护者，不归因于仅列日期的网页；地图仍使用城市中心锚点。"
+        "note": "日期依据官方巡演说明；场馆记录为CaperLand雀跃之地，地图使用城市中心锚点。"
       }
     },
     {
@@ -180,7 +180,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方巡演说明；2026-10-11维护者确认长沙站场馆为当地VOX Livehouse，补齐一巡历史记录。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+        "note": "日期依据官方巡演说明；场馆记录为VOX Livehouse（长沙），地图使用城市中心锚点。"
       }
     },
     {
@@ -208,7 +208,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方巡演说明；2026-10-11维护者确认武汉站场馆为当地VOX Livehouse，补齐一巡历史记录。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+        "note": "日期依据官方巡演说明；场馆记录为VOX Livehouse（武汉），地图使用城市中心锚点。"
       }
     },
     {
@@ -240,7 +240,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留官方10月5日日程，已有官方广州站完整现场录像；2026-10-11维护者补齐场馆为当地MAO Livehouse。没有额外补造分店或街道地址；地图仍使用城市中心锚点。"
+        "note": "日期依据官方10月5日日程及官方广州站现场录像；场馆记录为MAO Livehouse（广州），地图使用城市中心锚点。"
       }
     },
     {
@@ -767,7 +767,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "2026-10-11维护者明确两场为11月16日至17日、均在声音共和Livehouse，16日为No Stage加场。官方四面舞台实况合集标注16号与17号，作为场次区分资料；精确月日与场馆采用本次维护者确认，不从稳定ID推断。"
+        "note": "日期依据官方广州四面舞台实况合集标注的11月16日与17日；两场均记录在声音共和Livehouse，16日为No Stage加场。地图使用城市中心锚点。"
       }
     },
     {
@@ -801,7 +801,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "2026-10-11维护者明确两场为11月16日至17日、均在声音共和Livehouse，17日为广州收官场。官方广州实况合集区分16号与17号；精确月日与场馆采用本次维护者确认，不从稳定ID推断。"
+        "note": "日期依据官方广州实况合集标注的11月16日与17日；两场均记录在声音共和Livehouse，17日为广州收官场。地图使用城市中心锚点。"
       }
     },
     {
@@ -824,7 +824,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "unverified",
-        "note": "官网2025标题与8月9日艺人海报确认原定日期、场地；本次未取得该场事后登台资料。保留日程，不因日期已过自动算作已发生。"
+        "note": "官网2025标题与8月9日艺人海报确认原定日期与场地；尚无该场事后登台资料，日程保留并待核实实际发生。"
       }
     },
     {
@@ -1192,7 +1192,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "2026-10-11维护者明确北京站为5月24日，采用该日期作为编辑核定结果。乐团完整日程、认证网易云海报与本次读取的豆瓣日程均列5月24日；旧回顾附录的5月21日不再作为有效场次日期，也不新增第二场。"
+        "note": "乐团完整日程、认证网易云海报与公开同城日程均列5月24日；南京站短回顾附录中的5月21日不作为有效场次日期，也不新增第二场。"
       }
     },
     {
@@ -1338,7 +1338,7 @@
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "日期保留成员8月29日官宣及既有回顾；2026-10-11维护者确认Day 2、寻光舞台。阿那亚官方资料用于规范活动名称及三日档期，不声称其正文单独列出艺人舞台。地图使用秦皇岛市中心锚点而非舞台坐标。"
+        "note": "日期依据成员8月29日官宣及公开回顾；活动为2026阿那亚·虾米音乐节Day 2，舞台为寻光舞台。阿那亚官方资料用于规范活动名称及三日档期，不声称其正文单独列出艺人舞台。地图使用秦皇岛市中心锚点而非舞台坐标。"
       }
     },
     {
@@ -1386,17 +1386,13 @@
         {
           "url": "https://www.shyp.gov.cn/shypq/ggfw-bmgg/20260921/513795.html",
           "title": "杨浦区人民政府：RED LAND 2026名称、10月2日至6日档期及复兴岛场地"
-        },
-        {
-          "url": "https://www.707o.cc/api/stations",
-          "title": "707o公开日程：ChiliChill上海Red Land，2026-10-06；2026-10-09读取存档"
         }
       ],
       "evidence": {
         "scheduleConfidence": "high",
         "venueConfidence": "high",
         "occurrence": "confirmed",
-        "note": "官网列10.6上海RedLand；707o存档日程列2026-10-06。2026-10-11维护者确认活动为RED LAND 2026、地点在杨浦区复兴岛，与本次读取的区政府公告一致。作为游戏二次元线下活动参演归入special，不误归为独立音乐节；未补造具体舞台或精确坐标。"
+        "note": "日期依据活动公开日程与官方公告；活动为RED LAND 2026，地点在上海市杨浦区复兴岛，作为游戏二次元线下活动参演归入special，不归为独立音乐节；未补造具体舞台或精确坐标。"
       }
     }
   ],

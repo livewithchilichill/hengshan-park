@@ -1,10 +1,10 @@
 # GitHub reads this file from the repository root.
 
-*                               @livewithchilichill/hengshan-park-maintainers
-/web/                           @livewithchilichill/hengshan-park-web
-/api/                           @livewithchilichill/hengshan-park-api
-/console/                       @livewithchilichill/hengshan-park-console
-/scripts/                       @livewithchilichill/hengshan-park-maintainers
-/docs/                          @livewithchilichill/hengshan-park-maintainers
-/.github/                       @livewithchilichill/hengshan-park-maintainers
-/SECURITY.md                    @livewithchilichill/hengshan-park-maintainers
+*                               @zukunftsholz
+/web/                           @zukunftsholz
+/api/                           @zukunftsholz
+/console/                       @zukunftsholz
+/scripts/                       @zukunftsholz
+/docs/                          @zukunftsholz
+/.github/                       @zukunftsholz
+/SECURITY.md                    @zukunftsholz

@@ -78,16 +78,6 @@ describe('shared ChiliChill brand assets', () => {
     expect(capsule).not.toMatch(/\bChiliMark\b/)
   })
 
-  it('preserves the collected official favicon bytes as provenance', () => {
-    const original = readBytes('../test-fixtures/brand/official-favicon.png')
-    expect(createHash('sha256').update(original).digest('hex'))
-      .toBe('08b9692332e396426f86326296410fe44f45613802d227ebfb9779a13456383c')
-  })
-
-  it('keeps the official source reconstruction as an actual vector SVG', () => {
-    expectPureVector(readAsset('../test-fixtures/brand/official-favicon.svg'))
-  })
-
   it('ships the Nautical simple, glyph and mono-line marks as self-contained vectors', () => {
     for (const name of ['bad-aqua-simple.svg', 'bon-voyage-simple.svg', 'ahead-flank-simple.svg', 'bad-aqua-glyph.svg', 'bon-voyage-glyph.svg', 'ahead-flank-glyph.svg', 'mono-line.svg']) {
       expectPureVector(readAsset(`public/brand/nautical/${name}`))

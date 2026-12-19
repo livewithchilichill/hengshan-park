@@ -1,8 +1,8 @@
 # Live with ChiliChill — hengshan-park
 
-`hengshan-park` 是 Live with ChiliChill（Lw/CC）的私有第一站仓库：公演地图、日程、现地笔记、帖子、评论、媒体与 Live Photo、举报申诉、内容审核，以及第一站运营控制台模块。身份、Passport、Step-Up 签发和共享 `@lwcc/*` 包属于私有仓库 `livewithchilichill/project-60`。
+`hengshan-park` 是 Live with ChiliChill 的第一站仓库：公演地图、日程、现地笔记、帖子、评论、媒体与 Live Photo、举报申诉、内容审核，以及第一站运营控制台模块。身份、Passport、Step-Up 签发和共享 `@lwcc/*` 包由 `livewithchilichill/project-60` 仓库提供。
 
-软件许可证为私有库占位，尚待发布审查决定。
+本仓原创软件代码采用 GNU Affero General Public License v3.0 或更高版本（AGPL-3.0-or-later）。
 
 ## 目录
 
@@ -14,7 +14,7 @@
 | `scripts/` | 派生几何/日程校验、Web 资源校验、仓库边界、schema 耦合与迁移基线预检 |
 | `docs/` | 领域文档 |
 
-五个官方地图母版与栅格预览（EPS/JPG）不进入本仓。按 G0 决议，派生几何 `china-approved.geojson` 随本私有仓保留；地图校验使用 `--derived-only`，只验证派生几何与记录的来源哈希，不读取本地母版。`--derived-only` 通过不代表派生图已经取得审图批准。
+原版地图母版与栅格预览（EPS/JPG）不进入本仓。派生底图 `china-approved.geojson` 仅作演出行程示意参考，不作为测绘依据，也不附带审图号；标准地图请参考自然资源部标准地图服务系统。地图校验使用 `--derived-only`，只验证派生几何与记录的来源哈希，不读取母版。
 
 ## 消费 `project-60` 的六个 `@lwcc/*` 共享包
 
@@ -62,3 +62,8 @@ npm run test
 - `npm run test:bench --workspace @lwcc/hengshan-park-web`：仅手动运行地图每帧性能基准，不进入默认 `npm run test` 与 CI。
 
 本地仅使用全零占位 `database_id`；真实 staging/production 资源 ID 与密钥由仓库之外的部署覆盖注入。漏洞报告方式见 [SECURITY.md](SECURITY.md)。
+
+## 许可与归属
+
+- 原创软件代码采用 [GNU Affero General Public License v3.0 or later](LICENSE)（`AGPL-3.0-or-later`）开源；第三方资产与依赖许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- 本项目由 zukunftsholz 代表厚嘴唇星网络信息中心（PNIC）与 Live with ChiliChill 网群维护，简称 PNIC & Lw/CC，门户 https://nic.livewith.cc。这是一个非商业乐迷社区项目，与独立音乐组合 ChiliChill 无官方关联；相关品牌名称与演出资料仅作非商业合理使用，商业复用或无关部署须移除相关标识，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
