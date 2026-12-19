@@ -4,7 +4,7 @@ Live with ChiliChill 的 `hengshan-park` 仓库包含地图、日程、现地笔
 
 ## 报告漏洞
 
-本仓库仅通过 GitHub Private Vulnerability Reporting 接收漏洞报告：https://github.com/livewithchilichill/hengshan-park/security/advisories/new 。本仓库不设备用安全邮箱，请勿在公开 Issue 中披露漏洞细节。
+本仓库仅通过 GitHub Private Vulnerability Reporting 接收漏洞报告：<https://github.com/livewithchilichill/hengshan-park/security/advisories/new>。本仓库不设备用安全邮箱，请勿在公开 Issue 中披露漏洞细节。
 
 报告里写清影响的版本、复现条件和你观察到的结果。请附上最小请求样例。
 
