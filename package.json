@@ -28,8 +28,8 @@
     "react-dom": "19.3.0"
   },
   "scripts": {
-    "check": "node scripts/check-boundaries.mjs && node scripts/check-schema-coupling.mjs && node scripts/check-migrations.mjs && node scripts/validate-map-data.mjs --self-test && npm run check --workspaces --if-present",
-    "test": "node --experimental-strip-types --test --test-isolation=none scripts/validate-map-data.test.mjs scripts/manage-tour-schedule.test.mjs",
+    "check": "node scripts/check-boundaries.mjs && node scripts/check-schema-coupling.mjs && node scripts/check-migrations.mjs && node scripts/validate-map-data.mjs --derived-only --require-verified && node --experimental-strip-types scripts/manage-tour-schedule.mjs validate && npm run check --workspaces --if-present",
+    "test": "node scripts/validate-map-data.mjs --self-test && node --experimental-strip-types --test --test-isolation=none scripts/validate-map-data.test.mjs scripts/manage-tour-schedule.test.mjs && npm run test --workspaces --if-present",
     "build": "npm run build --workspaces --if-present && node scripts/check-web-assets.mjs"
   },
   "devDependencies": {
@@ -40,6 +40,7 @@
     "@types/react-dom": "19.3.0",
     "@types/topojson-client": "3.1.5",
     "@vitejs/plugin-react": "6.1.1",
+    "miniflare": "5.20261006.1-alpha",
     "postcss": "8.5.28",
     "typescript": "7.0.2",
     "vite": "8.3.2",

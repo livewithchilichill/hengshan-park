@@ -7,7 +7,7 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "check": "tsc -p tsconfig.json && node --import ../scripts/ts-loader.mjs --import ./test/test-host.mjs --test --test-isolation=none --test-concurrency=1 test/*.test.mjs",
+    "check": "tsc -p tsconfig.json",
     "test": "node --import ../scripts/ts-loader.mjs --import ./test/test-host.mjs --test --test-isolation=none --test-concurrency=1 test/*.test.mjs"
   },
   "dependencies": {

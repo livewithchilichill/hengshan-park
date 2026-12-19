@@ -76,8 +76,9 @@
   },
   "scripts": {
     "build": "node scripts/build-worker.mjs",
-    "check": "tsc -p tsconfig.json && npm run test",
-    "test": "node --import ../scripts/ts-loader.mjs --test --test-isolation=none test/*.test.ts test/*.test.mjs"
+    "check": "tsc -p tsconfig.json",
+    "test": "node --import ../scripts/ts-loader.mjs --test --test-isolation=none test/*.test.ts test/*.test.mjs && npm run test:workerd",
+    "test:workerd": "node --test --test-isolation=none test/worker.workerd.smoke.mjs"
   },
   "dependencies": {
     "@lwcc/contracts": "0.1.0",

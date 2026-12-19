@@ -19,6 +19,9 @@ on:
 permissions:
   contents: read
 
+env:
+  PROJECT60_REF: "a0888fb54a3ac61c592e08c2342579e8b063d956"
+
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
@@ -26,8 +29,19 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      # Runs before the shared-package checkout and lockfile integrity sync so
+      # the npm cache key hashes only the committed root package-lock.json.
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: package-lock.json
 
       - name: Mint read-only token for project-60
         id: project60-token
@@ -39,24 +53,21 @@ jobs:
           repositories: project-60
 
       - name: Checkout private shared-package source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: livewithchilichill/project-60
-          ref: main
+          ref: ${{ env.PROJECT60_REF }}
           token: ${{ steps.project60-token.outputs.token }}
           path: .project-60-src
           persist-credentials: false
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "24"
-          cache: npm
-
       - name: Prepare offline @lwcc tarball directory
         run: |
+          trap 'rm -rf .project-60-src' EXIT
           mkdir -p "${{ github.workspace }}/../.packed-lwcc"
           node .project-60-src/scripts/pack-packages.mjs --out "${{ github.workspace }}/../.packed-lwcc"
           test "$(find "${{ github.workspace }}/../.packed-lwcc" -maxdepth 1 -name 'lwcc-*.tgz' | wc -l)" -eq 6
+          rm -rf .project-60-src
 
       - name: Sync offline @lwcc tarball integrities
         run: |
@@ -83,11 +94,11 @@ jobs:
       - name: Install
         run: npm ci
 
-      - name: Repository checks and unit tests
+      - name: Repository checks
         run: npm run check
-
-      - name: Root script tests
-        run: npm run test
 
       - name: Build
         run: npm run build
+
+      - name: Repository test suites
+        run: npm run test

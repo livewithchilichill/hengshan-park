@@ -30,6 +30,8 @@
 
 `.github/workflows/ci.yml` 通过只读 GitHub App 临时令牌从私有的 `livewithchilichill/project-60` 检出源码，并用其 `scripts/pack-packages.mjs` 在 `../.packed-lwcc/` 生成同样六个包；需要配置 `LWCC_PROJECT60_APP_CLIENT_ID` variable 与 `LWCC_PROJECT60_APP_PRIVATE_KEY` secret（App 仅授予 `livewithchilichill/project-60` 的 `Contents: Read-only` 权限）。离线目录中必须恰好存在六个 `lwcc-*.tgz`。
 
+跨仓 CI 显式钉住 `.github/workflows/ci.yml` 中的 `PROJECT60_REF` 提交 SHA，不跟随浮动分支；检出并打包后立即清理 `.project-60-src`。升级共享 `@lwcc/*` 包时，需先将更新推送到 `project-60`，更新本仓 `.github/workflows/ci.yml` 的 `PROJECT60_REF`，再重跑 `npm ci` 验证。
+
 ### 私有 GitHub Packages 模式
 
 1. 在 `project-60` 发布六个包到 `https://npm.pkg.github.com`（使用具有 `packages:write` 的令牌）。
@@ -50,12 +52,13 @@
 ```sh
 npm ci
 npm run check
-npm run test
 npm run build
+npm run test
 ```
 
-- `npm run check`：仓库边界、schema 耦合、迁移基线预检、地图 `--derived-only` 自检、各 workspace 类型检查/单测（含日程校验与 Web 测试）。
-- `npm run test`：地图校验与日程管理脚本单测。
-- `npm run build`：Worker 与 Web 构建，并用 `scripts/check-web-assets.mjs` 复核输出字节与资源预算。
+- `npm run check`：仓库边界、schema 耦合、迁移基线预检、地图派生几何校验（`--derived-only --require-verified`）、日程校验，以及 `web` / `api` / `console` 各自的类型检查（`tsc -p tsconfig.json`）。
+- `npm run build`：`npm run build --workspaces --if-present`（导出 `web` 直接执行 `vite build --configLoader native`，`api` 构建 Worker），随后 `scripts/check-web-assets.mjs` 在内存中重建并逐字节复核 Web 产物与资源预算。
+- `npm run test`：地图校验自检与根脚本单测（`validate-map-data.test.mjs`、`manage-tour-schedule.test.mjs`），各 workspace 测试（`web` 的 Vitest 默认排除约 15 分钟的性能基准 `src/lib/map-perf.bench.test.ts`，`api` 含真实 workerd + D1 冒烟测试 `test/worker.workerd.smoke.mjs`，`console` 单测）。`web` / `api` 测试依赖先执行 `npm run build`。
+- `npm run test:bench --workspace @lwcc/hengshan-park-web`：仅手动运行地图每帧性能基准，不进入默认 `npm run test` 与 CI。
 
 本地仅使用全零占位 `database_id`；真实 staging/production 资源 ID 与密钥由仓库之外的部署覆盖注入。漏洞报告方式见 [SECURITY.md](SECURITY.md)。
